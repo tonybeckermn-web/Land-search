@@ -243,6 +243,8 @@ def build_county(key, county, fetch=requests.get, geocoder=geocode):
     pdf_url, docs = find_pdf_links(county)
     r = fetch(pdf_url, headers=UA, timeout=90)
     r.raise_for_status()
+    (ROOT / "debug").mkdir(exist_ok=True)
+    (ROOT / "debug" / f"{key}_list.pdf").write_bytes(r.content)  # latest copy, for checking the parse
     pages = pdf_pages_text(r.content)
     (ROOT / "debug").mkdir(exist_ok=True)
     (ROOT / "debug" / f"{key}_raw_text.txt").write_text("\n\n=====PAGE=====\n".join(pages))  # lets a human check the parse
