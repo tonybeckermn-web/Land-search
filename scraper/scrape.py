@@ -147,7 +147,8 @@ def parse_otc_text(pages_text):
             rows.append({
                 "tract": m.group("tract"), "acres": acres, "pins": list(dict.fromkeys(pins)),
                 "jurisdiction": section, "appraised": appr, "specials": spec, "price": price,
-                "timber": timber, "remarks": clean_remarks(tail), "parse_ok": ok, "from": "text",
+                "timber": timber, "remarks": clean_remarks(tail), "legal": "",   # tall rows come out jumbled in the text; the county map's legal is used instead
+                "parse_ok": ok, "from": "text",
             })
             buf = []
     return rows
@@ -188,7 +189,8 @@ def parse_otc_tables(content):
                     rows.append({
                         "tract": c[0], "acres": acres, "pins": list(dict.fromkeys(PIN8.findall(c[3]))),
                         "jurisdiction": section, "appraised": appr, "specials": spec, "price": price,
-                        "timber": timber, "remarks": re.sub(r"\s+", " ", c[7]).strip(), "parse_ok": ok, "from": "table",
+                        "timber": timber, "remarks": re.sub(r"\s+", " ", c[7]).strip(), "legal": re.sub(r"\s+", " ", c[1]).strip(),
+                        "parse_ok": ok, "from": "table",
                     })
     return rows
 
@@ -334,7 +336,7 @@ def build_county(key, county, fetch=requests.get, geocoder=geocode):
         legal = str(a.get("PLDESC") or "").strip()
         lot = f"Lot {a['LOTNBR']}" if a.get("LOTNBR") else ""
         blk = f"Block {a['BLOCKNBR']}" if a.get("BLOCKNBR") else ""
-        description = ", ".join(x for x in [str(a.get("LEGAL") or "").strip(), legal, lot, blk] if x)
+        description = row.get("legal") or ", ".join(x for x in [str(a.get("LEGAL") or "").strip(), legal, lot, blk] if x)
         props.append({
             "id": f"{key}-{pin}",
             "county": county["name"], "county_key": key,

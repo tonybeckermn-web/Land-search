@@ -37,7 +37,9 @@ main{flex:1;display:flex;min-height:0}
 .price{font-size:20px;font-weight:700}
 .meta{color:var(--mute);font-size:13px}
 .title{font-weight:600;margin-top:2px}
-.remarks{margin:6px 0 0;font-size:13.5px}
+.remarks{margin:6px 0 0;font-size:14.5px}
+.remarks.none{color:var(--mute);font-size:13px}
+.legal{margin-top:6px;font-size:12.5px;color:var(--mute)}.legal summary{cursor:pointer;color:var(--accent);font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
 .links a{font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--accent);text-decoration:none;font-weight:600;background:#fafaf7}
 .empty{padding:30px 10px;text-align:center;color:var(--mute)}
@@ -161,8 +163,9 @@ function cardHTML(p){
     <div class="title">${esc(p.county)} Co. · Tract ${esc(p.tract)} · ${esc(p.sale_type)}</div>
     <div class="meta">${esc(where)}</div>
     <div class="meta">${price} · Parcel ${esc(p.pin)}</div>
-    ${p.remarks?`<p class="remarks">${esc(p.remarks)}</p>`:""}
+    ${p.remarks?`<p class="remarks"><b>Remarks:</b> ${esc(p.remarks)}</p>`:`<p class="remarks none">No remarks listed</p>`}
     ${p.timber?`<div class="meta">Timber value ${usd(p.timber)}</div>`:""}
+    ${p.description?`<details class="legal"><summary>Legal description</summary>${esc(p.description)}</details>`:""}
     <div class="links">${links}</div></div></div>`;
 }
 
