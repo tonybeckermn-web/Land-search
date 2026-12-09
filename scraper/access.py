@@ -8,7 +8,7 @@ import math
 import re
 
 FRONT_M = 25      # a road centreline within this many metres of the parcel edge counts as touching it
-SEARCH_M = 400    # how far to look for the nearest road
+SEARCH_M = 1500   # how far to look for the nearest road
 
 NO_ACCESS_WORDS = re.compile(r"\b(no\s+(legal\s+)?access|land\s?-?locked|no\s+road|no\s+public\s+access)\b", re.I)
 PUBLIC_OWNER = re.compile(
