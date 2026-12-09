@@ -2,19 +2,8 @@
  "date": "2026-12-09",
  "report": {
   "crow_wing": {
-   "added": [
-    "crow_wing-40070575",
-    "crow_wing-89200503",
-    "crow_wing-89200502",
-    "crow_wing-89200501",
-    "crow_wing-22130562",
-    "crow_wing-22320524"
-   ],
-   "removed": [
-    "crow_wing-22130563",
-    "crow_wing-22330507",
-    "crow_wing-60310540"
-   ],
+   "added": [],
+   "removed": [],
    "price_changed": [],
    "parsed": 161,
    "kept": 46,
