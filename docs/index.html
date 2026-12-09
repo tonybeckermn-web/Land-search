@@ -26,7 +26,7 @@ main{flex:1;display:flex;min-height:0}
 .count{font-size:13px;color:var(--mute);padding:2px 2px 0}
 .card{flex:0 0 auto;background:var(--card);border:2px solid transparent;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);cursor:pointer}
 .card.sel{border-color:var(--sel)}
-.thumb{height:200px;background:#cfd8d2 center/cover no-repeat;position:relative}
+.thumb{height:270px;background:#cfd8d2 center/cover no-repeat;position:relative}
 .thumb svg{position:absolute;inset:0;width:100%;height:100%}
 .ov{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;display:flex;justify-content:space-between;align-items:baseline}
 .ov .p{font-size:24px;font-weight:800}.ov .a{font-size:16px;font-weight:700}
@@ -91,12 +91,12 @@ function pic(p){
   const rs=rings(p); if(!rs.length)return null;
   const pts=rs.flat(), X=pts.map(c=>mx(c[0])), Y=pts.map(c=>my(c[1]));
   const x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y);
-  const W=640,H=400, cx=(x0+x1)/2, cy=(y0+y1)/2;
-  const hh=Math.max((y1-y0)*0.75,(x1-x0)/(W/H)*0.75,45), hw=hh*W/H;
+  const W=800,H=500, cx=(x0+x1)/2, cy=(y0+y1)/2;
+  const hh=Math.max((y1-y0)*1.15,(x1-x0)/(W/H)*1.15,150), hw=hh*W/H;   // parcel fills under half the frame, so the surroundings show
   const bb=[cx-hw,cy-hh,cx+hw,cy+hh].map(v=>v.toFixed(1)).join(",");
   const url=`https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/export?bbox=${bb}&bboxSR=3857&imageSR=3857&size=${W},${H}&format=jpg&f=image`;
   const poly=rs.map(r=>r.map(c=>((mx(c[0])-(cx-hw))/(2*hw)*W).toFixed(1)+","+(((cy+hh)-my(c[1]))/(2*hh)*H).toFixed(1)).join(" "));
-  const svg=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${poly.map(s=>`<polygon points="${s}" fill="rgba(255,214,10,.18)" stroke="#ffd60a" stroke-width="3.5" stroke-linejoin="round"/>`).join("")}</svg>`;
+  const svg=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${poly.map(s=>`<polygon points="${s}" fill="rgba(255,214,10,.18)" stroke="#ffd60a" stroke-width="4" stroke-linejoin="round"/>`).join("")}</svg>`;
   return {url,svg};
 }
 const zoomFor=p=>p.acres>=20?16:p.acres>=5?17:p.acres>=1.5?18:19;
