@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tax-Forfeited Land Finder</title>
+<link rel="stylesheet" href="vendor/leaflet.css">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--ink:#1d2a22;--mute:#667068;--line:#e2e0d8;--accent:#2f6b4f;--new:#c2410c;--sel:#1d4ed8}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);height:100vh;height:100dvh;display:flex;flex-direction:column}
+header{padding:10px 14px;background:var(--accent);color:#fff;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+header h1{font-size:17px;margin:0}
+header small{opacity:.85}
+.bar{display:flex;gap:8px;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--line);flex-wrap:wrap;align-items:center}
+.bar input,.bar select{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#fff;min-width:0}
+.bar input[type=search]{flex:1 1 140px}
+.bar input[type=number]{width:92px}
+.bar label{display:flex;align-items:center;gap:5px;color:var(--mute);font-size:13px}
+.tabs{display:none;gap:0;border-bottom:1px solid var(--line);background:var(--card)}
+.tabs button{flex:1;padding:10px;border:0;background:none;font:inherit;font-weight:600;color:var(--mute);border-bottom:3px solid transparent}
+.tabs button.on{color:var(--accent);border-color:var(--accent)}
+main{flex:1;display:flex;min-height:0}
+#list{width:420px;overflow-y:auto;padding:10px;display:flex;flex-direction:column;gap:10px}
+#map{flex:1;min-width:0}
+.count{font-size:13px;color:var(--mute);padding:2px 2px 0}
+.card{flex:0 0 auto;background:var(--card);border:2px solid transparent;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);cursor:pointer}
+.card.sel{border-color:var(--sel)}
+.thumb{height:200px;background:#cfd8d2 center/cover no-repeat;position:relative}
+.thumb svg{position:absolute;inset:0;width:100%;height:100%}
+.ov{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;display:flex;justify-content:space-between;align-items:baseline}
+.ov .p{font-size:24px;font-weight:800}.ov .a{font-size:16px;font-weight:700}
+.badge{position:absolute;left:8px;top:8px;background:var(--new);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;z-index:2}
+.badge.gone{background:#6b7280}
+.body{padding:10px 12px 12px}
+.row1{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.price{font-size:20px;font-weight:700}
+.meta{color:var(--mute);font-size:13px}
+.title{font-weight:600;margin-top:2px}
+.remarks{margin:6px 0 0;font-size:13.5px}
+.links{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+.links a{font-size:13px;padding:5px 10px;border:1px solid var(--line);border-radius:99px;color:var(--accent);text-decoration:none;font-weight:600;background:#fafaf7}
+.empty{padding:30px 10px;text-align:center;color:var(--mute)}
+.note{margin:0 0 4px;padding:9px 11px;background:#fff7e6;border:1px solid #f0d9a8;border-radius:10px;font-size:13px}
+footer{padding:6px 12px;font-size:11.5px;color:var(--mute);background:var(--card);border-top:1px solid var(--line)}
+@media (max-width:820px){
+ .tabs{display:flex}
+ main{display:block;position:relative}
+ #list,#map{position:absolute;inset:0;width:auto}
+ body.view-map #list{display:none} body.view-list #map{visibility:hidden}
+}
+</style>
+</head>
+<body class="view-list">
+<header><h1>Tax-Forfeited Land Finder</h1><small id="updated"></small></header>
+<div class="bar">
+  <input type="search" id="q" placeholder="Search city, tract, parcel, remarks">
+  <select id="county"><option value="">All counties</option></select>
+  <select id="sort">
+    <option value="new">Newest first</option><option value="price">Price: low to high</option>
+    <option value="priceh">Price: high to low</option><option value="acres">Acres: large to small</option>
+  </select>
+  <label>Max $ <input type="number" id="maxp" inputmode="numeric" placeholder="any" step="5000"></label>
+  <label>Min acres <input type="number" id="mina" inputmode="decimal" placeholder="any" step="0.5"></label>
+  <label><input type="checkbox" id="onlynew"> New only</label>
+  <label><input type="checkbox" id="showgone"> Recently removed</label>
+</div>
+<div class="tabs"><button id="tl" class="on">List</button><button id="tm">Map</button></div>
+<main><section id="list"></section><div id="map"></div></main>
+<footer>County tools: <a target="_blank" rel="noopener" href="https://crowwing.gov/475">Crow Wing sale page</a> · <a target="_blank" rel="noopener" href="https://experience.arcgis.com/experience/3bb15d1aa96d46de81d352bc330dcd95/page/Home/">county map (search by parcel #)</a><br>Sold as-is by each county. Data is copied from county sale lists and can lag or contain errors; confirm tract, price and terms with the county before acting. Not affiliated with any county.</footer>
+
+<script src="vendor/leaflet.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const usd=n=>n==null?"—":"$"+Math.round(n).toLocaleString();
+const NEW_DAYS=14;
+let DB=null, props=[], layers={}, selected=null;
+
+const map=L.map("map",{zoomControl:true}).setView([46.45,-94.2],9);
+const sat=L.tileLayer("https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Imagery © Esri"});
+const street=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"});
+sat.addTo(map); L.control.layers({"Satellite":sat,"Street":street}).addTo(map);
+const group=L.featureGroup().addTo(map);
+
+function isNew(p){return p.status!=="removed"&&(Date.now()-new Date(p.first_seen+"T12:00:00"))/864e5<=NEW_DAYS}
+const R=6378137, mx=lng=>R*lng*Math.PI/180, my=lat=>R*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360));
+function rings(p){const g=p.geometry;if(!g)return[];return(g.type==="Polygon"?[g.coordinates]:g.coordinates).map(poly=>poly[0])}
+// Satellite picture of the parcel with its boundary drawn on top (same projection, so it lines up exactly).
+function pic(p){
+  const rs=rings(p); if(!rs.length)return null;
+  const pts=rs.flat(), X=pts.map(c=>mx(c[0])), Y=pts.map(c=>my(c[1]));
+  const x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y);
+  const W=640,H=400, cx=(x0+x1)/2, cy=(y0+y1)/2;
+  const hh=Math.max((y1-y0)*0.75,(x1-x0)/(W/H)*0.75,45), hw=hh*W/H;
+  const bb=[cx-hw,cy-hh,cx+hw,cy+hh].map(v=>v.toFixed(1)).join(",");
+  const url=`https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/export?bbox=${bb}&bboxSR=3857&imageSR=3857&size=${W},${H}&format=jpg&f=image`;
+  const poly=rs.map(r=>r.map(c=>((mx(c[0])-(cx-hw))/(2*hw)*W).toFixed(1)+","+(((cy+hh)-my(c[1]))/(2*hh)*H).toFixed(1)).join(" "));
+  const svg=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${poly.map(s=>`<polygon points="${s}" fill="rgba(255,214,10,.18)" stroke="#ffd60a" stroke-width="3.5" stroke-linejoin="round"/>`).join("")}</svg>`;
+  return {url,svg};
+}
+const zoomFor=p=>p.acres>=20?16:p.acres>=5?17:p.acres>=1.5?18:19;
+const gmap=p=>`https://www.google.com/maps/place/${p.lat},${p.lng}/@${p.lat},${p.lng},${zoomFor(p)}z/data=!3m1!1e3`;
+const street_=p=>`https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${p.lat},${p.lng}`;
+function copyPin(btn,pin){
+  const done=()=>{const t=btn.textContent;btn.textContent="Copied "+pin;setTimeout(()=>btn.textContent=t,1500)};
+  try{navigator.clipboard.writeText(pin).then(done,done)}catch(e){done()}
+}
+
+async function fillGeometry(){
+  // Fallback: ask the county's public parcel layer for any tract the data file has no outline for.
+  const todo=props.filter(p=>!p.geometry&&p.status!=="removed");
+  const by={};todo.forEach(p=>(by[p.county_key]=by[p.county_key]||[]).push(p));
+  for(const [k,list] of Object.entries(by)){
+    const c=DB.counties[k]; if(!c||!c.parcel_layer)continue;
+    for(let i=0;i<list.length;i+=40){
+      const batch=list.slice(i,i+40);
+      const where=`${c.parcel_pin_field} IN (${batch.map(p=>"'"+p.pin+"'").join(",")})`;
+      try{
+        const r=await fetch(c.parcel_layer+"/query?"+new URLSearchParams({where,outFields:"PIN,PHYSADDR,LKLAKD",returnGeometry:"true",outSR:4326,f:"geojson"}));
+        const j=await r.json();
+        (j.features||[]).forEach(f=>{
+          const p=batch.find(x=>x.pin===String(f.properties.PIN)); if(!p||!f.geometry)return;
+          p.geometry=f.geometry;
+          const ring=(f.geometry.type==="Polygon"?f.geometry.coordinates[0]:f.geometry.coordinates[0][0]);
+          p.lng=ring.reduce((s,c)=>s+c[0],0)/ring.length; p.lat=ring.reduce((s,c)=>s+c[1],0)/ring.length;
+          p.address=p.address||(f.properties.PHYSADDR||"").trim(); p.lake=p.lake||(f.properties.LKLAKD||"").trim();
+        });
+      }catch(e){console.warn("parcel lookup failed",e)}
+    }
+  }
+}
+
+function filtered(){
+  const q=$("q").value.trim().toLowerCase(),ck=$("county").value,mp=parseFloat($("maxp").value),ma=parseFloat($("mina").value);
+  let a=props.filter(p=>{
+    if(p.status==="removed"&&!$("showgone").checked)return false;
+    if(ck&&p.county_key!==ck)return false;
+    if(!isNaN(mp)&&(p.price==null||p.price>mp))return false;
+    if(!isNaN(ma)&&p.acres<ma)return false;
+    if($("onlynew").checked&&!isNew(p))return false;
+    if(q&&![p.jurisdiction,p.tract,p.pin,p.remarks,p.address,p.lake,p.description,p.county].join(" ").toLowerCase().includes(q))return false;
+    return true;});
+  const s=$("sort").value;
+  a.sort((x,y)=>s==="price"?(x.price??1e12)-(y.price??1e12):s==="priceh"?(y.price??-1)-(x.price??-1):s==="acres"?y.acres-x.acres:(y.first_seen||"").localeCompare(x.first_seen||"")||(x.price-y.price));
+  return a;
+}
+
+function cardHTML(p){
+  const im=pic(p), nb=p.status==="removed"?`<span class="badge gone">Removed ${esc(p.removed_date||"")}</span>`:isNew(p)?`<span class="badge">NEW</span>`:"";
+  const where=[p.address,p.jurisdiction,p.lake&&("Lake: "+p.lake)].filter(Boolean).join(" · ");
+  const price=p.specials?`Appraised ${usd(p.appraised)} + specials ${usd(p.specials)}`:`Appraised ${usd(p.appraised)}`;
+  const links=[
+    p.lat!=null&&`<a target="_blank" rel="noopener" href="${gmap(p)}">Open in Google Maps</a>`,
+    p.lat!=null&&`<a target="_blank" rel="noopener" href="${street_(p)}">Street View</a>`,
+    `<a href="#" data-pin="${esc(p.pin)}" class="copy">Copy parcel #</a>`].filter(Boolean).join("");
+  return `<div class="card" data-id="${esc(p.id)}">
+   <div class="thumb" ${im?`style="background-image:url('${im.url}')"`:""}>${im?im.svg:""}${nb}
+     <div class="ov"><span class="p">${usd(p.price)}</span><span class="a">${p.acres} acres</span></div></div>
+   <div class="body">
+    <div class="title">${esc(p.county)} Co. · Tract ${esc(p.tract)} · ${esc(p.sale_type)}</div>
+    <div class="meta">${esc(where)}</div>
+    <div class="meta">${price} · Parcel ${esc(p.pin)}</div>
+    ${p.remarks?`<p class="remarks">${esc(p.remarks)}</p>`:""}
+    ${p.timber?`<div class="meta">Timber value ${usd(p.timber)}</div>`:""}
+    <div class="links">${links}</div></div></div>`;
+}
+
+function render(){
+  const a=filtered(); group.clearLayers(); layers={};
+  const gone=props.filter(p=>p.status==="removed").length;
+  $("list").innerHTML=(DB.seed?`<div class="note">Sample: 10 of the 10+ acre tracts on Crow Wing's 12/08/2026 list (about 45 in all). The full list loads after the first automatic update runs.</div>`:"")+
+    `<div class="count">${a.length} propert${a.length===1?"y":"ies"}${gone&&!$("showgone").checked?` · ${gone} recently removed hidden`:""}</div>`+
+    (a.map(cardHTML).join("")||`<div class="empty">No properties match these filters.</div>`);
+  a.forEach(p=>{
+    let lyr=null;
+    if(p.geometry)lyr=L.geoJSON(p.geometry,{style:{color:p.status==="removed"?"#9ca3af":isNew(p)?"#f97316":"#22d3ee",weight:2,fillOpacity:.25}});
+    else if(p.lat!=null)lyr=L.circleMarker([p.lat,p.lng],{radius:7,color:"#fff",fillColor:"#f97316",fillOpacity:.9});
+    if(!lyr)return;
+    lyr.bindTooltip(`${usd(p.price)} · ${p.acres} ac`).on("click",()=>select(p.id,true)).addTo(group); layers[p.id]=lyr;
+  });
+  document.querySelectorAll(".card").forEach(el=>el.onclick=e=>{const c=e.target.closest("a.copy");if(c){e.preventDefault();copyPin(c,c.dataset.pin);return}if(!e.target.closest("a"))select(el.dataset.id,false)});
+  if(group.getLayers().length&&!selected)map.fitBounds(group.getBounds().pad(.1));
+  if(selected)mark();
+}
+function mark(){document.querySelectorAll(".card").forEach(el=>el.classList.toggle("sel",el.dataset.id===selected))}
+function select(id,fromMap){
+  selected=id; mark();
+  const l=layers[id];
+  if(fromMap){const el=document.querySelector(`.card[data-id="${CSS.escape(id)}"]`);if(el){document.body.classList.contains("view-map")&&show("list");el.scrollIntoView({block:"center",behavior:"smooth"})}}
+  else if(l){show("map");setTimeout(()=>{map.invalidateSize();map.fitBounds(l.getBounds?l.getBounds().pad(2):L.latLngBounds([l.getLatLng()]).pad(.002),{maxZoom:18})},60)}
+}
+function show(v){document.body.className="view-"+v;$("tl").classList.toggle("on",v==="list");$("tm").classList.toggle("on",v==="map");if(v==="map")setTimeout(()=>map.invalidateSize(),50)}
+$("tl").onclick=()=>show("list");$("tm").onclick=()=>show("map");
+["q","county","sort","maxp","mina","onlynew","showgone"].forEach(id=>$(id).addEventListener("input",()=>{selected=null;render()}));
+
+fetch("data/properties.json",{cache:"no-store"}).then(r=>r.json()).then(async d=>{
+  DB=d; props=d.properties;
+  Object.entries(d.counties).forEach(([k,c])=>$("county").add(new Option(c.name+" County",k)));
+  const dt=new Date(d.updated);
+  $("updated").textContent="Updated "+dt.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"});
+  render(); await fillGeometry(); render();
+}).catch(e=>{$("list").innerHTML=`<div class="empty">Could not load data/properties.json (${esc(e.message)}). If you opened this file directly, serve the folder instead: <code>python3 -m http.server</code>.</div>`});
+</script>
+</body>
+</html>

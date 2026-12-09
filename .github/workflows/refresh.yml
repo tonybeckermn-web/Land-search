@@ -1,0 +1,33 @@
+name: Refresh listings
+on:
+  schedule:
+    - cron: "17 12 * * *"   # every day, about 6:17 AM Central
+  workflow_dispatch: {}      # lets you run it by hand from the Actions tab
+permissions:
+  contents: write
+  issues: write
+concurrency: refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pdfplumber
+      - name: Scrape county lists
+        run: python scraper/scrape.py
+      - name: Describe what changed
+        id: sum
+        run: python scraper/summarize.py
+        env: { GITHUB_REPOSITORY: "${{ github.repository }}" }
+      - name: Commit data if it changed
+        run: |
+          git config user.name "listing-bot"
+          git config user.email "listing-bot@users.noreply.github.com"
+          git add docs/data
+          git diff --cached --quiet || (git commit -m "Update listings $(date -u +%F)" && git push)
+      - name: Open an issue (GitHub emails you) when something new appears
+        if: steps.sum.outputs.has_new == 'true'
+        run: gh issue create --title "New tax-forfeited listings $(date -u +%F)" --body-file issue_body.md
+        env: { GH_TOKEN: "${{ github.token }}" }
