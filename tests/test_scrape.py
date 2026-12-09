@@ -28,7 +28,7 @@ rows = {r["tract"]: r for r in scrape.parse_otc_text(scrape.pdf_pages_text(buf.g
 for r in rows.values(): print(r["tract"], r["jurisdiction"], r["acres"], r["pins"], r["appraised"], r["specials"], r["price"], r["timber"], r["parse_ok"], "|", r["remarks"])
 assert len(rows) == 10
 assert rows["03-13"]["price"] == 293731.96 and rows["03-13"]["jurisdiction"] == "City of Baxter"
-assert "buyer responsible" in rows["053-25"]["remarks"]
+assert rows["053-25"]["remarks"] == "Contact city about special assessments"   # wrapped lines are not guessed at
 assert rows["095-25"]["pins"] == ["40070575", "40070798"] and rows["095-25"]["timber"] == 484.0 and rows["095-25"]["price"] == 215100.0
 assert rows["095-25"]["remarks"] == "Contact city about special assessments" and rows["F5"]["remarks"] == ""
 assert rows["B1"]["acres"] == 38.84 and rows["B1"]["jurisdiction"] == "Bay Lake Township" and rows["B1"]["timber"] == 0.0
@@ -48,8 +48,10 @@ sq = {"type":"Polygon","coordinates":[[[0,0],[2,0],[2,2],[0,2],[0,0]]]}
 assert scrape.geom_centroid(sq) == (1.0, 1.0)
 
 # end to end with a faked network
+REAL = Path(__file__).resolve().parent.parent / "debug" / "crow_wing_list.pdf"
+REAL_BYTES = REAL.read_bytes() if REAL.exists() else None   # read before anything else runs
 tmp = Path(tempfile.mkdtemp())
-scrape.DATA = tmp; scrape.PROPS = tmp / "properties.json"; scrape.CHANGES = tmp / "changes.json"
+scrape.ROOT = tmp; scrape.DATA = tmp; scrape.PROPS = tmp / "properties.json"; scrape.CHANGES = tmp / "changes.json"
 class R:
     def __init__(s, content=b"", text=""): s.content, s.text = content, text
     def raise_for_status(s): pass
@@ -76,3 +78,17 @@ assert scrape.main(["x", "crow_wing"]) == 0 and scrape.PROPS.stat().st_mtime_ns 
 scrape.MIN_TRACTS = 20
 assert scrape.main(["x", "crow_wing"]) == 2                                              # broken parse refuses to overwrite
 print("ALL OK")
+
+# ---- against the real list saved by the workflow (skipped if absent)
+if REAL_BYTES:
+    b = REAL_BYTES
+    rr = {r["tract"]: r for r in scrape.parse_list(b, scrape.pdf_pages_text(b))}
+    big = [r for r in rr.values() if r["acres"] is None or r["acres"] >= 10]
+    assert 40 <= len(big) <= 55, len(big)
+    assert rr["F5"]["pins"] == ["22320524", "22320527", "22330504", "22330505", "22330506", "22330507"] and rr["F5"]["acres"] == 238.8
+    assert rr["F1"]["acres"] == 91.8 and len(rr["F1"]["pins"]) == 3
+    assert rr["B1"]["price"] == 117300.0 and rr["C1"]["acres"] == 57.8
+    assert "No access" in rr["043-19"]["remarks"] and rr["043-19"]["timber"] == 11850.0
+    assert rr["042-19"]["price"] == 17900.0 and rr["053-18"]["price"] == 7900.0
+    assert rr["03-13"]["price"] == 293731.96
+    print("REAL LIST OK:", len(rr), "tracts,", len(big), "at 10+ acres")

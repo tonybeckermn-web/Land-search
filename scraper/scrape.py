@@ -90,52 +90,118 @@ def split_amounts(amts):
     return None, None, None, None, False
 
 
+HEADER_JUNK = re.compile(r"^(approx\.?|lot size.*|tract\s+description.*|timber|value|\(acres\)|page \d+.*|tax forfeit.*|this list.*|crow wing county.*|\d{4} over the counter.*)$", re.I)
+ACRES_BEFORE_PIN = re.compile(r"(?<![\d$,.])(\d{1,4}(?:\.\d{1,2})?)\s*(?=\d{8}\b)")
+ACRES_ANY = re.compile(r"(?<![\d$,.])(\d{1,4}\.\d{1,2})(?![\d,])")
+
+
+def clean_remarks(txt):
+    txt = MONEY.sub("", txt)
+    txt = re.sub(r"\(none listed\)|\bn/a\b", "", txt, flags=re.I)
+    txt = " ".join(t for t in txt.split() if t.strip("&,"))
+    return re.sub(r"\s+", " ", txt).strip(" -,")
+
+
 def parse_otc_text(pages_text):
-    """Parse the text of the Over-the-Counter tract list. Returns list of dicts."""
-    rows, section, last = [], "", None
+    """Parse the plain text of the list. Used for rows the table reader cannot place.
+
+    Tall rows are printed with the tract id on the middle line, the amounts on that same line, and the
+    parcel numbers spread over the lines just before it, so those lines are buffered.
+    """
+    rows, section, buf = [], "", []
     for text in pages_text:
         for raw in text.splitlines():
-            line = raw.strip()
-            if not line:
+            line = re.sub(r"^\d{4} Over the Counter List\s+[\d/]+\s*", "", raw.strip(), flags=re.I)
+            if not line or HEADER_JUNK.match(line):
                 continue
             m = SECTION.match(line)
             if m and not ROW.match(line):
                 section = m.group(1).title().replace("Of", "of")
-                last = None
+                buf = []
                 continue
             m = ROW.match(line)
-            if m:
-                rest = m.group("rest")
-                pins = PIN8.findall(rest)
-                if not pins:
-                    last = None
-                    continue
-                amts = [money(x) for x in MONEY.findall(rest)]
-                appr, spec, price, timber, ok = split_amounts(amts)
-                remarks = MONEY.sub("", rest)
-                for p in pins:
-                    remarks = remarks.replace(p, "")
-                remarks = re.sub(r"\(none listed\)|n/?a", "", remarks, flags=re.I)
-                remarks = " ".join(t for t in remarks.split() if t.strip("&,"))
-                remarks = re.sub(r"\s+", " ", remarks).strip(" -,")
-                last = {
-                    "tract": m.group("tract"),
-                    "acres": float(m.group("acres")) if m.group("acres") else None,
-                    "pins": pins,
-                    "jurisdiction": section,
-                    "appraised": appr,
-                    "specials": spec,
-                    "price": price,
-                    "timber": timber,
-                    "remarks": remarks,
-                    "parse_ok": ok,
-                }
-                rows.append(last)
-            elif last and not line.lower().startswith(("page ", "tax forfeit", "this list", "crow wing")):
-                # wrapped remark text continues the previous row
-                if not re.match(r"^[A-Z0-9 ,.'-]+$", line) or len(line) < 40:
-                    last["remarks"] = (last["remarks"] + " " + line).strip()
+            if not m or "$" not in line:
+                buf = (buf + [line])[-4:]
+                continue
+            head, _, tail = line.partition("$")
+            tail = "$" + tail
+            pins = []
+            for b in buf:                       # parcel numbers printed on the lines above
+                if "TRACT:" in b:
+                    pins += PIN8.findall(b.split("TRACT:", 1)[1])
+                elif b.rstrip().endswith(","):
+                    pins += PIN8.findall(b)
+            pins += PIN8.findall(head)
+            if not pins:
+                buf = []
+                continue
+            body = head[m.end("tract"):]        # never read the tract id itself as acreage
+            am = ACRES_BEFORE_PIN.search(body)
+            if am:
+                acres = float(am.group(1))
+            else:
+                cands = ACRES_ANY.findall(body)
+                acres = float(cands[-1]) if cands else None
+            amts = [money(x) for x in MONEY.findall(tail)]
+            appr, spec, price, timber, ok = split_amounts(amts)
+            rows.append({
+                "tract": m.group("tract"), "acres": acres, "pins": list(dict.fromkeys(pins)),
+                "jurisdiction": section, "appraised": appr, "specials": spec, "price": price,
+                "timber": timber, "remarks": clean_remarks(tail), "parse_ok": ok, "from": "text",
+            })
+            buf = []
     return rows
+
+
+TRACT_ID = re.compile(r"^(?:[A-Z]\d{1,2}|\d{1,3}-\d{2})$")
+
+
+def _money_cell(c):
+    m = MONEY.findall(c or "")
+    return [money(x) for x in m]
+
+
+def parse_otc_tables(content):
+    """Read the list as tables (clean for most rows). Rows pdfplumber cannot split cleanly are skipped
+    here and picked up by the text reader."""
+    import pdfplumber
+    rows, section = [], ""
+    with pdfplumber.open(io.BytesIO(content)) as pdf:
+        for page in pdf.pages:
+            for tb in page.extract_tables():
+                for r in tb:
+                    if not r or len(r) < 9:
+                        continue
+                    c = [(x or "").strip() for x in r]
+                    if c[0] and not any(c[1:]):
+                        section = c[0].title().replace("Of", "of") if c[0].upper() == c[0] else section
+                        continue
+                    if not TRACT_ID.match(c[0]) or not PIN8.search(c[3]):
+                        continue
+                    vals = [v for col in (c[4], c[5], c[6]) for v in _money_cell(col)]
+                    timber = (_money_cell(c[8]) or [None])[0]
+                    appr, spec, price, _, ok = split_amounts(vals)
+                    try:
+                        acres = float(c[2]) if c[2] else None
+                    except ValueError:
+                        acres = None
+                    rows.append({
+                        "tract": c[0], "acres": acres, "pins": list(dict.fromkeys(PIN8.findall(c[3]))),
+                        "jurisdiction": section, "appraised": appr, "specials": spec, "price": price,
+                        "timber": timber, "remarks": re.sub(r"\s+", " ", c[7]).strip(), "parse_ok": ok, "from": "table",
+                    })
+    return rows
+
+
+def parse_list(content, pages_text):
+    """Table rows first, then any tract only the text reader found."""
+    try:
+        t = parse_otc_tables(content)
+    except Exception as e:                      # e.g. pdfplumber layout surprise: fall back to text only
+        print("table reader failed:", e)
+        t = []
+    seen = {r["tract"] for r in t}
+    return t + [r for r in parse_otc_text(pages_text) if r["tract"] not in seen]
 
 
 def pdf_pages_text(content):
@@ -248,7 +314,7 @@ def build_county(key, county, fetch=requests.get, geocoder=geocode):
     pages = pdf_pages_text(r.content)
     (ROOT / "debug").mkdir(exist_ok=True)
     (ROOT / "debug" / f"{key}_raw_text.txt").write_text("\n\n=====PAGE=====\n".join(pages))  # lets a human check the parse
-    rows = parse_otc_text(pages)
+    rows = parse_list(r.content, pages)
     sha = hashlib.sha256(r.content).hexdigest()[:16]
     min_acres = county.get("min_acres", MIN_ACRES)
     # Only look up tracts that could pass the size rule (or whose acreage the list leaves blank).
