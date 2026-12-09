@@ -243,7 +243,10 @@ def build_county(key, county, fetch=requests.get, geocoder=geocode):
     pdf_url, docs = find_pdf_links(county)
     r = fetch(pdf_url, headers=UA, timeout=90)
     r.raise_for_status()
-    rows = parse_otc_text(pdf_pages_text(r.content))
+    pages = pdf_pages_text(r.content)
+    (ROOT / "debug").mkdir(exist_ok=True)
+    (ROOT / "debug" / f"{key}_raw_text.txt").write_text("\n\n=====PAGE=====\n".join(pages))  # lets a human check the parse
+    rows = parse_otc_text(pages)
     sha = hashlib.sha256(r.content).hexdigest()[:16]
     min_acres = county.get("min_acres", MIN_ACRES)
     # Only look up tracts that could pass the size rule (or whose acreage the list leaves blank).
