@@ -23,6 +23,8 @@ from urllib.parse import urljoin
 
 import requests
 
+import access
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
 PROPS = DATA / "properties.json"
@@ -42,6 +44,11 @@ COUNTIES = {
         "link_words": ["tract list", "over the counter", "over-the-counter"],
         "parcel_layer": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/0",
         "parcel_pin_field": "PIN",
+        # used by the access check (see access.py)
+        "road_layer": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/6",
+        "row_layer": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/38",
+        "road_name_field": "FULL_NAME",
+        "road_class_field": "RDCODE",
         "map_url": "https://experience.arcgis.com/experience/3bb15d1aa96d46de81d352bc330dcd95/page/Home/",
         "property_search": "http://propertyinformation.crowwing.gov/",
         "auction_url": "https://www.publicsurplus.com/sms/browse/home",
@@ -355,6 +362,10 @@ def build_county(key, county, fetch=requests.get, geocoder=geocode):
             "parse_ok": row["parse_ok"],
             "source_url": pdf_url,
         })
+    session = requests.Session()
+    session.headers.update(UA)
+    for p in props:
+        p["access"] = access.assess(county, p, session)
     return props, {"pdf_url": pdf_url, "pdf_sha": sha, "docs": docs,
                    "parsed": len(rows), "too_small": len(rows) - len(wanted) + too_small}
 

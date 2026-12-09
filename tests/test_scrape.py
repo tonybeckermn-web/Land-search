@@ -62,6 +62,7 @@ GIS_ACRES = {"22330999": 12.5}
 def fake_geo(county, pins):
     return {p: {"geometry": sq, "attrs": {"OWNAME": "TAX FORFEITED", "Acres": GIS_ACRES.get(p, 5), "TDTDNM": "BAY LAKE"}} for p in pins}
 scrape.build_county.__defaults__ = (scrape.requests.get, fake_geo)
+scrape.access.assess = lambda county, prop, session: {"level": "unknown", "status": "unknown", "label": "stub"}
 scrape.MIN_TRACTS = 3
 assert scrape.main(["x", "crow_wing"]) == 0
 d = json.loads(scrape.PROPS.read_text())
