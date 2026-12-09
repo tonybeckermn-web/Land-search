@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "17 12 * * *"   # every day, about 6:17 AM Central
   workflow_dispatch: {}      # lets you run it by hand from the Actions tab
+  push:                      # also refresh whenever the scraper or this workflow changes
+    branches: [main]
+    paths: ["scraper/**", ".github/workflows/refresh.yml"]
 permissions:
   contents: write
   issues: write
