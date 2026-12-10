@@ -72,7 +72,7 @@ def _test_public_land():
     far = sq(-94.29, 46.5, -94.289, 46.501)
     class S:
         def post(self, url, data=None, timeout=0):
-            g = {"state": touching, "federal": far}[url.split("/")[-1]]
+            g = {"state": touching, "federal": far}[url.split("/")[-2]]
             class R:
                 def raise_for_status(self): pass
                 def json(self_): return {"features": [{"properties": {"OWNAME": "STATE OF MINNESOTA DNR"}, "geometry": g}]}
