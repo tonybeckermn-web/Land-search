@@ -110,12 +110,52 @@ def gis_query(session, layer_url, bbox, distance_m, fields, geometry=True):
     return j.get("features", [])
 
 
+PUBLIC_KINDS = {"state": "State land", "federal": "Federal land", "county": "County land", "municipal": "City/township land"}
+
+
+def public_land(county, session, bb, pe, proj, own, neighbors):
+    """Public-ownership polygons within 8 m of the tract edge, from the county's ownership layers.
+    Falls back to public-looking owner names on neighbouring parcels if a layer can't be read."""
+    out, seen = [], set()
+    for kind, url in (county.get("public_layers") or {}).items():
+        try:
+            for f in gis_query(session, url, bb, 10, "*"):
+                pr = f["properties"]
+                pin = str(pr.get(county["parcel_pin_field"]) or "")
+                if pin in own:
+                    continue
+                polys = [poly[0] for poly in _polys(f.get("geometry"))]
+                if not polys:
+                    continue
+                d = min_dist(pe, edges(polys, proj))
+                if d > 8:
+                    continue
+                owner = re.sub(r"\s+", " ", str(pr.get("OWNAME") or pr.get("OWNER") or PUBLIC_KINDS.get(kind, kind))).strip().title()
+                key = (kind, owner)
+                if key in seen:
+                    continue
+                seen.add(key)
+                out.append({"kind": kind, "owner": owner, "acres": pr.get("Acres")})
+        except Exception:
+            continue
+    have = {o["owner"].lower() for o in out}
+    for n in neighbors:
+        if n["public"] and n["owner"].lower() not in have:
+            low = n["owner"].lower()
+            kind = ("federal" if re.search(r"united states|usa|forest service|usfs", low) else
+                    "state" if re.search(r"state of|dnr|natural", low) else
+                    "municipal" if re.search(r"city of|township|twp|school", low) else "county")
+            out.append({"kind": kind, "owner": n["owner"], "acres": None})
+    order = {"state": 0, "federal": 1, "county": 2, "municipal": 3}
+    return sorted(out, key=lambda o: order.get(o["kind"], 9))
+
+
 # ------------------------------------------------------------------ the assessment
 def assess(county, prop, session):
     """Return an `access` dict for one property (never raises; failures become status 'unknown')."""
     flag = bool(NO_ACCESS_WORDS.search(prop.get("remarks") or ""))
     res = {"level": "unknown", "status": "unknown", "label": "Access not checked", "county_says_no_access": flag,
-           "roads": [], "row": [], "neighbors": [], "notes": []}
+           "roads": [], "row": [], "neighbors": [], "public_land": [], "notes": []}
     try:
         if not prop.get("geometry") or "road_layer" not in county:
             res["notes"].append("No parcel outline or road data available.")
@@ -162,6 +202,8 @@ def assess(county, prop, session):
                 o = re.sub(r"\s+", " ", (pr.get("OWNAME") or "unknown")).strip().title()
                 seen[o] = seen.get(o, 0) + 1
         res["neighbors"] = [{"owner": o, "parcels": n, "public": bool(PUBLIC_OWNER.search(o))} for o, n in sorted(seen.items())]
+        # 3b. public land that touches the tract (county, municipal, federal, state ownership layers)
+        res["public_land"] = public_land(county, session, bb, pe, proj, own, res["neighbors"])
         private_nb = [n for n in res["neighbors"] if not n["public"]]
         public_nb = [n for n in res["neighbors"] if n["public"]]
 

@@ -47,6 +47,12 @@ COUNTIES = {
         # used by the access check (see access.py)
         "road_layer": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/6",
         "row_layer": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/38",
+        "public_layers": {  # land-ownership group: who owns the land next to a tract
+            "state": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/62",
+            "federal": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/61",
+            "county": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/59",
+            "municipal": "https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/60",
+        },
         "road_name_field": "FULL_NAME",
         "road_class_field": "RDCODE",
         "map_url": "https://experience.arcgis.com/experience/3bb15d1aa96d46de81d352bc330dcd95/page/Home/",

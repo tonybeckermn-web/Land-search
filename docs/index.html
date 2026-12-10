@@ -40,6 +40,7 @@ main{flex:1;display:flex;min-height:0}
 .remarks{margin:6px 0 0;font-size:14.5px}
 .acc{margin:8px 0 0;padding:7px 10px;border-radius:8px;font-size:13.5px}
 .acc.green{background:#e4f4ea;color:#14532d}.acc.yellow{background:#fff4d6;color:#7a5200}.acc.red{background:#fde4e1;color:#8a1c12}.acc.unknown{background:#eee;color:#555}
+.pub{margin:6px 0 0;padding:6px 10px;border-radius:8px;font-size:13.5px;background:#e3eefb;color:#0d3b73}
 .remarks.none{color:var(--mute);font-size:13px}
 .legal{margin-top:6px;font-size:12.5px;color:var(--mute)}.legal summary{cursor:pointer;color:var(--accent);font-weight:600}
 .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
@@ -65,6 +66,7 @@ footer{padding:6px 12px;font-size:11.5px;color:var(--mute);background:var(--card
     <option value="priceh">Price: high to low</option><option value="acres">Acres: large to small</option>
   </select>
   <select id="acc"><option value="">Any access</option><option value="road">Touches a public road</option><option value="notred">Hide likely landlocked</option></select>
+  <select id="pub"><option value="">Any neighbors</option><option value="any">Touches public land</option><option value="state">Touches state land</option><option value="federal">Touches federal land</option></select>
   <label>Max $ <input type="number" id="maxp" inputmode="numeric" placeholder="any" step="5000"></label>
   <label>Min acres <input type="number" id="mina" inputmode="decimal" placeholder="any" step="0.5"></label>
   <label><input type="checkbox" id="onlynew"> New only</label>
@@ -145,6 +147,7 @@ function filtered(){
     if(!isNaN(ma)&&p.acres<ma)return false;
     if($("onlynew").checked&&!isNew(p))return false;
     const lv=p.access&&p.access.level; if($("acc").value==="road"&&lv!=="green")return false; if($("acc").value==="notred"&&lv==="red")return false;
+    const pl=(p.access&&p.access.public_land)||[], pv=$("pub").value; if(pv==="any"&&!pl.length)return false; if((pv==="state"||pv==="federal")&&!pl.some(x=>x.kind===pv))return false;
     if(q&&![p.jurisdiction,p.tract,p.pin,p.remarks,p.address,p.lake,p.description,p.county,p.access&&p.access.label].join(" ").toLowerCase().includes(q))return false;
     return true;});
   const s=$("sort").value;
@@ -159,7 +162,10 @@ function accHTML(p){
   const row=(a.row||[]).map(r=>esc((r.name||"unnamed")+(r.width?`, ${r.width} wide`:"")+(r.type?`, ${r.type}`:""))).join("; ");
   const nb=(a.neighbors||[]).map(n=>`${esc(n.owner)}${n.parcels>1?" ×"+n.parcels:""} <i>${n.public?"public":"private"}</i>`).join("; ");
   const notes=(a.notes||[]).map(n=>`<div>${esc(n)}</div>`).join("");
-  return `<div class="acc ${esc(a.level)}"><b>${icon} Access:</b> ${esc(a.label)}</div>
+  const KL={state:"State",federal:"Federal",county:"County",municipal:"City/township"};
+  const pl=(a.public_land||[]).map(x=>`${KL[x.kind]||esc(x.kind)}: ${esc(x.owner)}`).join("; ");
+  const plh=pl?`<div class="pub"><b>Touches public land:</b> ${pl}</div>`:"";
+  return `<div class="acc ${esc(a.level)}"><b>${icon} Access:</b> ${esc(a.label)}</div>${plh}
    <details class="legal"><summary>Access research</summary>
     ${roads?`<div><b>Nearest roads:</b> ${roads}</div>`:""}${row?`<div><b>Recorded road right-of-way nearby:</b> ${row}</div>`:""}
     ${nb?`<div><b>Bordering owners:</b> ${nb}</div>`:""}${notes}</details>`;
@@ -212,7 +218,7 @@ function select(id,fromMap){
 }
 function show(v){document.body.className="view-"+v;$("tl").classList.toggle("on",v==="list");$("tm").classList.toggle("on",v==="map");if(v==="map")setTimeout(()=>map.invalidateSize(),50)}
 $("tl").onclick=()=>show("list");$("tm").onclick=()=>show("map");
-["q","county","sort","acc","maxp","mina","onlynew","showgone"].forEach(id=>$(id).addEventListener("input",()=>{selected=null;render()}));
+["q","county","sort","acc","pub","maxp","mina","onlynew","showgone"].forEach(id=>$(id).addEventListener("input",()=>{selected=null;render()}));
 
 fetch("data/properties.json",{cache:"no-store"}).then(r=>r.json()).then(async d=>{
   DB=d; props=d.properties;

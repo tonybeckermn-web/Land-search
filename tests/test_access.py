@@ -59,3 +59,31 @@ class Bad:
     def post(s, *a, **k): raise RuntimeError("boom")
 r = access.assess(COUNTY, parcel, Bad()); assert r["status"] == "unknown" and "boom" in r["notes"][-1]
 print("ACCESS OK")
+
+
+# ---- public land adjacency
+def _test_public_land():
+    import access
+    proj = access.make_proj(46.5, -94.3)
+    sq = lambda x0, y0, x1, y1: {"type": "Polygon", "coordinates": [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]]}
+    tract = sq(-94.3, 46.5, -94.299, 46.501)
+    pe = access.parcel_edges({"geometry": tract, "lat": 46.5, "lng": -94.3}, proj)
+    touching = sq(-94.299, 46.5, -94.298, 46.501)      # shares an edge
+    far = sq(-94.29, 46.5, -94.289, 46.501)
+    class S:
+        def post(self, url, data=None, timeout=0):
+            g = {"state": touching, "federal": far}[url.split("/")[-1]]
+            class R:
+                def raise_for_status(self): pass
+                def json(self_): return {"features": [{"properties": {"OWNAME": "STATE OF MINNESOTA DNR"}, "geometry": g}]}
+            return R()
+    county = {"parcel_pin_field": "PIN", "public_layers": {"state": "x/state", "federal": "x/federal"}}
+    out = access.public_land(county, S(), (-94.3, 46.5, -94.299, 46.501), pe, proj, {"1"}, [])
+    assert [o["kind"] for o in out] == ["state"], out
+    out = access.public_land({"parcel_pin_field": "PIN"}, S(), (0, 0, 0, 0), pe, proj, set(),
+                             [{"owner": "City Of Nisswa", "parcels": 1, "public": True}])
+    assert out[0]["kind"] == "municipal", out
+
+
+_test_public_land()
+print("PUBLIC LAND OK")
