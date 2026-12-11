@@ -1,4 +1,19 @@
 {
- "date": "2026-12-10",
- "report": {}
+ "date": "2026-12-11",
+ "report": {
+  "crow_wing": {
+   "added": [],
+   "removed": [],
+   "price_changed": [],
+   "parsed": 161,
+   "kept": 46,
+   "under_min_acres": 115,
+   "amount_check_failed": [
+    "042-19",
+    "053-18"
+   ],
+   "no_parcel_match": [],
+   "new_documents": []
+  }
+ }
 }
