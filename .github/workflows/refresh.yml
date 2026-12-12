@@ -19,12 +19,19 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install requests pdfplumber
       - name: Scrape county lists
-        run: python scraper/scrape.py
+        id: scrape
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          mkdir -p debug
+          python -u scraper/scrape.py 2>&1 | tee debug/last_run.log
       - name: Describe what changed
         id: sum
+        if: steps.scrape.outcome == 'success'
         run: python scraper/summarize.py
         env: { GITHUB_REPOSITORY: "${{ github.repository }}" }
       - name: Commit data if it changed
+        if: always()
         run: |
           git config user.name "listing-bot"
           git config user.email "listing-bot@users.noreply.github.com"
@@ -34,3 +41,6 @@ jobs:
         if: steps.sum.outputs.has_new == 'true'
         run: gh issue create --title "New tax-forfeited listings $(date -u +%F)" --body-file issue_body.md
         env: { GH_TOKEN: "${{ github.token }}" }
+      - name: Fail the run if the scrape failed (the log is already saved)
+        if: steps.scrape.outcome == 'failure'
+        run: exit 1
