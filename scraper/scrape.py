@@ -412,6 +412,7 @@ def merge(old_props, new_props, county_key, source):
 def main(argv):
     keys = argv[1:] or list(COUNTIES)
     existing = load_existing()
+    before = json.loads(json.dumps(existing))   # untouched copy: merge() edits the old records in place
     props, report, meta = existing["properties"], {}, existing.get("sources", {})
     for key in keys:
         county = COUNTIES[key]
@@ -458,7 +459,7 @@ def main(argv):
                          "parcel_pin_field": COUNTIES[k]["parcel_pin_field"]} for k in COUNTIES} | extra_counties,
         "sources": meta, "properties": props}
     strip = lambda d: {k: v for k, v in d.items() if k != "updated"}
-    if existing.get("properties") and strip(existing) == strip(payload) and not existing.get("seed"):
+    if existing.get("properties") and strip(before) == strip(payload) and not existing.get("seed"):
         print("No change since last run; leaving files untouched.")
         CHANGES.write_text(json.dumps({"date": TODAY, "report": {}}, indent=1))
         return 0

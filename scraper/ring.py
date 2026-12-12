@@ -218,10 +218,15 @@ def section_polygon(session, plss, cache):
                 g = feats[0]["geometry"]
                 poly = g["coordinates"][0] if g["type"] == "Polygon" else g["coordinates"][0][0]
                 break
-    except Exception:
+    except Exception as e:
+        global LAST_ERROR
+        LAST_ERROR = repr(e)[:200]
         poly = None
     cache[key] = poly
     return poly
+
+
+LAST_ERROR = ""
 
 
 def sub_box(poly, legal):
@@ -254,7 +259,7 @@ def build(session, min_acres=MIN_ACRES):
     cache, props, small, unsized, unverified = {}, [], 0, 0, 0
     # health check of the location service, using a known section, so a broken lookup shows up in the report
     probe = section_polygon(session, (15, 137, 26), {})
-    stats["plss_probe"] = "ok" if probe else "failed"
+    stats["plss_probe"] = "ok" if probe else ("failed " + LAST_ERROR if LAST_ERROR else "failed: no matching section returned")
     for a in cands:
         if a["acres"] is None:
             unsized += 1
