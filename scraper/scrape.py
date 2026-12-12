@@ -446,6 +446,7 @@ def main(argv):
         print(f"[ring] {rstats}")
     except Exception as e:
         print(f"[ring] skipped this run, existing data kept: {e!r}")
+        meta["ring"] = {**(meta.get("ring") or {}), "last_error": repr(e)[:300], "last_error_date": TODAY}
     DATA.mkdir(parents=True, exist_ok=True)
     payload = {
         "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
