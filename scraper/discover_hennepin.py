@@ -64,7 +64,35 @@ def probe_portal():
     (OUT / "portal_network.json").write_text(json.dumps(seen, indent=1)[:2000000])
 
 
+def probe_api():
+    base = "https://public-hennepin.epropertyplus.com/landmgmtpub/remote/public/property/getPublishedProperties"
+    out = {}
+    for name, crit in (("all", []),):
+        try:
+            r = requests.get(base, params={"page": 1, "limit": 500, "json": json.dumps({"criterias": crit}),
+                                           "sort": json.dumps([{"property": "currentStatus", "direction": "ASC"}])}, timeout=60)
+            out[name] = {"status": r.status_code, "body": r.json() if r.ok else r.text[:2000]}
+        except Exception as e:
+            out[name] = str(e)
+    (OUT / "api_all.json").write_text(json.dumps(out)[:3000000])
+    try:
+        r = requests.get("https://public-hennepin.epropertyplus.com/landmgmtpub/remote/tenant/getPublicSettings", timeout=60)
+        (OUT / "public_settings.json").write_text(r.text[:400000])
+    except Exception as e:
+        (OUT / "public_settings.err").write_text(str(e))
+    g = {}
+    try:
+        base_g = "https://gis.hennepin.us/arcgis/rest/services/HennepinData/LAND_PROPERTY/MapServer/1"
+        g["layer"] = requests.get(base_g, params={"f": "json"}, timeout=40).json()
+        g["sample"] = requests.get(base_g + "/query", params={"where": "1=1", "outFields": "*", "resultRecordCount": 2,
+                                                              "returnGeometry": "false", "f": "json"}, timeout=40).json()
+    except Exception as e:
+        g["error"] = str(e)
+    (OUT / "gis_parcels.json").write_text(json.dumps(g)[:300000])
+
+
 if __name__ == "__main__":
+    probe_api()
     probe_gis()
     try:
         probe_portal()
