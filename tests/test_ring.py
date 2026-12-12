@@ -40,7 +40,7 @@ class S:
         return R(page("PART OF SE1/4 EX RD 3 120 30", "2,000"))
 props, counties, stats = ring.build(S())
 ids = {p["pin"]: p for p in props}
-assert stats["kept"] >= 1 and stats["no_size"] >= 1, stats
+assert stats["kept"] >= 1 and stats["no_size"] >= 1 and stats["size_unverified"] >= 1, stats
 assert all(p["acres"] >= 10 for p in props)
 assert any(p["acres"] == 40.0 for p in props), props
 assert all(k.startswith("ps_") for k in counties)

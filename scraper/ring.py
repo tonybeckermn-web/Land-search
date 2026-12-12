@@ -251,13 +251,19 @@ def slug(name):
 def build(session, min_acres=MIN_ACRES):
     """Return (props, counties_meta, report). Props already pass the size rule."""
     cands, stats = fetch_candidates(session)
-    cache, props, small, unsized = {}, [], 0, 0
+    cache, props, small, unsized, unverified = {}, [], 0, 0, 0
+    # health check of the location service, using a known section, so a broken lookup shows up in the report
+    probe = section_polygon(session, (15, 137, 26), {})
+    stats["plss_probe"] = "ok" if probe else "failed"
     for a in cands:
         if a["acres"] is None:
             unsized += 1
             continue
         if a["acres"] < min_acres:
             small += 1
+            continue
+        if not a["exact"]:                  # 'part of' / 'except' legals: the size is only an upper bound, so it is not trusted
+            unverified += 1
             continue
         geom = lat = lng = None
         if a["plss"]:
@@ -282,5 +288,5 @@ def build(session, min_acres=MIN_ACRES):
                                      "property_search": "https://www.publicsurplus.com/sms/browse/home",
                                      "auction_url": "https://www.publicsurplus.com/sms/browse/home",
                                      "sale_page": "https://www.publicsurplus.com/sms/browse/home"}
-    stats.update({"kept": len(props), "under_min_acres": small, "no_size": unsized})
+    stats.update({"kept": len(props), "under_min_acres": small, "no_size": unsized, "size_unverified": unverified})
     return props, counties, stats
