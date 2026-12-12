@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "report": {
   "crow_wing": {
    "added": [],
@@ -14,6 +14,16 @@
    ],
    "no_parcel_match": [],
    "new_documents": []
+  },
+  "ps_otter_tail": {
+   "added": [
+    "ps_otter_tail-72000230072902",
+    "ps_otter_tail-75000220148000",
+    "ps_otter_tail-75000220148001",
+    "ps_otter_tail-35000320262001"
+   ],
+   "removed": [],
+   "price_changed": []
   }
  }
 }
