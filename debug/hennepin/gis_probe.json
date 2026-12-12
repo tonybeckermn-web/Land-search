@@ -1,0 +1,213 @@
+{
+ "https://gis.hennepin.us/arcgis/rest/services": {
+  "currentVersion": 11.5,
+  "folders": [
+   "Geoprocessing",
+   "HennepinData",
+   "Imagery",
+   "ImageServices",
+   "Locators",
+   "Maps",
+   "Utilities"
+  ],
+  "services": []
+ },
+ "https://gis.hennepin.us/arcgis/rest/services/HennepinData": {
+  "currentVersion": 11.5,
+  "folders": [],
+  "services": [
+   {
+    "name": "HennepinData/BOUNDARIES",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/CLIMATE",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/ENVIRONMENT",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/HC_LANDCOVER",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/HEALTH",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/HEAT_WATCH",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/LAND_PROPERTY",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/LANDSLIDE_DATED",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/LANDSLIDE_UNDATED",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/PLACES",
+    "type": "MapServer"
+   },
+   {
+    "name": "HennepinData/TRANSPORTATION",
+    "type": "MapServer"
+   }
+  ]
+ },
+ "HennepinData/LAND_PROPERTY": {
+  "currentVersion": 11.5,
+  "cimVersion": "3.5.0",
+  "serviceDescription": "Datasets for Hennepin County AGOL and Hennepin County Open Data",
+  "mapName": "Layers",
+  "description": "Datasets for Hennepin County AGOL and Hennepin County Open Data",
+  "copyrightText": "",
+  "supportsDynamicLayers": true,
+  "layers": [
+   {
+    "id": 0,
+    "name": "Address Points",
+    "parentLayerId": -1,
+    "defaultVisibility": true,
+    "subLayerIds": null,
+    "minScale": 0,
+    "maxScale": 0,
+    "type": "Feature Layer",
+    "geometryType": "esriGeometryPoint",
+    "supportsDynamicLegends": true
+   },
+   {
+    "id": 1,
+    "name": "County Parcels",
+    "parentLayerId": -1,
+    "defaultVisibility": true,
+    "subLayerIds": null,
+    "minScale": 0,
+    "maxScale": 0,
+    "type": "Feature Layer",
+    "geometryType": "esriGeometryPolygon",
+    "supportsDynamicLegends": true
+   },
+   {
+    "id": 4,
+    "name": "PLS Points",
+    "parentLayerId": -1,
+    "defaultVisibility": true,
+    "subLayerIds": null,
+    "minScale": 0,
+    "maxScale": 0,
+    "type": "Feature Layer",
+    "geometryType": "esriGeometryPoint",
+    "supportsDynamicLegends": true
+   }
+  ],
+  "tables": [],
+  "spatialReference": {
+   "wkid": 26915,
+   "latestWkid": 26915,
+   "xyTolerance": 0.001,
+   "zTolerance": 2,
+   "mTolerance": 0.001,
+   "falseX": -5120900,
+   "falseY": -9998100,
+   "xyUnits": 450445547.3910538,
+   "falseZ": 0,
+   "zUnits": 1,
+   "falseM": -100000,
+   "mUnits": 10000
+  },
+  "singleFusedMapCache": false,
+  "initialExtent": {
+   "xmin": 478953.77365583205,
+   "ymin": 4980058.168666425,
+   "xmax": 479159.6207522672,
+   "ymax": 4980243.538826565,
+   "spatialReference": {
+    "wkid": 26915,
+    "latestWkid": 26915,
+    "xyTolerance": 0.001,
+    "zTolerance": 2,
+    "mTolerance": 0.001,
+    "falseX": -5120900,
+    "falseY": -9998100,
+    "xyUnits": 450445547.3910538,
+    "falseZ": 0,
+    "zUnits": 1,
+    "falseM": -100000,
+    "mUnits": 10000
+   }
+  },
+  "fullExtent": {
+   "xmin": 435270.6765999999,
+   "ymin": 4959189.902293116,
+   "xmax": 486260.0645000003,
+   "ymax": 5011210.369899999,
+   "spatialReference": {
+    "wkid": 26915,
+    "latestWkid": 26915,
+    "xyTolerance": 0.001,
+    "zTolerance": 2,
+    "mTolerance": 0.001,
+    "falseX": -5120900,
+    "falseY": -9998100,
+    "xyUnits": 450445547.3910538,
+    "falseZ": 0,
+    "zUnits": 1,
+    "falseM": -100000,
+    "mUnits": 10000
+   }
+  },
+  "datesInUnknownTimezone": false,
+  "minScale": 0,
+  "maxScale": 0,
+  "units": "esriMeters",
+  "supportedImageFormatTypes": "PNG32,PNG24,PNG,JPG,DIB,TIFF,EMF,PS,PDF,GIF,SVG,SVGZ,BMP",
+  "documentInfo": {
+   "Title": "LAND_PROPERTY.aprx",
+   "Author": "",
+   "Comments": "Datasets for Hennepin County AGOL and Hennepin County Open Data",
+   "Subject": "Datasets for Hennepin County AGOL and Hennepin County Open Data",
+   "Category": "",
+   "Version": "2.9.0",
+   "AntialiasingMode": "Fast",
+   "TextAntialiasingMode": "Force",
+   "Keywords": ""
+  },
+  "supportsQueryDomains": true,
+  "capabilities": "Map,Query,Data",
+  "supportedQueryFormats": "JSON, geoJSON, PBF",
+  "exportTilesAllowed": false,
+  "referenceScale": 0.0,
+  "supportsDatumTransformation": true,
+  "archivingInfo": {
+   "supportsHistoricMoment": false
+  },
+  "supportsClipping": true,
+  "supportsSpatialFilter": true,
+  "supportsTimeRelation": true,
+  "supportsQueryDataElements": true,
+  "mapUnits": {
+   "uwkid": 9001
+  },
+  "maxSelectionCount": 2000,
+  "maxRecordCount": 2000,
+  "maxImageHeight": 4096,
+  "maxImageWidth": 4096,
+  "supportedExtensions": "",
+  "resampling": false
+ },
+ "HennepinData/Parcels": {
+  "error": {
+   "code": 404,
+   "message": "Service not found",
+   "details": []
+  }
+ }
+}
