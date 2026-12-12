@@ -185,6 +185,7 @@ function cardHTML(p){
     <div class="title">${esc(p.county)} Co. · Tract ${esc(p.tract)} · ${esc(p.sale_type)}</div>
     <div class="meta">${esc(where)}</div>
     <div class="meta">${price} · Parcel ${esc(p.pin)}</div>
+    ${p.acres_note?`<div class="meta"><i>Size: ${esc(p.acres_note)}</i></div>`:""}${p.geometry_note?`<div class="meta"><i>${esc(p.geometry_note)}</i></div>`:""}
     ${accHTML(p)}
     ${p.remarks?`<p class="remarks"><b>Remarks:</b> ${esc(p.remarks)}</p>`:`<p class="remarks none">No remarks listed</p>`}
     ${p.timber?`<div class="meta">Timber value ${usd(p.timber)}</div>`:""}

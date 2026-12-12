@@ -24,6 +24,7 @@ from urllib.parse import urljoin
 import requests
 
 import access
+import ring
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "docs" / "data"
@@ -376,6 +377,10 @@ def build_county(key, county, fetch=requests.get, geocoder=geocode):
                    "parsed": len(rows), "too_small": len(rows) - len(wanted) + too_small}
 
 
+def county_min_acres():
+    return MIN_ACRES
+
+
 def merge(old_props, new_props, county_key, source):
     old = {p["id"]: p for p in old_props if p.get("county_key") == county_key}
     others = [p for p in old_props if p.get("county_key") != county_key]
@@ -428,6 +433,19 @@ def main(argv):
         report[key] = rep
         print(f"[{key}] read {src['parsed']}, kept {len(new_props)} (>= {county.get('min_acres', MIN_ACRES)} ac); +{len(rep['added'])} new, -{len(rep['removed'])} gone; "
               f"{len(no_geo)} without map match; {len(bad)} amount checks failed")
+    extra_counties = {k: v for k, v in (existing.get("counties") or {}).items() if k.startswith("ps_")}
+    try:
+        rs = requests.Session()
+        rs.headers.update(UA)
+        rprops, rcounties, rstats = ring.build(rs, county_min_acres())
+        extra_counties.update(rcounties)
+        for key in sorted({p["county_key"] for p in props if str(p.get("county_key", "")).startswith("ps_")} | set(rcounties)):
+            props, rep = merge(props, [p for p in rprops if p["county_key"] == key], key, {})
+            report[key] = rep
+        meta["ring"] = rstats
+        print(f"[ring] {rstats}")
+    except Exception as e:
+        print(f"[ring] skipped this run, existing data kept: {e!r}")
     DATA.mkdir(parents=True, exist_ok=True)
     payload = {
         "updated": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
@@ -436,7 +454,7 @@ def main(argv):
                          "auction_url": COUNTIES[k]["auction_url"],
                          "sale_page": COUNTIES[k]["sale_page"],
                          "parcel_layer": COUNTIES[k]["parcel_layer"],
-                         "parcel_pin_field": COUNTIES[k]["parcel_pin_field"]} for k in COUNTIES},
+                         "parcel_pin_field": COUNTIES[k]["parcel_pin_field"]} for k in COUNTIES} | extra_counties,
         "sources": meta, "properties": props}
     strip = lambda d: {k: v for k, v in d.items() if k != "updated"}
     if existing.get("properties") and strip(existing) == strip(payload) and not existing.get("seed"):
