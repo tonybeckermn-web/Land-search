@@ -1,0 +1,128 @@
+{
+ "log": {
+  "all_mn_cat15_p1": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/browse/cataucs?catid=15&page=1",
+   "status": 200,
+   "len": 238650
+  },
+  "all_mn_cat15_p2": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/browse/cataucs?catid=15&page=2",
+   "status": 200,
+   "len": 241876
+  },
+  "all_mn_cat15_p3": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/browse/cataucs?catid=15&page=3",
+   "status": 200,
+   "len": 160300
+  },
+  "all_mn_cat1506_p1": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/browse/cataucs?catid=1506&page=1",
+   "status": 200,
+   "len": 239511
+  },
+  "all_mn_cat1506_p2": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/browse/cataucs?catid=1506&page=2",
+   "status": 200,
+   "len": 192984
+  },
+  "all_mn_cat1506_p3": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/browse/cataucs?catid=1506&page=3",
+   "status": 200,
+   "len": 134317
+  },
+  "agency_wright": {
+   "url": "https://www.publicsurplus.com/sms/wrightcore,mn/browse/cataucs?catid=15",
+   "status": 200,
+   "len": 134456
+  },
+  "agency_stearns": {
+   "url": "https://www.publicsurplus.com/sms/stearnsco,mn/browse/home",
+   "status": 200,
+   "len": 122812
+  },
+  "agency_mcleod": {
+   "url": "https://www.publicsurplus.com/sms/mcleodco,mn/list/current?orgid=54058",
+   "status": 200,
+   "len": 45825
+  },
+  "agency_renville": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/browse/cataucs?catid=15",
+   "status": 200,
+   "len": 239096
+  },
+  "auction_4123051": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123051",
+   "status": 200,
+   "len": 69948
+  },
+  "auction_4123053": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123053",
+   "status": 200,
+   "len": 71558
+  },
+  "auction_4123058": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123058",
+   "status": 200,
+   "len": 71542
+  },
+  "auction_4123060": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123060",
+   "status": 200,
+   "len": 70055
+  },
+  "auction_4123063": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123063",
+   "status": 200,
+   "len": 70066
+  },
+  "auction_4123064": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123064",
+   "status": 200,
+   "len": 69984
+  },
+  "auction_4123066": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123066",
+   "status": 200,
+   "len": 69991
+  },
+  "auction_4123070": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123070",
+   "status": 200,
+   "len": 69684
+  },
+  "auction_4123072": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123072",
+   "status": 200,
+   "len": 69914
+  },
+  "auction_4123075": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123075",
+   "status": 200,
+   "len": 69965
+  },
+  "auction_4123076": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123076",
+   "status": 200,
+   "len": 71324
+  },
+  "auction_4123077": {
+   "url": "https://www.publicsurplus.com/sms/all,mn/auction/view?auc=4123077",
+   "status": 200,
+   "len": 71280
+  }
+ },
+ "ids": [
+  "4123051",
+  "4123053",
+  "4123058",
+  "4123060",
+  "4123063",
+  "4123064",
+  "4123066",
+  "4123070",
+  "4123072",
+  "4123075",
+  "4123076",
+  "4123077"
+ ]
+}
