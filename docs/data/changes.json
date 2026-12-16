@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "report": {
   "crow_wing": {
    "added": [],
@@ -13,7 +13,12 @@
     "053-18"
    ],
    "no_parcel_match": [],
-   "new_documents": []
+   "new_documents": [
+    {
+     "url": "https://www.crowwing.gov/DocumentCenter/View/23837/OTC-TF-Tract-List-120826?bidId=",
+     "label": "Over-the-Counter Tract List"
+    }
+   ]
   },
   "ps_otter_tail": {
    "added": [],

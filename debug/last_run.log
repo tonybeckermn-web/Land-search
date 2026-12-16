@@ -1,15 +1,2 @@
-Traceback (most recent call last):
-  File "/home/runner/work/Land-search/Land-search/scraper/scrape.py", line 472, in <module>
-    sys.exit(main(sys.argv))
-             ^^^^^^^^^^^^^^
-  File "/home/runner/work/Land-search/Land-search/scraper/scrape.py", line 419, in main
-    new_props, src = build_county(key, county)
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Land-search/Land-search/scraper/scrape.py", line 338, in build_county
-    geo = geocoder(county, [p for row in wanted for p in row["pins"]])
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Land-search/Land-search/scraper/scrape.py", line 297, in geocode
-    r.raise_for_status()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
-    raise HTTPError(http_error_msg, response=self)
-requests.exceptions.HTTPError: 500 Server Error: Internal Server Error for url: https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer/0/query?where=PIN+IN+%28%2711020538%27%2C%2714010518%27%2C%2721330599%27%2C%2722130538%27%2C%2722130562%27%2C%2722130563%27%2C%2722320524%27%2C%2722320527%27%2C%2722330504%27%2C%2722330505%27%2C%2722330506%27%2C%2722330507%27%2C%2728230510%27%2C%2730200500%27%2C%2730200501%27%2C%2740070575%27%2C%2740070798%27%2C%2750010568%27%2C%2750010569%27%2C%2757340504%27%2C%2757340505%27%2C%2757340506%27%2C%2757340507%27%2C%2757340513%27%2C%2758020514%27%2C%2758020515%27%2C%2758020516%27%2C%2758030511%27%2C%2760010509%27%2C%2760130505%27%2C%2760150516%27%2C%2760230515%27%2C%2760240524%27%2C%2760340509%27%2C%2768310524%27%2C%2771140700%27%2C%2771140709%27%2C%2773170508%27%2C%2774160517%27%2C%2778100515%27%29&outFields=PIN%2CTDTDNM%2CPHYSADDR%2CPHYSCITY%2CAcres%2CLEGAL%2CPLDESC%2CLOTNBR%2CBLOCKNBR%2CAPLAKN%2CLKLAKD%2CESTTOTVAL%2COWNAME&returnGeometry=true&outSR=4326&f=geojson
+[crow_wing] read 161, kept 46 (>= 10 ac); +0 new, -0 gone; 0 without map match; 2 amount checks failed
+[ring] {'listed': 65, 'scanned': 52, 'in_ring': 44, 'plss_probe': 'failed StopIteration()', 'kept': 0, 'under_min_acres': 13, 'no_size': 27, 'size_unverified': 4}
