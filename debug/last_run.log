@@ -1,2 +1,2 @@
 [crow_wing] read 161, kept 46 (>= 10 ac); +0 new, -0 gone; 0 without map match; 2 amount checks failed
-[ring] {'listed': 29, 'scanned': 16, 'in_ring': 9, 'plss_probe': 'failed StopIteration()', 'kept': 0, 'under_min_acres': 9, 'no_size': 0, 'size_unverified': 0}
+[ring] {'listed': 21, 'scanned': 12, 'in_ring': 9, 'plss_probe': 'failed StopIteration()', 'kept': 0, 'under_min_acres': 9, 'no_size': 0, 'size_unverified': 0}
