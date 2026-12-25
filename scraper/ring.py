@@ -204,27 +204,31 @@ def fetch_candidates(session):
 
 # ---------------------------------------------------------------- location (PLSS section -> approximate outline)
 def section_polygon(session, plss, cache):
+    """Outline of one PLSS section from the BLM national service (layer 2 = PLSS Section).
+    Township/range ids are the number times ten, e.g. T48N R24W -> MN050480N0240W0. All sections of the
+    township are fetched and the wanted one is picked by number, so the exact id format is not critical."""
+    global LAST_ERROR
     sec, twp, rng = plss
     key = (sec, twp, rng)
     if key in cache:
         return cache[key]
     poly = None
     try:
-        meta = session.get(BLM, params={"f": "json"}, timeout=40).json()
-        layer = next(l["id"] for l in meta["layers"] if "first division" in l["name"].lower())
-        plssid = f"MN05{twp:04d}N{rng:03d}0W0"
-        for where in (f"PLSSID='{plssid}' AND FRSTDIVNO='{sec:02d}'", f"PLSSID LIKE 'MN05{twp:04d}N%{rng:03d}%W%' AND FRSTDIVNO='{sec:02d}'"):
-            r = session.get(f"{BLM}/{layer}/query", params={"where": where, "outFields": "PLSSID,FRSTDIVNO", "returnGeometry": "true",
-                                                              "outSR": 4326, "f": "geojson"}, timeout=40).json()
-            feats = r.get("features") or []
-            if feats:
-                g = feats[0]["geometry"]
-                poly = g["coordinates"][0] if g["type"] == "Polygon" else g["coordinates"][0][0]
+        for where in (f"PLSSID LIKE 'MN05{twp * 10:04d}N{rng * 10:04d}W%'", f"PLSSID LIKE 'MN%{twp * 10:04d}N{rng * 10:04d}W%'"):
+            r = session.get(f"{BLM}/2/query", params={"where": where, "outFields": "PLSSID,FRSTDIVNO", "returnGeometry": "true",
+                                                      "outSR": 4326, "f": "geojson", "resultRecordCount": 80}, timeout=60).json()
+            for f in r.get("features") or []:
+                n = re.sub(r"\D", "", str(f["properties"].get("FRSTDIVNO") or ""))
+                if n and int(n) == sec and f.get("geometry"):
+                    g = f["geometry"]
+                    poly = g["coordinates"][0] if g["type"] == "Polygon" else g["coordinates"][0][0]
+                    break
+            if poly:
                 break
+        if not poly:
+            LAST_ERROR = f"no section {sec} for T{twp} R{rng} in BLM data"
     except Exception as e:
-        global LAST_ERROR
         LAST_ERROR = repr(e)[:200]
-        poly = None
     cache[key] = poly
     return poly
 
