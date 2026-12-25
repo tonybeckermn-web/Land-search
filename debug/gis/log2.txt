@@ -1,0 +1,14 @@
+200 597 https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/2/query?where=PLSSID+LIKE+%27MN05048%25%27&outFields=PLSSID,FRSTDIVID,FRSTDIVNO,FRSTDIVTXT&resultRecordCount=6&returnGeometry=false&f=json
+    '{"displayFieldName":"PLSSID","fieldAliases":{"PLSSID":"Township Identifier","FRSTDIVID":"First Division Identifier","FRSTDIVNO":"First Division Number","FRSTDIVTXT":"First Division Type Text"},"fields":[{"name":"PLSSID","type":"esriFieldTypeString","alias":"Township Identifier","length":50},{"name":"FRSTDIVID","type":"esriFieldTypeString","alias":"First Division Identifier","length":50},{"name":"F'
+200 72 https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/2/query?where=STATEABBR%3D%27MN%27&outFields=PLSSID,FRSTDIVID,FRSTDIVNO&resultRecordCount=3&returnGeometry=false&f=json
+    '{"error":{"code":400,"message":"Failed to execute query.","details":[]}}'
+200 7266 https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/2?f=json
+    '{"currentVersion":11.5,"cimVersion":"3.5.0","id":2,"name":"PLSS Section","type":"Feature Layer","description":"The PLSS First Division feature class is the sections and other types of divisions that divide the PLSS Townships. This dataset represents the GIS Version of the Public Land Survey System including both rectangular and non-rectangular surveys. The primary source for the data is cadastral '
+200 62 https://gisweb.aitkincountymn.gov/arcgis/rest/services/ACLD?f=json
+    '{"error":{"code":499,"message":"Token Required","details":[]}}'
+200 62 https://gisweb.aitkincountymn.gov/arcgis/rest/services/Hosted?f=json
+    '{"error":{"code":499,"message":"Token Required","details":[]}}'
+200 107 https://gisweb.aitkincountymn.gov/arcgis/rest/services/Forestry?f=json
+    '{"currentVersion":11.5,"folders":[],"services":[{"name":"Forestry/FeatureLayerClipper","type":"GPServer"}]}'
+200 3822 https://gisweb.aitkincountymn.gov/arcgis/rest/services?f=json
+    '{"currentVersion":11.5,"folders":["ACLD","Forestry","Hosted","Sheriff","Utilities"],"services":[{"name":"2004Imagery","type":"MapServer"},{"name":"2005Imagery","type":"MapServer"},{"name":"2006Imagery","type":"MapServer"},{"name":"2007_CIR_Imagery","type":"MapServer"},{"name":"2020Imagery","type":"MapServer"},{"name":"2023PictometryImagery","type":"MapServer"},{"name":"2024PictometryImagery","type'
