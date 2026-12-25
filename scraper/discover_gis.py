@@ -11,18 +11,12 @@ def get(u, **kw):
     except Exception as e:
         log.append(f"ERR {u} {e!r}")
 BLM = "https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer"
-r = get(BLM + "?f=json")
-get("https://gis.blm.gov/arcgis/rest/services/Cadastral?f=json")
-get("https://gis.blm.gov/arcgis/rest/services?f=json")
-get("https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/layers?f=json")
-for i in (1, 2, 3):
-    get(f"{BLM}/{i}?f=json")
-# MN-specific / alternative PLSS sources
-get("https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer/2/query?where=PLSSID%3D%27MN050480N0240W0%27+AND+FRSTDIVNO%3D%2705%27&outFields=*&f=geojson&returnGeometry=true")
-get("https://services.arcgis.com/P3ePLMYs2RVChkJx/arcgis/rest/services?f=json")
-# Aitkin
-for u in ["https://gisweb.aitkincountymn.gov/arcgis/rest/services?f=json", "https://gis.aitkincountymn.gov/arcgis/rest/services?f=json",
-          "https://gisweb.aitkincountymn.gov/link/wab/", "https://aitkincountymn.maps.arcgis.com/sharing/rest/search?q=parcels&f=json&num=10"]:
-    get(u)
-(OUT / "log.txt").write_text("\n".join(log))
+get(BLM + "/2/query?where=PLSSID+LIKE+%27MN05048%25%27&outFields=PLSSID,FRSTDIVID,FRSTDIVNO,FRSTDIVTXT&resultRecordCount=6&returnGeometry=false&f=json")
+get(BLM + "/2/query?where=STATEABBR%3D%27MN%27&outFields=PLSSID,FRSTDIVID,FRSTDIVNO&resultRecordCount=3&returnGeometry=false&f=json")
+get(BLM + "/2?f=json")
+AI = "https://gisweb.aitkincountymn.gov/arcgis/rest/services"
+for f in ("ACLD", "Hosted", "Forestry"):
+    get(f"{AI}/{f}?f=json")
+get(AI + "?f=json")
+(OUT / "log2.txt").write_text("\n".join(log))
 print("\n".join(log))
