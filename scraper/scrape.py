@@ -440,6 +440,11 @@ def main(argv):
         rs = requests.Session()
         rs.headers.update(UA)
         rprops, rcounties, rstats = ring.build(rs, county_min_acres())
+        try:
+            oprops, ocounties, ostats = own.build(rs, county_min_acres())
+            rprops, rcounties, rstats["own"] = rprops + oprops, {**rcounties, **ocounties}, ostats
+        except Exception as e:
+            rstats["own"] = {"error": repr(e)[:200]}
         extra_counties.update(rcounties)
         for key in sorted({p["county_key"] for p in props if str(p.get("county_key", "")).startswith("ps_")} | set(rcounties)):
             props, rep = merge(props, [p for p in rprops if p["county_key"] == key], key, {})
