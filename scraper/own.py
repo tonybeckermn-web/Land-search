@@ -148,13 +148,18 @@ def becker(session):
     html = session.get(site["page"], timeout=60).text
     m = re.search(r"Next sale:?\s*(?:<[^>]+>\s*)*([A-Za-z]+,?\s+[A-Za-z]+\s+\d{1,2},\s+20\d\d)", html, re.I)
     sale_date = parse_date(m.group(1)) if m else None
-    cands, urls = [], []
+    cands, urls, folders = [], [], []
     for txt, url in links(html, site["page"]):
         low = url.lower()
-        if "/land_sales/" in low and low.endswith(".pdf") and "adjacent" not in low and "resolution" not in low and "terms" not in low and "notice" not in low:
+        fm = re.search(r"/land_sales/(\d{2}-\d{2}-\d{4})/", url)
+        if fm and parse_date(fm.group(1)):
+            folders.append((parse_date(fm.group(1)), url))
+    if folders and not sale_date:
+        sale_date = max(d for d, _ in folders)          # newest sale folder on the page
+    for d, url in folders:
+        low = url.lower()
+        if d == sale_date and low.endswith(".pdf") and not any(w in low for w in ("adjacent", "resolution", "terms", "notice")):
             urls.append(url)
-            if not sale_date:
-                sale_date = parse_date(re.search(r"/land_sales/([\d-]+)/", url).group(1)) if re.search(r"/land_sales/([\d-]+)/", url) else None
     stats = {"sale_date": str(sale_date), "parcel_pdfs": len(urls)}
     if not sale_date or sale_date < today():
         stats["skipped"] = "listed sale date has passed or is unknown; the county has not posted a newer one"
