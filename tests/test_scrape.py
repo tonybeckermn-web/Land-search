@@ -66,6 +66,7 @@ scrape.access.assess = lambda county, prop, session: {"level": "unknown", "statu
 def _no_ring(*a, **k):
     raise RuntimeError("ring stubbed in tests")
 scrape.ring.build = _no_ring
+scrape.own.build = lambda *a, **k: ([], {}, {})
 scrape.MIN_TRACTS = 3
 assert scrape.main(["x", "crow_wing"]) == 0
 d = json.loads(scrape.PROPS.read_text())
