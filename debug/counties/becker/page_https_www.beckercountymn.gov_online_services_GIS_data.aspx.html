@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+
+<!--[if lt IE 7 ]><html lang="en" class="ie6 no-js"><![endif]-->
+<!--[if IE 7 ]><html lang="en" class="ie7 no-js"><![endif]-->
+<!--[if IE 8 ]><html lang="en" class="ie8 no-js"><![endif]-->
+<!--[if (gte IE 9)|!(IE)]><!--><html lang="en" class="no-js"><!--<![endif]-->
+
+<head>
+<!--<meta http-equiv="X-UA-Compatible" content="IE=edge" />-->
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="format-detection" content="telephone=no" /><meta name="ZOOMPAGEBOOST" content="5" /><title>
+	GIS &amp Parcel Data Downloads
+</title>
+
+<script type="text/javascript" src="//ajax.googleapis.com/ajax/libs/jquery/1.9.1/jquery.min.js"></script>
+<script type="text/javascript">if(!$('html').hasClass('ie6')){$('html').removeClass('no-js')}</script>
+
+<link href="//fonts.googleapis.com/css?family=Open+Sans%7COpen+Sans+Condensed:300,700" rel="stylesheet" type="text/css" /><link href="/css/styles(v1.2.8).css" rel="stylesheet" type="text/css" /><link href="/fontello/css/fontello(v11519).css" rel="stylesheet" type="text/css" />
+
+<!--[if (gte IE 9) | (IEMobile)]><!-->
+<link rel="stylesheet" href="/css/unsemantic-grid-responsive-no-ie7.css" type="text/css" />
+<!--<![endif]-->
+
+<!--[if (lt IE 8)]>
+<link href="/fontello/css/fontello-ie7.css" rel="stylesheet" type="text/css" />
+<![endif]-->
+
+<!--[if lte IE 6]>
+<h4 class="c"><strong>* Sorry, this version of Internet Explorer is outdated and no longer supported for this website *</strong></h4>
+<style type="text/css">
+	a.helper, #menu-stripe, #menu-wrapper {display:none}
+	#mobile-menu-link {position:relative;display:block !important;z-index:99}
+</style>
+<![endif]-->
+
+
+	
+	<style type="text/css">
+.spotlight {
+	border-top:#663 6px double;
+	border-bottom:#663 6px double;
+	padding:.2em .5em;
+	color:#663;
+	margin-bottom:1.5em;
+}
+.lidar {
+	border:#663 1px solid;
+	padding:1em 1em .5em 1em;
+	color:#663;
+	width:80%;
+	margin:auto;
+}
+
+.table-container {
+    width: 80%;
+    margin: auto;
+}
+table {
+	width:100%;
+}
+th, td  {
+	border:1px #663 solid;
+	padding:.2em;
+}
+th {
+	font-weight:bold;
+	padding:.4em;
+}
+.col1 {
+	text-align:left;
+}
+.col2, .col3 {
+	text-align:right;
+	white-space:nowrap;
+}
+td.col4 {
+    padding: 0;
+    background:url('/images/rbga-50,75,37,20.png');
+    background:rgba(50,75,37,.2);
+}
+td.col4 a {
+    display:block;
+    color:rgb(50,75,37);
+    font-size:1.5em;
+    text-align:center;
+}
+td.col4 a:hover, td.col4 a:focus {
+    background:url('/images/rbga-50,75,37,50.png');
+    background:rgba(50,75,37,.5);
+}
+.dl {
+    display: none;
+}
+
+@media only screen and (max-width: 767px) {
+
+    .table-container {
+        width: 100%;
+    }
+	td {
+		padding:0;
+		line-height:1.9em;
+	}
+	tr.odd-color {
+		background:none;
+	}
+    td.col1 {
+	    margin-top:1em;
+	    border-top:1px #663 solid !important;
+	    background:rgba(102,102,51,.6);
+	    font-size:1.1em;
+	    font-weight:bold;
+    }
+	td:before {
+		background:rgba(102,102,51,.2);
+		display:block;
+		float:left;
+		min-width:25%;
+		height:100%;
+		padding-right:1em;
+		padding-left:.2em;
+		margin-right:.5em;
+		line-height:1.9em;
+	}
+	td.col1:before {
+		content:"\00a0";
+		background:none;
+		min-width:0;
+		padding:0;
+		margin:0;
+	}
+	td.col2:before {
+		content:"File Date*:";
+	}
+	td.col3:before {
+		content:"File Size:";
+	}
+    td.col4 {
+        text-align:center !important;
+    }
+    td.col4 a {
+        display: inline-block;
+        width:8em;
+        line-height:1.2em;
+    }
+    .dl {
+        font-size:.6em;
+        display:inline;
+    }
+}
+
+</style>
+
+
+
+<!--[if (lte IE 8)]>
+<link rel="stylesheet" href="/css/ie-desktop(v1.1).css" type="text/css" /><link rel="stylesheet" media="print" href="/css/ie-print(v1.1).css" type="text/css" />
+<![endif]-->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-H526H41JBE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-H526H41JBE');
+</script>
+
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-40570290-1']);
+  _gaq.push(['_trackPageview']);
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+</script>
+
+</head>
+<body id="BodyTag" class="loading">
+<!--ZOOMSTOP-->
+
+<div id="top">
+	<a class="skip-link" href="#main-content">Skip link #1:<br>Skip to main content</a>
+	<a class="skip-link" href="#footer-top">Skip link #2:<br>Skip to site menu &amp; tools (index, search, contact)</a>
+	
+	<!--<div id="alert-banner" style="background-color:#c00;color:yellow"><div class="grid-container c"><img src="/dept/public_health/images/covid-icon2-yellow.png" alt="" style="height:1.5em;vertical-align:middle"/> COVID-19 Response - <a href="/dept/public_health/covid19.aspx" style="color:yellow;text-decoration:underline">more information</a></div></div>-->
+	
+	<div id="header-wrapper-bg">
+		<div id="banner-wrapper" class="grid-container grid-parent">
+			<div class="grid-50 name-img"><a id="hp-link" href="/default.aspx" title="Go to Home Page"><img class ="resp" alt="Go to Becker County Home Page" src="/images/Becker-County.jpg" style="margin:5px 0px;max-width:100%"></a></div>
+			<div class="grid-50 hide-on-mobile">
+				<div class="grid-parent">
+					<div class="grid-25"><a id="az-helper-link" class="helper" href="/a-z_info.aspx"><i class="icon-az-outline"></i><span class="helper-text">A-Z Info</span></a>
+						<div id="az-help" class="helper-menu">
+							<div class="helper-content">
+								<div class="title"><a href="#CloseItem"><span class="sr-text">Close A-Z Info submenu</span><i class="icon-cancel"></i></a>A-Z Index of Information</div>
+								<div class="info" style="float:left;width:35%">
+									<p>Jump to the index page and quickly find listings for information on our website.</p><p>Choose the first letter of the keyword you would like to search for:</p>
+								</div>
+								<ul>
+									<li><a href="/a-z_info.aspx#A">A</a></li><li><a href="/a-z_info.aspx#B">B</a></li><li><a href="/a-z_info.aspx#C">C</a></li><li><a href="/a-z_info.aspx#D">D</a></li><li><a href="/a-z_info.aspx#E">E</a></li><li><a href="/a-z_info.aspx#F">F</a></li><li><a href="/a-z_info.aspx#G">G</a></li><li><a href="/a-z_info.aspx#H">H</a></li><li><a href="/a-z_info.aspx#I">I</a></li><li><a href="/a-z_info.aspx#J">J</a></li><li><a href="/a-z_info.aspx#K">K</a></li><li><a href="/a-z_info.aspx#L">L</a></li><li><a href="/a-z_info.aspx#M">M</a></li><li><a href="/a-z_info.aspx#N">N</a></li><li><a href="/a-z_info.aspx#O">O</a></li><li><a href="/a-z_info.aspx#P">P</a></li><li><a href="/a-z_info.aspx#Q">Q</a></li><li><a href="/a-z_info.aspx#R">R</a></li><li><a href="/a-z_info.aspx#S">S</a></li><li><a href="/a-z_info.aspx#T">T</a></li><li><a href="/a-z_info.aspx#U">U</a></li><li><a href="/a-z_info.aspx#V">V</a></li><li><a href="/a-z_info.aspx#W">W</a></li><li><a href="/a-z_info.aspx#X">X</a></li><li><a href="/a-z_info.aspx#Y">Y</a></li><li><a href="/a-z_info.aspx#Z">Z</a></li>
+								</ul>
+							</div>
+						</div>
+					</div>
+					<div class="grid-25"><a id="search-helper-link" class="helper" href="/search/search.aspx"><i class="icon-search"></i><span class="helper-text">Search</span></a>
+						<div id="search-help" class="helper-menu">
+							<div class="helper-content">
+								<div class="title"><a href="#CloseItem"><span class="sr-text">Close Search submenu</span><i class="icon-cancel"></i></a>Search the Website</div>
+								<div class="info">
+									Enter your search term(s) and click the 'Search' button.
+								</div>
+								<form method="get" action="/search/search.aspx" style="padding:3% 6% 6% 6%;text-align:center;"><input type="hidden" name="zoom_cat[]" value="0" /><label for="zoom_query" class="sr-text">Search terms</label><input type="text" id="zoom_query" name="zoom_query" title="Enter search terms" style="width:70%;height:1.8em;" />&nbsp;&nbsp;&nbsp;<input type="submit" value="Search" class="helper-btn" /></form>
+							</div>
+						</div>
+					</div>
+					<div class="grid-25"><a id="cal-helper-link" class="helper" href="https://calendar.google.com/calendar/embed?ctz=America%2FChicago&title=Becker%20County%20Calendar&showCalendars=0&src=beckercounty%40gmail.com&color=%23853104&src=uru5gknvfdo6rrm8ne3jau6qok%40group.calendar.google.com&color=%23125A12&src=en.usa%23holiday%40group.v.calendar.google.com&color=%232952A3" target="_blank"><i class="icon-calendar"></i><span class="helper-text">Calendar</span></a></div>
+					<div class="grid-25"><a id="dept-helper-link" class="helper" href="/dept/"><i class="icon-phone"></i><span class="helper-text">Contact</span></a>
+						<div id="dept-help" class="helper-menu">
+							<div class="helper-content">
+								<div class="title"><a href="#CloseItem"><span class="sr-text">Close Contact Us submenu</span><i class="icon-cancel"></i></a>Contact Us</div>
+								<div class="info">
+									Choose how you wish to contact us:<a id="email-btn" class="helper-btn" href="#ShowEmail" style="margin-left:1.4em">@ Email</a><a id="phone-btn" class="helper-btn" href="#ShowPhone" style="margin-left:1.4em"># Phone</a>
+								</div>
+								<div></div>
+							</div>
+						</div>
+					</div>
+				</div>				
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="menu-stripe" class="hide-on-mobile"></div>
+<div id="menu-wrapper" class="grid-container hide-on-mobile">
+	<div class="grid-80 prefix-10 suffix-10 grid-parent">
+		<div class="grid-25"><a id="gov-menu-link" class="main-menu-tile" href="/government/"><span>Government</span><i class="icon-town-hall"></i></a><div id="gov-menu" class="dd-menu l"><a class="cancel" href="#CloseItem"><span class="sr-text">Close Government submenu</span><i class="icon-cancel"></i></a></div></div>
+		<div class="grid-25"><a id="dept-menu-link" class="main-menu-tile" href="/dept/"><span>Departments</span><i class="icon-sitemap"></i></a><div id="dept-menu" class="dd-menu l"><a class="cancel" href="#CloseItem"><span class="sr-text">Close Departments submenu</span><i class="icon-cancel"></i></a></div></div>
+		<div class="grid-25"><a id="os-menu-link" class="main-menu-tile" href="/online_services/"><span>Online Services</span><i class="icon-desktop"></i></a><div id="os-menu" class="dd-menu r"><a class="cancel" href="#CloseItem"><span class="sr-text">Close Online Services submenu</span><i class="icon-cancel"></i></a></div></div>
+		<div class="grid-25"><a id="oc-menu-link" class="main-menu-tile" href="/our_county/"><span>Our County</span><i class="icon-info-circled"></i></a><div id="oc-menu" class="dd-menu r"><a class="cancel" href="#CloseItem"><span class="sr-text">Close Our County submenu</span><i class="icon-cancel"></i></a></div></div>
+	</div>
+</div>
+
+
+<form method="post" action="/online_services/GIS_data.aspx" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="/wEPDwUKLTY3NDg0NTc0MQ9kFgJmD2QWAmYPZBYCAgQPFgIeBWNsYXNzBQdsb2FkaW5nFgICAQ8WAh4GYWN0aW9uBR4vb25saW5lX3NlcnZpY2VzL0dJU19kYXRhLmFzcHgWAgIDD2QWAgIBD2QWAgIBDxYCHgRUZXh0BYUxPHRhYmxlIGlkPSJnaXMtZmlsZXMiIGNsYXNzPSJyZXNwIj48dHIgY2xhc3M9Imhkci1jb2xvciI+PHRoIGNsYXNzPSJjb2wxIj5GaWxlIE5hbWU8L3RoPjx0aCBjbGFzcz0iY29sMiI+RmlsZSBEYXRlKjwvdGg+PHRoIGNsYXNzPSJjb2wzIj5GaWxlIFNpemU8L3RoPjx0aCBjbGFzcz0iY29sNCI+RG93bmxvYWQ8L3RoPjwvdHI+PHRyPjx0ZCBjbGFzcz0iY29sMSI+QWRkcmVzc1BvaW50cy56aXA8L3RkPjx0ZCBjbGFzcz0iY29sMiI+MTIvMjAvMjAyNjwvdGQ+PHRkIGNsYXNzPSJjb2wzIj40IE1CPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy9BZGRyZXNzUG9pbnRzLnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPmJsb2Nrcy56aXA8L3RkPjx0ZCBjbGFzcz0iY29sMiI+MTIvMjAvMjAyNjwvdGQ+PHRkIGNsYXNzPSJjb2wzIj44MDkuNCBLQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvYmxvY2tzLnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPmNvcm5lcnMuemlwPC90ZD48dGQgY2xhc3M9ImNvbDIiPjEyLzIwLzIwMjY8L3RkPjx0ZCBjbGFzcz0iY29sMyI+ODMuNiBLQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvY29ybmVycy56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj5jb3VudHkuemlwPC90ZD48dGQgY2xhc3M9ImNvbDIiPjEyLzIwLzIwMjY8L3RkPjx0ZCBjbGFzcz0iY29sMyI+MTEuMSBLQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvY291bnR5LnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPmdlb21vcnBoLnppcDwvdGQ+PHRkIGNsYXNzPSJjb2wyIj4wMS8xOC8yMDE3PC90ZD48dGQgY2xhc3M9ImNvbDMiPjU3Ny43IEtCPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy9nZW9tb3JwaC56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj5oeWRyb19saW5lLnppcDwvdGQ+PHRkIGNsYXNzPSJjb2wyIj4xMi8yMC8yMDI2PC90ZD48dGQgY2xhc3M9ImNvbDMiPjMuNyBNQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvaHlkcm9fbGluZS56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj5sYWtlcy56aXA8L3RkPjx0ZCBjbGFzcz0iY29sMiI+MTIvMjAvMjAyNjwvdGQ+PHRkIGNsYXNzPSJjb2wzIj4zLjIgTUI8L3RkPjx0ZCBjbGFzcz0iY29sNCI+PGEgaHJlZj0iaHR0cHM6Ly9naXMtc2VydmVyLmNvLmJlY2tlci5tbi51cy9kYXRhL2dpcy9zaGFwZWZpbGVzL2xha2VzLnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPmxhbmRfdXNlLnppcDwvdGQ+PHRkIGNsYXNzPSJjb2wyIj4wMS8xOC8yMDE3PC90ZD48dGQgY2xhc3M9ImNvbDMiPjIzIE1CPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy9sYW5kX3VzZS56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj5sb3RzLnppcDwvdGQ+PHRkIGNsYXNzPSJjb2wyIj4xMi8yMC8yMDI2PC90ZD48dGQgY2xhc3M9ImNvbDMiPjEuOCBNQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvbG90cy56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj5tdW5pY2lwYWwuemlwPC90ZD48dGQgY2xhc3M9ImNvbDIiPjEyLzIwLzIwMjY8L3RkPjx0ZCBjbGFzcz0iY29sMyI+MzAuMSBLQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvbXVuaWNpcGFsLnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPnBhcmNlbHMuemlwPC90ZD48dGQgY2xhc3M9ImNvbDIiPjEyLzIwLzIwMjY8L3RkPjx0ZCBjbGFzcz0iY29sMyI+OS4zIE1CPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy9wYXJjZWxzLnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPnF1YXJ0ZXJxdWFydGVyLnppcDwvdGQ+PHRkIGNsYXNzPSJjb2wyIj4xMi8yMC8yMDI2PC90ZD48dGQgY2xhc3M9ImNvbDMiPjQuMyBNQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvcXVhcnRlcnF1YXJ0ZXIuemlwIj48c3BhbiBjbGFzcz0iZGwiPkRvd25sb2FkPGJyPjwvc3Bhbj48aSBjbGFzcz0iaWNvbi1kb3dubG9hZCI+PC9pPjwvYT48L3RkPjwvdHI+PHRyPjx0ZCBjbGFzcz0iY29sMSI+cmVjeWNsaW5nX3NpdGVzLnppcDwvdGQ+PHRkIGNsYXNzPSJjb2wyIj4xMi8yMC8yMDI2PC90ZD48dGQgY2xhc3M9ImNvbDMiPjQuMiBLQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvcmVjeWNsaW5nX3NpdGVzLnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPlJvYWRDZW50ZXJsaW5lcy56aXA8L3RkPjx0ZCBjbGFzcz0iY29sMiI+MTIvMjAvMjAyNjwvdGQ+PHRkIGNsYXNzPSJjb2wzIj4xLjggTUI8L3RkPjx0ZCBjbGFzcz0iY29sNCI+PGEgaHJlZj0iaHR0cHM6Ly9naXMtc2VydmVyLmNvLmJlY2tlci5tbi51cy9kYXRhL2dpcy9zaGFwZWZpbGVzL1JvYWRDZW50ZXJsaW5lcy56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj5zY2hvb2xfZGlzdHJpY3RzLnppcDwvdGQ+PHRkIGNsYXNzPSJjb2wyIj4xMi8yMC8yMDI2PC90ZD48dGQgY2xhc3M9ImNvbDMiPjYyIEtCPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy9zY2hvb2xfZGlzdHJpY3RzLnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPnNlY3Rpb25zLnppcDwvdGQ+PHRkIGNsYXNzPSJjb2wyIj4xMi8yMC8yMDI2PC90ZD48dGQgY2xhc3M9ImNvbDMiPjM2My40IEtCPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy9zZWN0aW9ucy56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj5zb2lscy56aXA8L3RkPjx0ZCBjbGFzcz0iY29sMiI+MDEvMTgvMjAxNzwvdGQ+PHRkIGNsYXNzPSJjb2wzIj4zMi41IE1CPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy9zb2lscy56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj5zdWJkaXZpc2lvbnMuemlwPC90ZD48dGQgY2xhc3M9ImNvbDIiPjEyLzIwLzIwMjY8L3RkPjx0ZCBjbGFzcz0iY29sMyI+NzAyLjQgS0I8L3RkPjx0ZCBjbGFzcz0iY29sNCI+PGEgaHJlZj0iaHR0cHM6Ly9naXMtc2VydmVyLmNvLmJlY2tlci5tbi51cy9kYXRhL2dpcy9zaGFwZWZpbGVzL3N1YmRpdmlzaW9ucy56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj50b3duc2hpcHMuemlwPC90ZD48dGQgY2xhc3M9ImNvbDIiPjEyLzIwLzIwMjY8L3RkPjx0ZCBjbGFzcz0iY29sMyI+NjYuNCBLQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvdG93bnNoaXBzLnppcCI+PHNwYW4gY2xhc3M9ImRsIj5Eb3dubG9hZDxicj48L3NwYW4+PGkgY2xhc3M9Imljb24tZG93bmxvYWQiPjwvaT48L2E+PC90ZD48L3RyPjx0cj48dGQgY2xhc3M9ImNvbDEiPndhdGVyc2hlZF9tZ210X2Rpc3RyaWN0cy56aXA8L3RkPjx0ZCBjbGFzcz0iY29sMiI+MDEvMTgvMjAxNzwvdGQ+PHRkIGNsYXNzPSJjb2wzIj4yNy4xIEtCPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy93YXRlcnNoZWRfbWdtdF9kaXN0cmljdHMuemlwIj48c3BhbiBjbGFzcz0iZGwiPkRvd25sb2FkPGJyPjwvc3Bhbj48aSBjbGFzcz0iaWNvbi1kb3dubG9hZCI+PC9pPjwvYT48L3RkPjwvdHI+PHRyPjx0ZCBjbGFzcz0iY29sMSI+d2F0ZXJzaGVkcy56aXA8L3RkPjx0ZCBjbGFzcz0iY29sMiI+MDEvMTgvMjAxNzwvdGQ+PHRkIGNsYXNzPSJjb2wzIj4yMzIuMSBLQjwvdGQ+PHRkIGNsYXNzPSJjb2w0Ij48YSBocmVmPSJodHRwczovL2dpcy1zZXJ2ZXIuY28uYmVja2VyLm1uLnVzL2RhdGEvZ2lzL3NoYXBlZmlsZXMvd2F0ZXJzaGVkcy56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48dHI+PHRkIGNsYXNzPSJjb2wxIj53ZXRsYW5kcy56aXA8L3RkPjx0ZCBjbGFzcz0iY29sMiI+MDEvMTgvMjAxNzwvdGQ+PHRkIGNsYXNzPSJjb2wzIj40Ni40IE1CPC90ZD48dGQgY2xhc3M9ImNvbDQiPjxhIGhyZWY9Imh0dHBzOi8vZ2lzLXNlcnZlci5jby5iZWNrZXIubW4udXMvZGF0YS9naXMvc2hhcGVmaWxlcy93ZXRsYW5kcy56aXAiPjxzcGFuIGNsYXNzPSJkbCI+RG93bmxvYWQ8YnI+PC9zcGFuPjxpIGNsYXNzPSJpY29uLWRvd25sb2FkIj48L2k+PC9hPjwvdGQ+PC90cj48L3RhYmxlPmRkpsOha+1i1GPqIyWyNRsddnDV/lBOmtU2iHeqbM8YhDk=" />
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D2EB3F2B" />
+</div>
+
+<div id="mobile-menu-link" class="grid-container hide-on-desktop"><a href="#footer-top">Go To Main Menu &amp; Tools&nbsp;<span class="nobr"><i class="icon-menu"></i><i class="icon-down-big"></i></span></a></div>
+
+
+<!--ZOOMRESTART-->
+<div id="page-wrapper" class="grid-container">
+
+	<div id="main-content" class="grid-100 page-content">
+		<div class="sm-links"><a href="https://www.facebook.com/BeckerCounty" target="_blank" title="Visit Becker County on Facebook"><span class="sr-text">Visit the Becker County Facebook page</span><i class="icon-smfb-squared"></i></a></div>
+        
+	<h1>GIS &amp; Parcel Data Downloads</h1>
+
+<p>Becker County is providing GIS and Parcel data available for download.</p>
+
+<p>The GIS data files below, which represent 'layers' within our GIS system, are zipped packages containing ESRI&reg; shapefiles. To make
+use of this GIS data, you would need specialized software that can read and display shapefile data. Becker County uses
+ArcGIS&reg; Desktop and Server software from ESRI to work with our ever growing GIS system.</p>
+
+<div class="spotlight">		
+<p class="mb05"><strong>DISCLAIMER:</strong> THE DATA BELOW IS PROVIDED "AS IS" WITH NO GUARANTEE OR REPRESENTATION ABOUT THE ACCURACY, CURRENCY, SUITABILITY,
+PERFORMANCE, MERCHANTABILITY, RELIABILITY, OR FITNESS OF THE DATA FOR ANY PARTICULAR PURPOSE. Becker Co., MN, shall not be liable
+for any direct, indirect, special, incidental, compensatory or consequential damages or third party claims resulting from the use
+of this data, even if Becker Co., MN, has been advised of the possibility of such potential loss or damage. This data may not be
+used in states that do not allow the exclusion or limitation of incidental or consequential damages. </p>
+</div>
+
+<div class="table-container">
+	<h2>Parcel Data</h2>
+	<div class="parcel_data mb25">
+		<p>The 'zipped' database file below is an Access database file that contains <strong>ALL</strong> the tabular information that is publicly available and displayed on our
+		'<a class="txt" href="https://gis-server.co.becker.mn.us/www/parcel_search.aspx" target="_blank">Parcel Information</a>' system - everything
+		from owners, addresses, land details, building details, sales, permits, etc. The database tables can, of course, be analyzed and queried
+		in the Microsoft Access application, and individual tables can also be opened in Microsoft Excel. Also, for GIS analysis, tables
+		from this database file can be joined to the Parcels GIS shapefile below for including additional parcel data.<!--For a guide that explains some of the
+		details within this database (tables and fields), please see the following page: <a href="db_details.aspx>BeckerParcels.mdb details</a>.--></p>
+
+		<div class="full-link"><a href="https://gis-server.co.becker.mn.us/data/gis/BeckerParcels.zip" target="_blank"><i class="icon-link"></i>Becker County Parcel Information Database</a></div>
+		
+	</div>
+</div>
+
+<div class="table-container">
+	<h2>GIS Data</h2>
+    <p>Coordinate System for data files:<br>
+    <span class="e">NAD 1983 State Plane Minnesota Central Zone FIPS 2202, Feet</span></p>
+
+    <table id="gis-files" class="resp"><tr class="hdr-color"><th class="col1">File Name</th><th class="col2">File Date*</th><th class="col3">File Size</th><th class="col4">Download</th></tr><tr><td class="col1">AddressPoints.zip</td><td class="col2">12/20/2026</td><td class="col3">4 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/AddressPoints.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">blocks.zip</td><td class="col2">12/20/2026</td><td class="col3">809.4 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/blocks.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">corners.zip</td><td class="col2">12/20/2026</td><td class="col3">83.6 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/corners.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">county.zip</td><td class="col2">12/20/2026</td><td class="col3">11.1 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/county.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">geomorph.zip</td><td class="col2">01/18/2017</td><td class="col3">577.7 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/geomorph.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">hydro_line.zip</td><td class="col2">12/20/2026</td><td class="col3">3.7 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/hydro_line.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">lakes.zip</td><td class="col2">12/20/2026</td><td class="col3">3.2 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/lakes.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">land_use.zip</td><td class="col2">01/18/2017</td><td class="col3">23 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/land_use.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">lots.zip</td><td class="col2">12/20/2026</td><td class="col3">1.8 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/lots.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">municipal.zip</td><td class="col2">12/20/2026</td><td class="col3">30.1 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/municipal.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">parcels.zip</td><td class="col2">12/20/2026</td><td class="col3">9.3 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/parcels.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">quarterquarter.zip</td><td class="col2">12/20/2026</td><td class="col3">4.3 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/quarterquarter.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">recycling_sites.zip</td><td class="col2">12/20/2026</td><td class="col3">4.2 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/recycling_sites.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">RoadCenterlines.zip</td><td class="col2">12/20/2026</td><td class="col3">1.8 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/RoadCenterlines.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">school_districts.zip</td><td class="col2">12/20/2026</td><td class="col3">62 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/school_districts.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">sections.zip</td><td class="col2">12/20/2026</td><td class="col3">363.4 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/sections.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">soils.zip</td><td class="col2">01/18/2017</td><td class="col3">32.5 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/soils.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">subdivisions.zip</td><td class="col2">12/20/2026</td><td class="col3">702.4 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/subdivisions.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">townships.zip</td><td class="col2">12/20/2026</td><td class="col3">66.4 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/townships.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">watershed_mgmt_districts.zip</td><td class="col2">01/18/2017</td><td class="col3">27.1 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/watershed_mgmt_districts.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">watersheds.zip</td><td class="col2">01/18/2017</td><td class="col3">232.1 KB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/watersheds.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr><tr><td class="col1">wetlands.zip</td><td class="col2">01/18/2017</td><td class="col3">46.4 MB</td><td class="col4"><a href="https://gis-server.co.becker.mn.us/data/gis/shapefiles/wetlands.zip"><span class="dl">Download<br></span><i class="icon-download"></i></a></td></tr></table>
+
+    <p class="small">*Data files that get updated most frequently will be automatically created and saved to this site every weekend. Data files
+    with infrequent changes will be updated here as required.</p>
+</div>
+
+<div class="lidar clay-bg mb15">
+	<p class="mb15">Also available - <strong>LiDAR</strong> elevation data for Becker County. Visit the International Water
+	Institute's <a href="https://gisapps.iwinst.org/map-portal/" target="_blank" class="txt">map portal</a>.</p>
+</div>
+
+
+    </div>
+
+</div>
+<!--ZOOMSTOP-->
+
+
+<div id="window-bottom">
+<div id="top-wrapper" class="footer-wrapper">
+	<div id="footer-top" class="grid-container">
+		<div class="grid-20 mobile-grid-100"><a class="footer-helper" href="#top"><i class="icon-up-big"></i><span class="hide-on-desktop">Back to </span>Page Top</a></div >
+		<div class="grid-20 mobile-grid-50"><a class="footer-helper" href="/a-z_info.aspx"><i class="icon-az-outline"></i>&nbsp;A-Z Info</a></div >
+		<div class="grid-20 mobile-grid-50"><a class="footer-helper" href="/search/search.aspx"><i class="icon-search"></i>Search</a></div >
+		<div class="grid-20 mobile-grid-50"><a class="footer-helper" href="https://calendar.google.com/calendar/embed?ctz=America%2FChicago&title=Becker%20County%20Calendar&showCalendars=0&src=beckercounty%40gmail.com&color=%23853104&src=uru5gknvfdo6rrm8ne3jau6qok%40group.calendar.google.com&color=%23125A12&src=en.usa%23holiday%40group.v.calendar.google.com&color=%232952A3" target="_blank"><i class="icon-calendar"></i>Calendar</a></div >
+		<div class="grid-20 mobile-grid-50"><a class="footer-helper" href="/dept/"><i class="icon-phone"></i>Contact</a></div >
+	</div>
+</div>
+<div class="footer-wrapper">
+	<div id="footer-main" class="grid-container">
+		<div class="grid-33">
+			<div id="gov" class="footer-menu">
+				<div class="title">Government<i class="icon-town-hall"></i></div>
+				<ul class="links">
+					<li><a href="/government/">Government Main Page</a></li>
+					<li><a href="/government/commissioners/">Commissioners</a></li>
+					<li class="indent"><a href="/government/commissioners/district1.aspx">District 1 - Erica Jepson</a></li>
+					<li class="indent"><a href="/government/commissioners/district2.aspx">District 2 - David Meyer</a></li>
+					<li class="indent"><a href="/government/commissioners/district3.aspx">District 3 - Phil Hansen</a></li>
+					<li class="indent"><a href="/government/commissioners/district4.aspx">District 4 - Richard Vareberg</a></li>
+					<li class="indent"><a href="/government/commissioners/district5.aspx">District 5 - Barry Nelson</a></li>
+					<li><a href="/government/meetings/">Meeting Agendas/Minutes</a></li>
+					<li class="indent"><a href="/government/meetings/board_commissioners/">Board of County Commissioners</a></li>
+					<li class="indent"><a href="/government/meetings/eda/">Economic Development Authority</a></li>
+					<li class="indent"><a href="/government/meetings/planning_zoning/board_adjustments/">Board of Adjustments</a></li>
+					<li class="indent"><a href="/government/meetings/planning_zoning/planning_commission/">Planning Commission</a></li>
+					<li class="indent"><a href="/government/meetings/BSWCD/">BSWCD Board of Supervisors</a></li>
+					<li class="indent"><a href="/government/meetings/RAC/">Recreational Advisory Committee</a></li>
+					<li><a href="/government/ordinances/">Ordinances</a></li>
+					<li><a href="/government/citizen_boards/">Citizen Advisory Boards</a></li>
+					<li><a href="/dept/auditor_treasurer/twp_city_info.aspx">Township &amp; City Information</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="grid-33">
+			<div id="dept" class="footer-menu">
+				<div class="title">Departments<i class="icon-sitemap"></i></div>
+				<ul class="links">
+					<li><a class="dept-page" href="/dept/">Departments Main Page</a></li>
+					<li><a class="dept-page" href="/dept/administrator/">Administrator</a><a class="dept-email" href="mailto:carrie.smith@co.becker.mn.us" title="carrie.smith@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467201" title="CLICK TO DIAL (if supported by your device)">218-846-7201</a></li>
+					<li><a class="dept-page" href="/dept/assessor/">Assessor</a><a class="dept-email" href="mailto:lee.brekke@co.becker.mn.us" title="lee.brekke@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467300" title="CLICK TO DIAL (if supported by your device)">218-846-7300</a></li>
+					<li><a class="dept-page" href="/dept/attorney/">Attorney</a><a class="dept-email" href="mailto:bcattorney@co.becker.mn.us" title="bcattorney@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188476590" title="CLICK TO DIAL (if supported by your device)">218-847-6590</a></li>
+					<li><a class="dept-page" href="/dept/auditor_treasurer/">Auditor-Treasurer</a><a class="dept-email" href="mailto:mary.hendrickson@beckercountymn.gov" title="mary.hendrickson@beckercountymn.gov">Send Email</a><a class="dept-phone" href="tel:2188467311" title="CLICK TO DIAL (if supported by your device)">218-846-7311</a></li>
+					<li><a class="dept-page" href="/dept/court_administrator/">Court Administrator</a><a class="dept-email" href="mailto:beckercourts@courts.state.mn.us" title="beckercourts@courts.state.mn.us">Send Email</a><a class="dept-phone" href="tel:2188465040" title="CLICK TO DIAL (if supported by your device)">218-846-5040</a></li>
+					<li><a class="dept-page" href="/dept/eda/">Economic Development Authority</a><a class="dept-email" href="mailto:cody.piper@co.becker.mn.us" title="cody.piper@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467330" title="CLICK TO DIAL (if supported by your device)">218-846-7330</a></li>
+					<li><a class="dept-page" href="/dept/emergency_management/">Emergency Management</a><a class="dept-email" href="mailto:adam.douglas@co.becker.mn.us" title="adam.douglas@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188472661" title="CLICK TO DIAL (if supported by your device)">218-847-2661</a></li>
+					<li><a class="dept-page" href="/dept/environmental_services/">Environmental Services</a><a class="dept-email" href="mailto:steve.skoog@co.becker.mn.us" title="steve.skoog@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467310" title="CLICK TO DIAL (if supported by your device)">218-846-7310</a></li>
+					<li><a class="dept-page" href="http://www3.extension.umn.edu/county/becker" target="_blank">Extension</a><a class="dept-email" href="mailto:mnext-becker@umn.edu" title="mnext-becker@umn.edu">Send Email</a><a class="dept-phone" href="tel:2188467328" title="CLICK TO DIAL (if supported by your device)">218-846-7328</a></li>
+					<li><a class="dept-page" href="/dept/highway/">Highway</a><a class="dept-email" href="mailto:jim.olson@co.becker.mn.us" title="jim.olson@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188474463" title="CLICK TO DIAL (if supported by your device)">218-847-4463</a></li>
+					<li><a class="dept-page" href="/dept/housing/">Housing Authority</a><a class="dept-phone" href="tel:2188475641" title="CLICK TO DIAL (if supported by your device)">218-847-5641</a></li>
+					<li><a class="dept-page" href="/dept/human_resources/">Human Resources</a><a class="dept-email" href="mailto:teaira.christen@co.becker.mn.us" title="teaira.christen@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467309" title="CLICK TO DIAL (if supported by your device)">218-846-7309</a></li>
+					<li><a class="dept-page" href="/dept/human_services/">Human Services</a><a class="dept-email" href="mailto:denise.warren@co.becker.mn.us" title="denise.warren@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188475628" title="CLICK TO DIAL (if supported by your device)">218-847-5628</a></li>
+					<li><a class="dept-page" href="/dept/information_technology/">Information Technology</a><a class="dept-email" href="mailto:judy.dodd@co.becker.mn.us" title="judy.dodd@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467230" title="CLICK TO DIAL (if supported by your device)">218-846-7230</a></li>
+					<li><a class="dept-page" href="/dept/law_library/">Law Library</a><a class="dept-email" href="mailto:josh@szhlegal.com" title="josh@szhlegal.com">Send Email</a></li>
+					<li><a class="dept-page" href="/dept/motor_vehicle/">Motor Vehicle</a><a class="dept-email" href="mailto:motorvehicle@co.becker.mn.us" title="motorvehicle@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467308" title="CLICK TO DIAL (if supported by your device)">218-846-7308</a></li>
+					<li><a class="dept-page" href="/dept/natural_resource/">Natural Resource Management</a><a class="dept-email" href="mailto:mitch.lundeen@co.becker.mn.us" title="mitch.lundeen@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188470099" title="CLICK TO DIAL (if supported by your device)">218-847-0099</a></li>
+					<li><a class="dept-page" href="/dept/parks_recreation/">Parks and Recreation</a><a class="dept-email" href="mailto:mitch.lundeen@co.becker.mn.us" title="mitch.lundeen@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188470099" title="CLICK TO DIAL (if supported by your device)">218-847-0099</a></li>
+					<li><a class="dept-page" href="/dept/planning_zoning/">Planning &amp; Zoning</a><a class="dept-email" href="mailto:kyle.vareberg@co.becker.mn.us" title="kyle.vareberg@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467314" title="CLICK TO DIAL (if supported by your device)">218-846-7314</a></li>
+					<li><a class="dept-page" href="/dept/probation/">Probation</a><a class="dept-email" href="mailto:brian.m.rubenstein@state.mn.us" title="brian.m.rubenstein@state.mn.us">Send Email</a><a class="dept-phone" href="tel:2188468330" title="CLICK TO DIAL (if supported by your device)">218-846-8330</a></li>
+					<li><a class="dept-page" href="/dept/public_health/">Public Health</a><a class="dept-email" href="mailto:amanda.kumpula@co.becker.mn.us" title="amanda.kumpula@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188475628" title="CLICK TO DIAL (if supported by your device)">218-847-5628</a></li>
+					<li><a class="dept-page" href="/dept/recorder/">Recorder</a><a class="dept-email" href="mailto:recorder@co.becker.mn.us" title="recorder@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467304" title="CLICK TO DIAL (if supported by your device)">218-846-7304</a></li>
+					<li><a class="dept-page" href="/dept/sheriff/">Sheriff's Office &amp; Jail</a><a class="dept-email" href="mailto:todd.glander@co.becker.mn.us" title="todd.glander@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188472661" title="CLICK TO DIAL (if supported by your device)">218-847-2661</a></li>
+					<li><a class="dept-page" href="/dept/soil_water/">Soil &amp; Water Conservation District</a><a class="dept-email" href="mailto:bryan.malone@co.becker.mn.us" title="bryan.malone@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467360" title="CLICK TO DIAL (if supported by your device)">218-846-7360</a></li>
+					<li><a class="dept-page" href="http://www.sunnysidecarecenter.com/" target="_blank">Sunnyside Care Center</a><a class="dept-email" href="mailto:ashleymcnally@ecumen.org" title="ashleymcnally@ecumen.org">Send Email</a><a class="dept-phone" href="tel:2182385944" title="CLICK TO DIAL (if supported by your device)">218-238-5944</a></li>
+					<li><a class="dept-page" href="/dept/transit/">Transit</a><a class="dept-email" href="mailto:kevin.johnson@co.becker.mn.us" title="kevin.johnson@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188471674" title="CLICK TO DIAL (if supported by your device)">218-847-1674</a></li>
+					<li><a class="dept-page" href="/dept/veterans_service/">Veterans Service</a><a class="dept-email" href="mailto:vso@co.becker.mn.us" title="vso@co.becker.mn.us">Send Email</a><a class="dept-phone" href="tel:2188467312" title="CLICK TO DIAL (if supported by your device)">218-846-7312</a></li>
+				</ul>
+			</div>
+		</div>
+		<div class="grid-33">
+			<div id="os" class="footer-menu">
+				<div class="title">Online Services<i class="icon-desktop"></i></div>
+				<ul class="links">
+					<li><a href="/online_services/">Online Services Main Page</a></li>
+					<li><a href="https://gis-server.co.becker.mn.us/link/wab/index.html" target="_blank">GIS Map - NEW &amp; Mobile Friendly</a></li>
+					<li><a href="https://gis-server.co.becker.mn.us/link/jsfe/index.aspx" target="_blank">GIS Map - Legacy Version</a></li>
+					<li><a href="https://becker.maps.arcgis.com/apps/webappviewer/index.html?id=c43706f9d7044602b226d730f5cc59d4" target="_blank">Lake Access Map</a></li>
+					<li><a href="https://becker.maps.arcgis.com/apps/webappviewer/index.html?id=bc9f513733864c3690af51bb778b9d5a" target="_blank">Recycling Locations Map</a></li>
+					<li><a href="/online_services/GIS_data.aspx">GIS &amp; Parcel Data Downloads</a></li>
+					<li><a href="https://gis-server.co.becker.mn.us/www/parcel_search.aspx" target="_blank">Parcel &amp; Tax Information</a></li>
+					<li><a href="/dept/auditor_treasurer/tax_statements_online.aspx">Tax Statements Online</a></li>
+					<li><a href="/dept/recorder/plats_online.aspx">Plats Online</a></li>
+					<li><a href="/dept/recorder/surveys_online.aspx">Surveys Online</a></li>
+					<li><a href="/dept/recorder/corners_online.aspx">Corner Certificates Online</a></li>
+					<li><a href="/dept/recorder/road_orders_online.aspx">Road Orders Online</a></li>
+					<li><a href="https://permitting.schneidergis.com/jurisdiction/332d61b7-62a9-4a7a-ab5a-307de7ea76ab" target="_blank">Zoning Permit Applications</a></li>
+					<li><a href="https://gis-server.co.becker.mn.us/www/permit_search.aspx" target="_blank">Zoning Permit Search</a></li>
+					<li><a href="https://gis-server.co.becker.mn.us/www/sales_search.aspx" target="_blank">Sales Search</a></li>
+					<li><a href="/dept/planning_zoning/imaging.aspx">Imaged Files - Septic</a></li>
+					<li><a href="/dept/planning_zoning/land_use.aspx">Land Use/Zoning Districts</a></li>
+					<li><a href="https://www.officialpayments.com/pc_entry_standard.jsp?productId=7217021060441446868953963690170" target="_blank">Pay Property Tax Online</a></li>
+					<li><a href="https://idocmarket.com/" target="_blank">iDoc Document System</a></li>
+				</ul>
+			</div>
+			<div class="hide-on-mobile" style="height:4em;"></div>
+			<div id="oc" class="footer-menu">
+				<div class="title">Our County<i class="icon-info-circled"></i></div>
+				<ul class="links">
+					<li><a href="/our_county/">Our County Main Page</a></li>
+					<li><a href="/dept/auditor_treasurer/twp_city_info.aspx">Township &amp; City Information</a></li>
+					<li><a href="/dept/parks_recreation/recreation.aspx">Recreational Opportunities</a></li>
+					<li><a href="/dept/parks_recreation/trails.aspx">Trail Directory</a></li>
+					<li><a href="/our_county/history.aspx">County History</a></li>
+					<li><a href="/our_county/demographics.aspx">Demographics</a></li>
+					<li><a href="/our_county/related_links.aspx">Related Links</a></li>
+				</ul>
+			</div>					
+		</div>
+	</div>
+</div>
+<div class="footer-wrapper">
+	<div id="footer-bottom" class="grid-container">
+		<div class="grid-33">This website is sponsored and supported by the Becker County Board of Commissioners in an effort to provide helpful information and services to the public.</div>
+		<div class="grid-33"><img alt="Becker County Logo" src="/images/Becker-Logo-Footer8.png"></div>
+		<div class="grid-33">
+			<ul>
+				<li>Copyright &copy; 2014-2026 Becker County</li>
+				<li><a href="/privacy_policy_and_disclaimer.aspx"><i class="icon-link"></i>Privacy Policy/Disclaimer</a></li>
+				<li><a href="mailto:webmaster@co.becker.mn.us"><i class="icon-link"></i>Email the Webmaster</a></li>
+			</ul>
+		</div>
+	</div>
+</div>
+
+</div>
+
+<div class="mq-status"></div>
+<iframe name="hidden" style="display:none" title="hidden 1">frame for code purposes only</iframe>
+
+<noscript><div id="bg" class="hide-on-mobile"><img src="/images/BG-Dunton-Locks4.jpg" alt="background image"></div></noscript></form>
+
+<script type="text/javascript" src="/js/scripts(v1.4).js"></script>
+
+
+	
+
+
+
+<script type="text/javascript">
+
+$(document).ready(function(){
+
+/*if(!window.console){
+    console={};
+    console.log = function(){};
+}*/
+
+var js_loaded = false;
+var current_display;
+var prev_display;
+var windowHeight;
+var windowWidth;
+var prev_width;
+
+$(window).resize(function() {
+
+	windowWidth = $(window).width();
+	if (windowWidth != prev_width) {
+		$('.helper-menu').hide()
+		$('a.helper').removeClass('selected');
+		$('.dd-menu').hide();
+		$('a.main-menu-tile').removeClass('selected');
+		prev_width = windowWidth;
+	}
+
+	current_display = $(".mq-status").css("z-index");
+	// If mobile/desktop breakpoint toggles
+	if (prev_display != current_display) {
+		prev_display = current_display;
+		if (current_display == 1) { // 1 indicates 'desktop' display mode
+		    if (!js_loaded) {
+		        $.ajaxSetup({ cache: true });
+		        $.getScript( "/js/desktop(V1.1).js" , function () {
+		            load_backstretch();
+		        	load_menus();
+		        	open_tab();
+		        	js_loaded = true;
+		            $.ajaxSetup({ cache: false });
+		        });
+			}
+			else {
+				show_backstretch();
+				open_tab();
+			}
+		}
+		else {
+			if (js_loaded) {
+				hide_backstretch();
+			}
+		}
+	}
+	
+});
+
+$(window).resize();
+
+$(function () { // IE 8 font icon bug
+    $('body').removeClass('loading')
+});
+
+
+});
+	
+</script>
+
+
+
+
+	
+	<script type="text/javascript">
+    $(document).ready(function () {
+        $('#gis-files tr:nth-child(odd)').addClass('odd-color');
+    });
+</script>
+
+
+<!--ZOOMRESTART-->
+</body>
+</html>
