@@ -439,10 +439,16 @@ def main(argv):
     try:
         rs = requests.Session()
         rs.headers.update(UA)
-        rprops, rcounties, rstats = ring.build(rs, county_min_acres())
+        rprops, rcounties, rstats = [], {}, {}
+        try:
+            rprops, rcounties, rstats = ring.build(rs, county_min_acres())
+        except Exception as e:
+            print(f"[ring] Public Surplus skipped this run: {e!r}")
+            rstats = {**(meta.get("ring") or {}), "last_error": repr(e)[:300], "last_error_date": TODAY}
         try:
             oprops, ocounties, ostats = own.build(rs, county_min_acres())
-            rprops, rcounties, rstats["own"] = rprops + oprops, {**rcounties, **ocounties}, ostats
+            rprops, rcounties = rprops + oprops, {**rcounties, **ocounties}
+            rstats["own"] = ostats
         except Exception as e:
             rstats["own"] = {"error": repr(e)[:200]}
         extra_counties.update(rcounties)
