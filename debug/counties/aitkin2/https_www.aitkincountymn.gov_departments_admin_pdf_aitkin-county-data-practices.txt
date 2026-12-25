@@ -1,0 +1,663 @@
+AITKIN COUNTY
+GUIDELINES AND PROCEDURES
+FOR
+MINNESOTA
+GOVERNMENT DATA PRACTICES ACT
+Adopted by the Aitkin County Board of Commissioners
+July 22, 2025
+To the extent that the Minnesota Government Data Practices Act changes, these guidelines
+and procedures shall be construed as consistent with those changes.
+1
+
+MINNESOTA GOVERNMENT DATA PRACTICES ACT
+Table of Contents
+Introduction ................................................................................................................ 4
+Overview ..................................................................................................................... 5
+I. Collection of Government Data ................................................................................ 5
+II. Classification of Government Data .......................................................................... 9
+A. Data on Individuals ................................................................................................. 9
+B. Public, Nonpublic, or Protected Nonpublic
+Data Not on Individuals ........................................................................................ 11
+C. Summary Data ...................................................................................................... 13
+D. Data on Decedents .............................................................................................. 14
+III. Request for Government Data ................................................................................ 15
+A. Requests for Data - General .............................................................................. 15
+B. Requests for Data on Individuals by the Data
+Subject .............................................................................................................. 15
+C. Requests for Summary Data ............................................................................. 15
+D. Requests for Government Data by Other
+Government Agencies ........................................................................................ 16
+E. How Data Practices Applies to Contractual Licensing and
+Funding Relationship with Governmental Entities ............................................. 17
+IV. Data Request Form and Data Request Form for Subject of Data ......................... 17
+A. Data Request Form and Data Request Form for Subject of Data ...................... 17
+B. When Completed ............................................................................................... 17
+V. Fees for Copies of Government Data ..................................................................... 17
+A. Copies Provided at No Charge ........................................................................... 18
+B. Copies Provided With Charge ........................................................................... 18
+C. Copying Fees ..................................................................................................... 18
+D. Collection of Copying Fees ................................................................................. 18
+E. Fee Schedule .................................................................................................... 19
+F. Disposition of Fees ............................................................................................ 19
+VI. Assignment of Designee ......................................................................................... 19
+VII. Duties of the Responsible Authority or Designee .................................................. 19
+2
+
+A. Data Inventory .................................................................................................... 19
+B. Procedures for Dissemination of Data ................................................................ 19
+C. Data Protection ................................................................................................... 20
+VIII. Access to Government Data ................................................................................... 20
+A. Who Can Make a Data Request? ...................................................................... 20
+B. To Whom Must a Data Request be Made? ....................................................... 20
+IX. Rights of Data Subject .............................................................................................. 21
+A. Tennessen Warning - Rights of Data Subject ..................................................... 21
+B. Notification to Minors ......................................................................................... 22
+C. Informed Consent .............................................................................................. 22
+D. Procedures for Complying with Data Requests from an Individual ..................... 24
+E. Appealing Decision of Entity to Commissioner of Administration........................ 25
+X. Role of the Commissioner of Administration ........................................................ 26
+XI. Consequences for not Complying with MGDPA ................................................... 26
+XII. Where More Information Can Be Found ................................................................ 26
+FORMS, INSTRUCTIONS and DATA PRACTICES NOTICE
+Non-Disclosure Agreement ........................................................................................ 27
+Notice of Rights Tennessen Warning Instruction Guide ............................................ 28
+Notice of Rights Sample Format for Tennessen Warning ........................................... 29
+Informed Consent Instruction Guide .......................................................................... 30
+Informed Consent for the Release of Information ...................................................... 31
+Data Practices Notice ................................................................................................. 32
+Appendix A Public Data Request Form, Including Responsible Authority,
+Data Practices Compliance Official, and Designees ........................................ 33-37
+Appendix B Data Request by Subject of Data Form, Including Responsible
+Authority, Data Practices Compliance Official, and Designees ..................... 38-43
+Appendix C Fee Schedule ................................................ supplemental attachment
+3
+
+MINNESOTA GOVERNMENT DATA PRACTICES ACT
+Introduction
+These guidelines and procedures provide direction in complying with those portions of the
+MGDPA that relate to public access to government data and to the rights of subjects of data.
+The public access requirements are:
+ The presumption that all government data are public unless classified as not public
+by state or federal statute;
+ The right of any person to know what kinds of data are collected by the government
+entity and how that data is classified;
+ The right of any person to inspect, at no charge, all public government data at
+reasonable times and places;
+ The right of any person to have public data explained in an understandable way;
+ The right of any person to get copies of public government data at a reasonable
+cost;
+ The right of any person to an appropriate and prompt response from the government
+entity when exercising these rights; and
+ The right of any person to be informed of the authority by which an entity can deny
+access to government data.
+4
+
+A BRIEF OVERVIEW OF THE
+MINNESOTA GOVERNMENT DATA PRACTICES ACT
+The Minnesota Government Data Practices Act regulates the management of all government
+data that are created, collected, received, or released by a government entity, no matter what
+form the data are in, or how they are stored or used.
+Briefly, the Act regulates:
+ what data can be collected;
+ who may see or get copies of the data;
+ the classification of specific types of government data;
+ the duties of government personnel in administering the Act;
+ procedures for access to the data;
+ procedures for classifying data as not public;
+ civil penalties for violation of the Act; and
+ the charging of fees for copies of government data.
+Government data is either data on individuals or data not on individuals. Data on individuals
+are classified as either public, private, or confidential. Data not on individuals are classified as
+public, nonpublic, or protected nonpublic. This classification system determines how
+government data are handled (see chart below).
+Data on Individuals Meaning of Data Not on Individuals
+Classification
+Public Available to anyone for Public
+any reason
+Available only to the data
+Private subject and to anyone Nonpublic
+authorized by the data
+subject or by law to see it
+Confidential Not available to the public Protected Nonpublic
+or the data subject
+5
+
+I. COLLECTION OF GOVERNMENT DATA
+What is the Minnesota Government Data Practices Act?
+The Minnesota Government Data Practices Act (MGDPA), which is Chapter 13 of
+Minnesota Statutes, is a state law that controls how government data are collected,
+created, stored, maintained, used, and disseminated.
+What are government data?
+Government data are all data maintained in any recorded form by government entities,
+including counties. As long as data are recorded in some way by a government entity,
+they are government data, no matter what physical form they are in, or how they are
+stored or used. Government data may be stored on paper forms/records/files, in
+electronic form, on audio or video tape, on charts, maps, etc. Government data normally
+do not include mental impressions.
+Persons or entities licensed or funded by, or under contract to, a government entity are
+subject to the MGDPA to the extent specified in the licensing, contract, or funding
+agreement.
+Official records must be kept. MINN. STAT. § 15.17, subd. 1 requires all officers and
+agencies of the state, and all officers and agencies of the counties, cities, and towns to
+make and keep all records necessary for a full and accurate knowledge of their official
+activities. Requirements for collecting, creating, maintaining, storing, and disseminating
+data are found in MINN. STAT. CH. 13 AND MINN. R. 1205, the Minnesota Government Data
+Practices Act and Rules. Links for locating the governing statute and rules are shown
+below.
+Minnesota Statutes
+Chapter 13. Government Data Practices
+https://www.revisor.mn.gov/statutes/?id=13
+Minnesota Administrative Rules, Chapter 1205, Data Practices
+https://www.revisor.mn.gov/rules/?id=1205
+A. The collection and storage of public, private, and confidential data on individuals are
+limited to that necessary for the administration and management of programs
+specifically authorized or mandated by the state, local governing body, or the federal
+government.
+B. DEFINITIONS
+1. Data Inventory - The public document required by MINN. STAT. § 13.025, subd. 1,
+containing the name of the responsible authority and the individual designee, title
+and address, and a description of each category of record, file, or process relating
+to private or confidential data on individuals maintained by the government entity.
+The responsible authority shall update the inventory annually and make any
+changes necessary to maintain the accuracy of the inventory.
+6
+
+2. Authorized Representative - The individual, entity, or person authorized to act on
+behalf of another individual, entity or person. For the purposes of the Act, the
+authorized representative may include, but is not limited to: (a) in the case of a
+minor, a parent, or guardian, (see Section IX.B, Notification to Minors); (b) an
+attorney acting on behalf of an individual when the individual has given written
+informed consent (see page 30-31); (c) any other individual entity, or person given
+written authorization by the data subject; or (d) an insurer or its representative,
+provided that the data subject has given informed consent (see page 30-31) for the
+release of the information, (e) court appointed guardian/conservator.
+3. Court Order - The direction of a judge, or other appropriate presiding judicial
+officer made or entered in writing, or on the record in a legal proceeding.
+4. Data - All data collected, created, received, maintained, or disseminated by a
+government entity regardless of its physical form, storage media, or conditions of
+use, including, but not limited to, paper records and files, microfilm, computer
+media, or other processes.
+5. Data Subject - The individual or person about whom the data is created or
+collected.
+6. Designee - Any person designated by a responsible authority (a) to be in charge of
+individual files or systems containing government data and (b) to receive and
+comply with requests for government data.
+7. Government Entity – A state agency, statewide system, or political subdivision.
+8. Individual - A natural person. In the case of a minor or an individual adjudged
+mentally incompetent, “individual” includes a parent or guardian or an individual
+acting as a parent or guardian in the absence of a parent or guardian, except that
+the responsible authority shall withhold data from parents or guardians or
+individuals acting as parents or guardians in the absence of parents or guardians,
+upon request by the minor if the responsible authority determines that withholding
+the data would be in the best interest of the minor.
+9. Informed Consent (see page 30-31) - The written consent that must be given by a
+data subject to allow disclosure of private data about the individual.
+10. Person - Any individual, partnership, corporation, association, business trust, or
+legal representative of an organization.
+11. Political Subdivision - Any county, statutory or home rule charter city, school
+district, special district, any town, regardless of location, as of the 2025
+amendment to Minn. Stat. § 13.02, and any board, commission, district or authority
+created pursuant to law, local ordinance, or charter provision. It includes any
+nonprofit corporation which is a community action agency organized to qualify for
+public funds, or any nonprofit social service agency which performs services under
+contract to a government entity to the extent that the nonprofit social service
+7
+
+agency or nonprofit corporation collects, stores, disseminates, and uses data on
+individuals because of a contractual relationship with a government entity.
+12. Representative of the Decedent - The personal representative of the estate of
+the decedent during the period of administration, or if no personal representative
+has been appointed, or after discharge, the surviving spouse, any child of the
+decedent, or, if there are no surviving spouse or children, the parents of the
+decedent.
+13. Requestor - The individual, entity, or person requesting access and/or copies of the
+government data.
+14. Responsible Authority - Counties - Each elected official of the county shall be the
+responsible authority of the respective office. An individual who is an employee of
+the county shall be appointed by the County Board to be the responsible authority
+for any data administered outside the departments of elected officials. For a
+statewide system, the responsible authority is the commissioner of any state
+department, or any executive officer designated by statute or executive order as
+responsible for such system.
+15. Rules - “The Rules Governing the Enforcement of the Minnesota Government Data
+Practices Act.” Minn. R., Chap. 1205. .
+16. State Agency - The state, the University of Minnesota, and any office, officer,
+department, division, bureau, board, commission, authority, district, or agency of
+the state.
+17. Statewide System - Any recordkeeping system in which government data is
+collected, stored, disseminated, and used by means of a system common to one or
+more state agencies or more than one of its political subdivisions or any
+combination of state agencies and political subdivisions.
+18. Temporary Classification - An application by a state agency, statewide system, or
+political subdivision, pursuant to MINN. STAT. § 13.06 which has been approved by
+the Commissioner of Administration to classify government data not classified by
+state statute or federal law as either private or confidential for data on individuals,
+or nonpublic or protected nonpublic for data not on individuals.
+19. Tennessen Warning (see page 28-29) - Those rights, as contained in Section IX.A,
+communicated to an individual asked to supply private or confidential data
+concerning himself or herself.
+8
+
+II. CLASSIFICATION OF GOVERNMENT DATA
+For the purposes of these guidelines, government data is divided into four types; (a) data
+on individuals, which is classified as either public, private, or confidential; (b) data not on
+individuals, which is classified as either public, nonpublic, or protected nonpublic; (c)
+statistical or summary data derived from data on individuals in which individuals are not
+identified; and (d) data on decedents. These classifications, the criteria for classification,
+and the description of who has access are as follows:
+A. DATA ON INDIVIDUALS
+1. Public Data on Individuals
+a. Definition: All data on individuals is public, unless classified as private or
+confidential.
+b. Data on Individuals is Public if:
+1) A statute or federal law requires or allows the collection of the data and
+does not classify the data as private or confidential.
+2) An application for Temporary Classification for private or confidential data
+on individuals is disapproved by the Commissioner of Administration.
+3) The data is summary or statistical data derived from data on individuals.
+4) Private or confidential data becomes public in order to comply with either
+judicial or administrative rules pertaining to the conduct of legal action. (For
+example: Private or confidential data which is presented in court and made
+public by the court.)
+c. Access: All public data on individuals is accessible by any person regardless of
+their interest in that data.
+2. Private Data on Individuals
+a. Definition: Private data on individuals is data which is not accessible to the
+public, but is accessible to the individual subject of the data.
+b. Tennessen Warning (see page 28-29): Except for law enforcement
+investigations, a Tennessen Warning must be given when private data is
+collected from the subject of the data (Section IX.A describes the Tennessen
+Warning.)
+A Tennessen Warning need not be given when private data is collected from
+someone other than the subject of the data.
+9
+
+c. Data on Individuals is Private if:
+1) A state statute or federal law expressly classifies the data as not accessible
+to the public, but accessible to the subject of the data.
+2) A Temporary Classification of private has been approved by the
+Commissioner of Administration and has not expired.
+3) If data is classified as both private and confidential by state or federal law,
+the data is private.
+d. Access: Private data on individuals is accessible to:
+1) The individual subject of the data or the representative as authorized in
+writing (if the subject is a minor, usually by the subject’s parent or guardian).
+2) Individuals, entities, or persons who have been given express written
+permission by the data subject. (Section IX.C describes Informed Consent.)
+3) Personnel within the entity whose work assignment requires access as
+determined by the responsible authority or designee.
+4) Individuals, entities, or persons who used, stored, and disseminated
+government data collected prior to August 1, 1975, with the condition that
+use, storage, and dissemination was not accessible to the public, but
+accessible to the data subject. Use, storage, and dissemination of this data
+is limited to the purposes for which it was originally collected.
+5) Individuals, entities, or persons for which a state, local, or federal law
+authorizes new use or new dissemination of the data.
+6) Individuals, entities, or persons subsequent to the collection of the data and
+subsequent to the communication of the Tennessen Warning, when
+specifically approved by the Commissioner of Administration, as necessary,
+to carry out a function assigned by law.
+7) Pursuant to a court order.
+8) Individuals, entities, or persons as otherwise provided by law.
+3. Confidential Data on Individuals
+a. Definition: Data on individuals is confidential if it is made by statute or federal
+law not accessible by the public and not accessible to the individual subject of
+the data.
+b. Tennessen Warning (see page 28-29): Except for law enforcement
+10
+
+investigations, a Tennessen Warning must be given when confidential data is
+collected from the subject of the data.
+A Tennessen Warning is not given when confidential data is collected from
+someone other than the subject of the data.
+c. Data on Individuals is Confidential if:
+1) A state or federal statute expressly provides that: (a) the data shall not be
+available to either the public or to the data subject, or (b) the data shall not
+be available to anyone except those agencies which need the data for
+agency purposes.
+2) A Temporary Classification of confidential has been approved by the
+Commissioner of Administration and has not expired.
+d. Access: Confidential data on individuals is accessible to:
+1) Individuals, entities, or persons who are authorized by state, local, or federal
+law to gain access.
+2) Personnel within the entity whose work assignment requires access as
+determined by the responsible authority, or the designee.
+3) Individuals, entities, or persons who used, stored, and disseminated
+government data collected prior to August 1, 1975, with the condition that
+the data was not accessible to the individual subject of the data.
+4) Individuals, entities, or persons for which a state or federal law authorizes a
+new use or new dissemination of the data.
+5) Individuals, entities, or persons subsequent to the collection of the data and
+communication of the Tennessen Warning when specifically approved by
+the Commissioner of Administration, as necessary, to carry out a function
+assigned by law.
+6) Pursuant to a court order.
+7) Individuals, entities, or persons as otherwise provided for by law.
+B. PUBLIC, NONPUBLIC, OR PROTECTED NONPUBLIC DATA NOT ON
+INDIVIDUALS
+1. Public Data Not on Individuals
+a. Definition: Public data not on individuals means data not on individuals which
+is accessible to the public.
+11
+
+b. Data Not on Individuals is Public if:
+1) A statute or federal law does not expressly classify the data as not public.
+2) An application for Temporary Classification for data as nonpublic or
+protected nonpublic is not approved by the Commissioner of Administration.
+3) A statute requires the data to be made available to the public.
+c. Access: Public data not on individuals is accessible to any person regardless
+of their interest in the data.
+2. Nonpublic Data Not on Individuals
+a. Definition: Nonpublic data not on individuals means data which is not public,
+but is accessible to the subject of the data, if any. As used here, the subject of
+the data means a person as defined in Section I.C., paragraph 10.
+b. Data Not on Individuals is Nonpublic if:
+1) A state statute or federal law classifies the data as not public, but accessible
+to the subject of the data, if any.
+2) A Temporary Classification of data as nonpublic has been approved by the
+Commissioner of Administration.
+c. Access: Nonpublic data not on individuals is accessible to:
+1) The subject of the data, if any.
+2) Personnel within the entity whose work assignment requires access as
+determined by the responsible authority or designee.
+3) Individuals, entities, or persons authorized by statute or federal statute to
+gain access.
+4) It is reasonable to conclude that access to the data should be limited to
+entities or persons who have the legal authority to do so, and to entity staff
+on a need-to-know basis, that a representative of the organization which is
+the subject of the data may access the nonpublic data and may consent to
+its release.
+5) Pursuant to court order.
+6) Individuals, entities, or persons as otherwise provided by law.
+3. Protected Nonpublic Data Not on Individuals
+a. Definition: Protected nonpublic data not on individuals means data which is
+12
+
+not public and not accessible to the subject of the data, if any. As used here,
+the subject data means a person as defined in Section I.C., paragraph 10.
+b. Data Not on Individuals is Protected Nonpublic if:
+1) A state statute or federal law classifies the data as not accessible to the
+public and not accessible to the data subject.
+2) A Temporary Classification of government data as protected nonpublic has
+been approved by the Commissioner of Administration.
+c. Access: Protected nonpublic data not on individuals is accessible to:
+1) Personnel within the entity whose work assignment requires access as
+determined by the responsible authority or the designee.
+2) Individuals, entities, or persons authorized by statute or federal law to gain
+access.
+3) Pursuant to a court order.
+4) Individuals, entities, or persons as otherwise provided by law.
+C. SUMMARY DATA
+1. Definition: Summary data means statistical records and reports derived from data
+on individuals, but in which the individuals are not identified and neither their
+identities nor other characteristics that could uniquely identify the individual is
+ascertainable.
+2. Data is Summary Data if:
+a. All data elements that could link the data to a specific individual have been
+removed; AND,
+b. Any list of numbers or other data which could uniquely identify an individual is
+separated from the summary data and is not available to persons who gain
+access to or possess summary data.
+3. Access: Unless classified by a Temporary Classification, summary data is public
+and may be requested by and made available to any individual or person, including
+a governmental entity.
+13
+
+D. DATA ON DECEDENTS
+1. Private Data on Decedents
+a. Definition. Upon death, private and confidential data on an individual shall
+become, respectively, private data on decedents and confidential data on
+decedents.
+b. Access:
+1) Access is available to the personal representative of the estate during the
+administration or if no personal representative, the surviving spouse, any
+child of the decedent, or if no spouse or children, to the parent of the
+decedent.
+2) A trustee appointed in a wrongful death action also has access to
+appropriate private data on decedents concerning the data subject.
+2. Confidential Data on Decedents.
+a. Definition. Confidential data on decedents means data which, prior to the
+death of the data subject, was classified by statute, federal law, or temporary
+classification as confidential data.
+b. Access. Access to the data is the same as access to confidential data on
+individuals.
+c. The representative of the decedent may exercise all rights which are conferred
+by the Act on individuals who are the subjects of confidential data, in the case
+of confidential data on decedents.
+3. Release of private data on a decedent or confidential data on a decedent may also
+be obtained from a court following the procedure outlined in the statute. Any
+person may bring an action in the district court located in the county where the
+data is being maintained or, in the case of data maintained by state agency, in any
+county, to authorize release of private data on decedents or confidential data on
+decedents. The court must examine the data and consider whether the harm to
+the surviving spouse, children, or next-of-kin of the decedent, the harm to any
+other individual identified in the data, or the harm to the public outweighs the
+benefit to the person bringing the action or the benefit of the public.
+4. Private data on decedents and confidential data on decedents shall become public
+when ten years have elapsed from the actual or presumed death of the individual
+and 30 years have elapsed from the creation of the data. For purposes of this
+determination, an individual is presumed to be dead if either 90 years elapsed
+since the creation of the data, or 90 years have elapsed since the individual’s birth,
+14
+
+whichever is earlier, except that an individual is not presumed to be dead if readily
+available data indicates that the individual is still living.
+III. REQUEST FOR GOVERNMENT DATA
+Refer to Section V, the Public Data Request form (see page 33-37), and/or Data Request
+by Subject of Data form (see page 38-43) when copies are requested. No fee shall be
+charged for the actual costs of retrieving data or for viewing data.
+A. REQUEST FOR DATA - GENERAL - Upon request to the responsible authority or
+designee, an authorized person shall be permitted to inspect government data at
+reasonable times and places, and if the party requests, they shall be informed of the
+meaning of the data. If the data requested is public data, no form is necessary. Upon
+request, public data may be disclosed over the telephone.
+Regardless of where the data originates, if it is in your possession, it is government
+data and subject to the access provisions of the law.
+The Public Data Request form (see page 33-37) or Request by Subject of Data form
+(see page 38-43) shall be completed for all requests by the public for government data
+which is classified as other than public.
+If a requestor fails to pick up requested data or inspect it within five business days
+after notification, the County may suspend the request. The request may be reinstated
+at the requestor’s request.
+B. REQUESTS FOR DATA ON INDIVIDUALS BY THE DATA SUBJECT
+1. Upon request and when access or copies are authorized, the designee shall
+provide copies of the private or public data on an individual to the subject of the
+data or authorized representative. See Minn. R. 1205.0500 if data subject is a
+minor.
+2. The designee shall comply immediately, if reasonably possible, or within ten (10)
+working days of the date of request, if immediate compliance is not reasonably
+possible.
+3. After an individual has been shown the private data and informed of its meaning,
+the data need not be disclosed to that individual for six (6) months, unless a
+dispute or action is pending (concerning accuracy of data), or additional
+information has been obtained on that individual.
+C. REQUESTS FOR SUMMARY DATA
+1. Unless classified by a Temporary Classification, summary data derived from
+private or confidential data on individuals is public and the responsible authority or
+designee shall provide the summary data upon the written request of any individual
+or person.
+15
+
+2. Within ten (10) days of receipt of such request, the responsible authority or
+designee shall inform the requestor of the costs of preparing the summary data, if
+any.
+3. The responsible authority or the designee shall:
+a. Provide the summary data requested OR
+b. Provide a written statement to the requestor describing a time schedule for
+preparing the requested data, including reasons for any delays; OR
+c. Provide access to the requestor to the private or confidential data so that the
+requestor can compile the summary data. Such access will be provided only
+when the requestor signs a non-disclosure agreement (see page 27); OR
+d. Provide a written statement to the requestor stating reasons why the
+requestor’s access would compromise the private or confidential data.
+4. A non-disclosure agreement (see page 27) is used to protect the confidentiality of
+government data when the requestor of the summary data prepares the summary
+by accessing private or confidential data on individuals. A non-disclosure
+agreement shall contain at least the following:
+a. A general description of the private or confidential data which is being used to
+prepare summary data.
+b. The purpose for which the summary data is being prepared.
+c. A statement that the requestor understands that the requestor may be subject
+to the civil or criminal penalty provisions of the Act.
+d. The signature of the requestor and the responsible authority, designee, or
+representative.
+D. REQUESTS FOR GOVERNMENT DATA BY OTHER GOVERNMENT AGENCIES.
+1. A responsible authority shall allow another responsible authority access to data
+classified as private, confidential, nonpublic, or protected nonpublic only when the
+access is authorized or required by state or federal statute.
+2. An agency that supplies government data under this section may require the
+requesting agency to pay the actual cost of supplying the data when the requested
+data is not provided in the normal course of business and not required by state or
+federal statute.
+3. In most cases, data shall have the same classification in the hands of the agency
+receiving it as it had in the agency providing it, unless the classification is required
+16
+
+to change to meet judicial or administrative requirements. When practical and
+necessary, the agency providing the requested information shall indicate the
+classification of the information.
+4. When practical and necessary, the requesting agency not listed on the Tennessen
+Warning (see page 28-29) shall obtain the informed consent (see page 30-31) from
+the data subject(s) for information classified as private or confidential.
+E. HOW DATA PRACTICES APPLIES TO CONTRACTUAL LICENSING AND
+FUNDING RELATIONSHIP WITH GOVERNMENT ENTITIES.
+1. Pursuant to MINN. STAT. § 13.05, subd. 6, if a person receives not public data on
+individuals from a government entity because that person has a contract
+with that entity, the person must administer the data in a manner that is
+consistent with the MGDPA.
+2. Pursuant to MINN. STAT. § 13.05, subd. 11, if a private person collects, receives,
+stores, uses, maintains or disseminates data because the person has a
+contract with a government entity to perform any of the entity’s functions, all
+of the data are subject to the requirements of the MGDPA and the contractor must
+comply with the MGDPA requirements. The contractor may be sued under Sec.
+13.08, civil remedies. The contract must clearly inform the contractor of these
+responsibilities.
+3. Pursuant to Minn. Stat. § 13.02, subd. 11, if the data is collected by a nonprofit
+social services entity which performs services under contract to a
+government entity, and the data is collected and used because of that contract,
+access to the data is regulated by the MGDPA.
+4. If a third party is licensed by a government entity and the licensure is
+conditioned upon compliance with the MGDPA, or if the party has another
+type of contract with a government entity, the party is subject to the MGDPA to
+the extent specified in the contract or the licensing agreement.
+IV. DATA REQUEST FORM (see page 33-37) AND DATA REQUEST FORM FOR
+SUBJECT OF DATA (see page 38-43)
+A. DATA REQUEST FORM (see page 33-37) AND DATA REQUEST FORM FOR
+SUBJECT OF DATA (see page 38-43). These forms provide a record of the
+requestor identification information and the government data requested, as well as the
+action taken by the responsible authority, or the designee, and any financial
+transaction which occurs.
+B. WHEN COMPLETED. The Data Request form or Data Request form for Subject
+of Data should be completed for all requests by the public for government data
+classified as private, confidential, nonpublic, and protected nonpublic and for all
+requests by other government agencies for which the not public data is not routinely
+shared or provided in the normal course of business.
+17
+
+V. FEES FOR COPIES OF GOVERNMENT DATA.
+Pursuant to the Minnesota Government Data Practices Act and Aitkin County Board
+resolution and unless otherwise provided for by federal law, state statute or rule, fees for
+copies of government data shall be determined by departments based on the costs of
+providing such service as set forth in Section V.E. Fees shall be reasonable and
+consistent. If the fee for fulfilling the request is greater than $5.00, pre-payment shall be
+required.
+NOTE: FEES SHALL NOT BE CHARGED TO THOSE INDIVIDUALS WHO ONLY WISH
+TO VIEW DATA.
+NOTE: FEES MAY NOT BE CHARGED FOR SEPARATING PUBLIC FROM
+NONPUBLIC DATA.
+A. COPIES PROVIDED AT NO CHARGE. Inspection of public government data,
+whether in-person or electronically, shall be provided at no charge, unless the County
+is incurring costs to create enhanced or value-added remote access services. When
+access is authorized, copies may be provided at no charge:
+1. When another government agency or responsible authority requires or requests
+the record/document copies as part of the administration and management of an
+authorized program and the copies are usually provided as part of the normal
+course of business.
+2. When records, documents, brochures, pamphlets, books, reports, or other similar
+publications are produced for free distribution to the public. A charge may be
+assessed if an individual request exceeds normal distribution.
+3. When the court orders the requesting party to proceed in forma pauperis.
+B. COPIES PROVIDED WITH CHARGE. When access is authorized, copies shall be
+provided at the applicable rate in the following circumstances:
+1. Other government agencies or responsible authorities who require or request
+record documents or publication copies which are not usually provided or
+reproduced as part of the normal course of business.
+2. Records, documents, brochures, pamphlets, books, reports, or other similar
+publications that are not normally provided or reproduced for distribution to the
+public.
+3. Public data on individuals and public data not on individuals, particularly when the
+requestor is not the subject of the data.
+C. COPYING FEES. Copying fees shall be charged in accordance with the Fee
+Schedule for those records, documents, and publications covered in Section B above.
+18
+
+1. When copies are mailed, postage costs shall be added to the rates listed in
+Appendix C, unless alternative arrangements have been made.
+D. COLLECTION OF COPYING FEES. Fees shall be collected before releasing copies
+unless prior arrangements have been made.
+E. FEE SCHEDULE. - See Appendix C
+F. DISPOSITION OF FEES. Copying fees collected shall be deposited in the
+appropriate account with the county treasurer.
+VI. ASSIGNMENT OF DESIGNEE.
+The responsible authority may assign, in writing, one or more designees. The designee is
+the person in charge of individual files or systems containing government data and who
+receives and complies with the requests for government data. Additionally, the designee
+shall implement the provisions of the Act, the rules, and these guidelines and procedures
+as directed by the responsible authority. All duties outlined as duties of the responsible
+authority may be delegated to the designee.
+VII. DUTIES OF THE RESPONSIBLE AUTHORITY OR DESIGNEE.
+A. DATA INVENTORY
+1. The responsible authority shall prepare an inventory containing the authority's
+name, title, address, and a description of each category of record, file, or process
+relating to private or confidential data on individuals maintained by the authority's
+government entity. Forms used to collect private and confidential data may be
+included in the inventory.
+2. Data on elected officials classified as private or confidential under Minn. Stat.
+13.43 for persons who are not elected officials is classified as though the elected
+official is subject to Minn. Stat. 13.43 except to the extent the classification is
+expressly inconsistent with the status of being a current or former elected county
+official.
+3. The responsible authority shall update the inventory annually and make any
+changes necessary to maintain the accuracy of the inventory.
+4. The responsible authority shall supply the document to the Commissioner of
+Administration, State of Minnesota, if requested by the Commissioner.
+B. PROCEDURES FOR DISSEMINATION OF DATA.
+1. The responsible authority shall ensure that each department establishes
+procedures to manage the dissemination of data. Collection, storage, use, and
+dissemination of private and confidential data shall be limited to what is necessary
+19
+
+for the administration and management of programs authorized or mandated by
+the state, local governmental body, or the federal government.
+2. Data cannot be collected, stored, used, or disseminated for any purpose other than
+the purpose stated to the individual when the data was originally collected unless:
+a. The data was collected prior to 1975, in which case the data can be used for
+the original purpose for which it was collected or for an additional purpose
+approved by the Commissioner of Administration.
+b. There is specific authorization for the use in state, local, or federal law.
+c. The additional use has been approved by the Commissioner of Administration,
+as necessary, to carry out a function designated by law.
+d. The individual data subject has given an informed consent for the additional
+use of the data (see Informed Consent, Section IX., subd. C).
+C. DATA PROTECTION.
+1. The responsible authority shall establish procedures to assure that all data on
+individuals is accurate, complete, and current for the purpose for which it was
+collected, and establish appropriate security safeguards for all records containing
+data on individuals.
+2. The responsible authority shall ensure that all access, creation, transmission,
+modification, and deletion of non-public data is logged in accordance with Minn. Stat.
+§ 13.055. Audit logs must be maintained for a minimum of 10 years and must include
+the user ID, date/time, and purpose of access. These logs must be made available to
+the Commissioner of Administration upon request.
+VIII. ACCESS TO GOVERNMENT DATA
+A. WHO CAN MAKE A DATA REQUEST?
+Anyone may exercise the right to access public government data by making a data
+request.
+B. TO WHOM MUST A DATA REQUEST BE MADE?
+1. A data request must be made to the responsible authority or to the appropriate
+designee(s).
+2. The responsible authority for an entity must prepare summary data upon the
+request of any person if the request is in writing and the requestor pays for the cost
+to prepare the data.
+3. The responsible authority may delegate the preparation of summary data to
+20

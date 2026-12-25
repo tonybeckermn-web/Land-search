@@ -1,0 +1,677 @@
+Aitkin County Long
+Range Strategic Plan:
+2021
+
+Aitkin County Long Range Strategic Plan: 2021
+Adopted: December 2021
+This document updates “Aitkin County Tax Forfeited Land Management Plan”
+originally adopted September 2001 and first updated November 2011 as “Aitkin
+County Long Range Strategic Plan”.
+Aitkin County Board
+J. Mark Wedel - Commissioner District 1
+Laurie Westerlund - Commissioner District 2
+Donald Niemi - Commissioner District 3
+Brian Napstad - Commissioner District 4
+Ann Marcotte - Commissioner District 5
+Natural Resources Advisory Committee (NRAC)
+Brian Napstad – County Commissioner, District 4 Dale Shipp – At Large
+Ann Marcotte – County Commissioner, District 5 Bob Lake – At Large
+DJ Thompson – Aitkin County Land Department Russ Hoppe – At Large
+Judy Blomberg, chair – Commissioner District 1 Robert Marcum – At Large
+Carroll Janzen – Commissioner District 2 James Bixby – At Large
+Frank Turnock – Commissioner District 3 Jessica Perrine – At Large
+Galen Tveit – Commissioner District 4 Steve Hughes – Soil and Water
+David Lange, vice chair – Commissioner District 5 Walt Ford – Rice Lake Refuge
+Jim Berg – At Large Russ Reisz – DNR Wildlife
+Kevin Insley – At Large Brian Leitinger – DNR Forestry
+Aitkin County Land Department Staff
+DJ Thompson, Interim Land Commissioner
+Becky Roden, Lands Clerk
+Lynn Cox, Account Clerk
+Tom Parkin, Senior Forester
+Dan Gordon, District Forester North
+Kinzer Hill, District Forester Central
+Dustin Goble, District Forester South
+Chris Johnson, Recreational Specialist
+Bryan Haugly, Park Custodian
+Dan Haasken, GIS Coordinator
+Randy Quale, County Surveyor
+Tracy Fairchild, Survey Technician
+Dee Curtis, Assistant Land Survey Technician
+David Wolfe, Land Survey & Mapping Technician
+Prepared with assistance from Consultant Team of:
+Westfield Aerial Photography / Applied Insightsnorth
+
+Table of Contents
+Chapter 1.0 Mission & Strategic Perspective ....................................................................................... 1
+1.1 Scope and Purpose .............................................................................................................. 1
+1.2 Mission ............................................................................................................................ 1
+1.3 Strategic Assumptions .......................................................................................................... 1
+1.4 Certification ...................................................................................................................... 2
+1.5 Strategic Objectives ............................................................................................................. 3
+1.6 Guiding Principles for Management .......................................................................................... 4
+1.7 Strategic Initiatives .............................................................................................................. 6
+1.8 Progress over Past 10 Years in Meeting Strategic Objectives ............................................................ 7
+1.9 2100: The Future Forest ...................................................................................................... 15
+Chapter 2.0 Understanding the Resource .......................................................................................... 19
+2.1 Socio-Economic Context ...................................................................................................... 19
+2.2 Ecological Context ............................................................................................................. 22
+2.3 Land Ownership ................................................................................................................ 41
+2.4 Commercial Forest Cover Type ............................................................................................. 42
+Chapter 3.0 Department Administration ........................................................................................... 45
+3.1. Assessment ..................................................................................................................... 45
+3.2 Administration Policy.......................................................................................................... 50
+Chapter 4.0 Land Base Administration ............................................................................................. 51
+4.1. Assessment ..................................................................................................................... 51
+4.2 Land Administration Policy ................................................................................................... 55
+Chapter 5.0 Parks, Recreation, and Trails ......................................................................................... 56
+5.1. Assessment ..................................................................................................................... 56
+5.2 County Parks and Recreation Ordinance ................................................................................... 59
+5.3 Recreational Facilities and Trails Policy .................................................................................... 60
+Chapter 6.0 Forest Roads ............................................................................................................. 61
+6.1. Assessment ..................................................................................................................... 61
+6.2 Forest Road Policy ............................................................................................................. 62
+Chapter 7.0 Habitat .................................................................................................................... 63
+7.1 Assessment ...................................................................................................................... 63
+7.2 Habitat Management Policy .................................................................................................. 69
+Chapter 8.0 Forest Resource Management ........................................................................................ 70
+8.1. Timber Resource Management Policy ..................................................................................... 70
+8.2 Habitat Management Zone Management ................................................................................... 70
+8.3 High Conservation Value Forest Management ............................................................................ 73
+8.4 NPC Management .............................................................................................................. 73
+8.5 General Silvicultural Practices ............................................................................................... 74
+8.6 Timber Sale Procedures ....................................................................................................... 78
+8.7 Cover Type Management ..................................................................................................... 78
+8.8 Strategic Management Summary ............................................................................................. 93
+
+
+
+Aitkin County Tax-Forfeited Land Management Plan
+Chapter 1.0 Mission & Strategic
+Perspective
+1.1 Scope and Purpose
+This plan addresses matters related to the use and management of the tax-forfeited lands of Aitkin
+County serving to:
+▪ Describe the tax-forfeited resource.
+▪ Identify needs and opportunities associated with management of tax-forfeited land.
+▪ Set management direction and document Land Department policies.
+▪ Provide basis for management coordination and cooperation with other public agencies and the
+forest industry.
+▪ Promote continuity of management in the event of personnel changes.
+1.2 Mission
+Regarding the management of tax-forfeited lands it is the mission of the Aitkin County Land
+Department to:
+To fulfill the County’s obligation as trustee for the local governmental jurisdictions of Aitkin County
+by being a responsible steward who sustains the forest for future generations, generates income for the
+County and local governmental jurisdictions, and properly utilizes the land base and renewable forest
+resources to sustain the region’s economic and social well-being.
+1.3 Strategic Assumptions
+The following assumptions are considered intrinsic to the formulation and execution of this long-range
+resource management plan:
+▪ The tax-forfeited land is held in trust for the citizens of Aitkin County and should be managed
+in the best interest of those citizens.
+▪ The amount of tax-forfeited land administered by the County will remain essentially
+unchanged throughout the management period.
+▪ All statutory and regulatory guidelines pertaining to tax-forfeited land will be followed.
+▪ Within the context of managing for multiple uses and values, overall management will
+generate sustained net income for the County and benefiting local units of government.
+◄1►
+
+Aitkin County Tax-Forfeited Land Management Plan
+▪ ACLD addresses the potential impacts of climate change by managing for a naturally diverse,
+healthy, and productive forest possessing enhanced resilience for adapting to future changes in
+local climate.
+▪ The product of the planning process will be a broad-based resource management plan serving
+to establish administrative direction and provide a foundation for decision-making.
+▪ Planning is an ongoing process.
+▪ County Board is final authority.
+1.4 Certification
+On October 30, 1997, 220,000 acres of forestland, managed by the Aitkin County Land Department
+(ACLD) became one of the first county managed forest lands in the United States to become “green
+certified” by SmartWoodTM. This certification is approved by the Forest Stewardship Council (FSC®),
+which is the international monitoring organization for forest certification. ACLD is now audited by
+Preferred by Nature (https://preferredbynature.org/), a non-profit organization supporting better
+land management to benefit people, nature and the climate.
+Each year, certain steps are required for Aitkin County to reach and each year Aitkin County's Land
+Department has excelled at reaching those requirements. The public can be assured that through this
+process, ACLD’s standards for monitoring and managing its lands are of the highest caliber.
+Under the terms of its certification by FSC® program, Aitkin County commits to adhere, as appropriate
+to the resource base and area, to the following principles:
+1. Compliance with Laws and FSC® Principles
+Forest management shall respect all applicable laws of the country in which they occur, and
+international treaties and agreements to which the country is a signatory, and comply with all
+FSC® Principles and Criteria.
+2. Tenure and Use Rights and Responsibilities
+Long-term tenure and use rights to the land and forest resources shall be clearly defined,
+documented and legally established.
+3. Indigenous People’s Rights
+The legal and customary rights of indigenous peoples to own, use and manage their lands,
+territories, and resources shall be recognized and respected.
+4. Community Relations and Worker’s Rights
+Forest management operations shall maintain or enhance the long-term social and economic
+well-being of forest workers and local communities.
+5. Benefits from the Forest
+Forest management operations shall encourage the efficient use of the forest’s multiple
+products and services to ensure economic viability and a wide range of environmental and
+social benefits.
+6. Environmental Impact
+Forest management shall conserve biological diversity and its associated values, water
+resources, soils, and unique and fragile ecosystems and landscapes, and, by so doing, maintain
+the ecological functions and the integrity of the forest.
+◄2►
+
+Aitkin County Tax-Forfeited Land Management Plan
+7. Management Plan
+A management plan -- appropriate to the scale and intensity of the operations -- shall be
+written, implemented, and kept up to date. The long-term objectives of management, and the
+means of achieving them, shall be clearly stated.
+8. Monitoring and Assessment
+Monitoring shall be conducted -- appropriate to the scale and intensity of forest management --
+to assess the condition of the forest, yields of forest products, chain of custody, management
+activities and their social and environmental impacts.
+9. Maintenance of High Conservation Value Forests
+Management activities in high conservation value forests shall maintain or enhance the
+attributes which define such forests. Decisions regarding high conservation value forests shall
+always be considered in the context of a precautionary approach.
+10. Plantations
+Plantations shall be planned and managed in accordance with Principles 1-9, and Principle 10.
+While plantations can provide an array of social and economic benefits, and can contribute to
+satisfying the world’s needs for forest products, they should complement the management of,
+reduce pressures on, and promote the restoration and conservation of natural forests.
+1.5 Strategic Objectives
+MS 282.01 provides that lands classified by the County Board as “conservation lands” are to be managed
+for public benefits. Aitkin County strives to manage these lands so they contribute to the quality of life
+for county residents in terms of economic, ecological, and social benefits. In accordance with state
+statute, its mission, management approach and the FSC principles, Aitkin County sets forth the
+following objectives it will strive to achieve through its forest management practices. It must be noted
+that the three objective groups are of equal value and the listings are not in any order of priority.
+Objectives for Ecological Sustainability
+To sustain a healthy and diverse forest.
+1. Enhance and conserve the natural environment, unique recreational, historical and scenic
+values, essential habitat, rare and endangered species and plant communities, as well as forest
+soil and water quality.
+2. Strive toward a natural forest structure.
+3. Maintain ecosystem diversity at all levels - landscape, stand, species, and genetic.
+4. Protect water bodies and watersheds to maintain water quantity and quality.
+5. Maintain diversity and quality of riparian habitats.
+6. Maintain productivity of forest soils except on areas needed for permanent roads or other
+permanent infrastructure.
+7. Encourage other area forest resource managers, public and private, to adopt ecosystem-based
+management.
+8. Cooperate with other area forest resource managers to implement ecosystem-based
+management.
+◄3►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Objectives for Economic Sustainability
+To insure continuing viability of timber and non-timber economic activities dependent upon Aitkin County’s forested
+lands.
+1. Contribute to the local economy over time in terms of economic opportunity and employment
+as well as provide direct financial returns to the County and its subdivisions.
+2. Provide a sustained yield of renewable resources for utilization for multiple purposes.
+3. Maintain a safe working environment for employees, contractors, and the public.
+4. Maintain and/or enhance timber quality and productivity of the forests.
+5. Encourage the best use of wood off the land base.
+6. Reduce losses in timber productivity from insects and disease.
+7. Provide forest qualities that support and enhance non-consumptive economic values such as
+tourism, recreation, second home development, and lakeshore development.
+Objectives for Social Sustainability
+To satisfy Aitkin County’s obligation as steward of the lands.
+1. Assure orderly and controlled development resulting from the disposition of tax-forfeited land.
+2. Maintain a progressive, cost-effective resource development program and investment in
+proven management systems.
+3. Meet contractual and legal obligations specifically including such agreements and arrangements
+as the Mississippi Headwaters Board, MacMillan Bloedel Settlement, and various treaties with
+Minnesota Chippewa tribes and bands.
+4. Anticipate and respond to concerns about potential and actual impacts of forest management
+activities on other forest uses, users, and managers.
+5. Provide recreational opportunities on forested lands for residents and visitors.
+6. Maintain visual values in areas of high public use and visibility such as resort lakes, recreational
+rivers, and near communities.
+7. Sustain socio-economic benefits of forestry activities for area communities.
+8. Enhance Aitkin County as a quality place to live.
+9. Affirm and establish direction through a public involvement process which utilizes evaluation
+of issues and policy recommendations of the Natural Resources Advisory Committee.
+10. Provide opportunities for meaningful and effective public involvement throughout the forest
+management planning cycle before irreversible decisions are made.
+1.6 Guiding Principles for Management
+The following narrative describes the manner in which Aitkin County organizes its land base for the
+purpose of management, the principles which guide that management, and the considerations which
+may modify the specific application of the strategic principles.
+HABITAT MANAGEMENT ZONES
+Every portion of Aitkin County’s forest is assigned to one of three types of Habitat Management Zones
+–clustered, mosaic, and dispersed – that determine the direction of management and intensity of harvest
+activity.
+◄4►
+
+Aitkin County Tax-Forfeited Land Management Plan
+STRATEGIC MANAGEMENT PRINCIPLES
+The following principles provide strategic guidance to the development and implementation of specific
+management activities on County lands.
+Principle/Retaining forest stability, defined as maintenance of forest integrity, is essential to the ongoing health,
+diversity, and productivity of the forest.
+Three levels of stability are recognized: species stability referring to the maintenance of viable
+populations of individual species; structural stability referring to the stability of various aspects of
+ecosystem structure (e.g., food-web organization, species numbers, soils); and process stability
+referring to the stability of processes such as productivity and nutrient cycling. Stability is
+understood as the maintenance of change within certain bounds. Two aspects of stability are: (1)
+resistance, the ability of a system to absorb small disturbances and prevent them from amplifying into
+large disturbances; and (2) resilience or recovery, the capacity to return to some given system state.
+An example of resilience is succession. Although a forest state to which a stable system recovers is
+unlikely to exactly replicate the forest which had been there before, it will possess the same core
+elements and support the same vital processes A critical feature of recovery is the ability to rapidly
+stabilize the soil ecosystem, including nutrients, physical structure, and food webs.1
+Principle/Strategic management is based upon those forest elements which are the most constant and enduring
+over time.
+Although policies and relative values placed upon resources will change over the course of a 100-
+year plan, landforms, soils, and the vegetation potential of forest sites are unlikely to change.2
+Principle/The desired trend of patch size distribution will be directed by type of Harvest Management Zone as
+Active Aggregation (into fewer, larger patches), Moderate Aggregation, or Maintenance (future distribution to
+approximate current distribution).
+Principle/Stands will be managed so that their forest type, cover type, and related attributes are in accord with
+the underlying Native Plant Community.
+Principle/Management will seek to secure a representative distribution of vegetational growth stages (a.k.a.
+successional stages or phases) across the aggregated stands for each Native Plant Community.
+Principle/Stands targeted to remain in a given vegetational growth stage or within a given sequence of growth
+stages will be primarily selected on the basis of productivity of the objective tree species.
+Principle/Establish a balance of age class groups as appropriate for each cover type.
+MODIFYING CONSIDERATIONS
+Application of the Strategic Management Principles may be modified at the stand up to the management
+unit level due to consideration of factors including but not limited to the following:
+▪ Wildlife
+▪ Recreation
+1 Perry, David A. and Michael P. Amranthus, Disturbance, Recovery and Stability, in “Creating a Forestry
+for the 21st Century”, edited by Kathryn A. Kohm and Jerry F. Franklin, Island Press 1997.
+2 Diaz, Nancy M. and Simon Bell, Landscape Analysis and Design, in Creating a Forestry for the 21st
+Century, edited by Kathryn A. Kohm and Jerry F. Franklin, Island Press 1997.
+◄5►
+
+Aitkin County Tax-Forfeited Land Management Plan
+▪ Ownership
+▪ Historical and cultural resources
+▪ Aesthetics/views
+▪ Water quantity or quality
+▪ Natural disturbance
+1.7 Strategic Initiatives
+Established with the 2001 management plan, the following strategic initiatives identify the broad
+courses of action the County will take regarding tax-forfeited land management.
+Enhance the quality, vigor, and value of northern hardwoods.
+The primary focus of County management will be to improve the ecological, economic, and social
+values generated by the extensive hardwood forests. Management will encourage a diverse mosaic
+of forest patch sizes in appropriate areas based on a defined landscape model.
+Maintain forest cover types in ash and lowland hardwoods.
+Ash and lowland hardwood management is changing vis-à-vis impacts of invasive species. Efforts
+will focus on diversifying and regenerating species in these wet habitats to keep these areas
+forested.
+Retain a vigorous, productive, and balanced aspen resource.
+Aspen management will focus on sustaining aspen on those lands where it grows best, balancing age
+classes to support consistent yields of forest products, and enhancing the social and recreational
+values (e.g., hunting and wildlife viewing) of this cover type.
+Increase the amount of pine forest and redirect upland spruce/fir management.
+Management direction is changing for upland pine and spruce/fir. The amount of red and white
+will continue to be increased. Red and white pine plantations, which had been typically established
+on inappropriate sites, will be converted upon final harvest into a more appropriate cover type
+based on ECS. White spruce/balsam fir will be planted as a component in other cover types where
+appropriate.
+◄6►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Sustain the amount of oak forest.
+Over the past two decades management has increased the
+amount of oak cover type to strengthen economic,
+ecological, and social values. Focus now becomes to sustain
+the new, higher level of oak coverage, diversify age classes,
+and proactively respond to forest health threats such as oak
+wilt.
+[Map shows extent of oak wilt in Minnesota. Image
+source: Minnesota DNR, accessed 8/26/21.]
+Strive to retain birch in the landscape.
+Retention of birch as a species will focus on those ecological systems where birch is present today
+and which are well suited for birch. Birch will be managed as a component of appropriate forest
+types, primarily drier northern hardwoods, to ensure birch is widespread on the landscape.
+Manage for the needs of wildlife through provision of range of habitats.
+The County will utilize a coarse filter approach as its primary tool for wildlife management. To this
+end, the County will strive to provide the full range of habitat, in terms of forest age and patch sizes
+at the landscape level and important habitat characteristics at the site level.
+Focus recreational management on provision of dispersed recreation and trails.
+While retaining its current developed facilities (campgrounds, swimming beach, accesses), the
+County will focus on providing opportunities for dispersed recreation (e.g., hunting, bird
+watching, berry picking) across its land base.
+Maintain/enhance the quality of water yielded from County land.
+Improve water quality by assessing and monitoring forest condition (e.g., forest types and age
+classes) on County lands, coordinating forest management with other landowners within specific
+watersheds, and applying the appropriate site level practices (BMPs) in forest management
+activities.
+1.8 Progress over Past 10 Years in Meeting Strategic Objectives
+Enhance the quality, vigor, and value of northern and lowland hardwoods.
+ACLD uses a variety of intermediate stand treatments or low intensity harvest techniques to
+improve the vigor, quality, and value of its hardwood forests. These actions have gained in
+importance as hardwood management becomes an ever-larger aspect of ACLD activity. Figure 1
+shows the upward trend of low intensity management since the 1990s.
+◄7►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Fig.1. Hardwood Intermediate Stand
+Managment
+12,000
+10,000
+8,000
+s
+e
+r 6,000
+c
+A
+4,000
+2,000
+0
+1993-1998 1999-2004 2005-2010 2011-2016 2017-2021
+As part of its enhanced hardwood management, ACLD is conducting research regarding mapping of
+native plant communities in targeted areas as a refined tool to guide forest management, and forest
+growth projects in oak, northern hardwood, and aspen to evaluate tree response to intermediate
+stand treatments such as thinning and crown release.
+Retain a vigorous, productive, and balanced aspen resource.
+Even prior to adopting its first strategic management plan in 2001, the ACLD was managing its
+aspen resource with the intent to re-invigorate it through a balance of 10-year age classes. More
+than 30 years of consistent management has produced a much more balanced resource as shown in
+Figure 2.
+Fig.2. Aspen Age-class Distribution, 1989-2020
+25,000
+20,000
+15,000
+s
+e
+r
+c
+A
+10,000
+5,000
+0
+0-10 11-20 21-30 31-40 41-50 51-60 60+
+1989 2011 2020
+◄8►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Increase the amount of pine forest and redirect upland spruce/fir management.
+ACLD is making steady progress on its objective to increase the amount of upland conifer forest.
+Since 2000, the number of red/white pine acres increased 25% and the amount of spruce/fir is up
+22%. Most of these gains resulted from targeted conversion of aspen stands that were situated on
+native plant communities more appropriate for pine types.
+Fig.3. Change in Upland Conifer, 2000-2020
+4,500
+4,000
+3,500
+3,000
+s 2,500
+e
+r
+c A 2,000
+1,500
+1,000
+500
+0
+2000 2011 2020
+Spruce/Fir Pine
+Management for white spruce is changing. White spruce monoculture plantings will be converted
+upon final harvest into more appropriate multi-species stands. Efforts to establish white spruce will
+be as a component in other cover types where white spruce is appropriate.
+Sustain the amount of oak forest.
+Through management and re-inventorying of stands, ACLD has achieved the amount of oak forest
+type it hopes to sustain over time. As shown in Figure 4 the number of oak acres increased 58%
+since the 1990s. When the targeted number of acres was reached a decade ago the objective shifted
+to sustainably manage these acres and to introduce more oak as a component in other forest types,
+principally northern hardwoods. Nearly all of the oak stands managed by ACLD are the same age.
+In the next ten years, focus will be to diversify age class distribution to enhance the health and vigor
+of these stands.
+◄9►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Fig.4. Change in Oak, 1993-2020
+12,000
+10,000
+8,000
+s
+e
+r 6,000
+c
+A
+4,000
+2,000
+0
+1993 2000 2011 2020
+Strive to retain birch on the landscape.
+County research into regeneration gaps and shelterwoods after harvest show that the general fear
+that birch was slowly decreasing from the landscape proves not to be valid. Reserve patches
+dominated by paper birch and yellow birch have consistently met regeneration targets. Even where
+regeneration gaps were not anchored with birch, ACLD regeneration checks have yielded an
+average of 436 birch stems per acre. One plot yielded over one thousand birch stems per acre.
+Anchoring regeneration gaps with birch has been successful silviculturally.
+Thus, ACLD is shifting its birch management to focus on regenerating it as a component of drier
+northern hardwoods forests. Birch will be sustained as a vital aspect of northern hardwoods
+management.
+Manage for the needs of wildlife through provision of range of habitats.
+Providing habitat for wildlife or managing for wildlife comes down to diversity with balance. No
+matter what the management activity is, some species of wildlife will benefit, and others will not.
+Defined metrics for measuring wildlife habitat or improved wildlife habitat are not always clear.
+Stand attributes that are known to increase diversity such as residual basal area, percent of large
+diameter trees, snags per acre, and percent of reserved basal area that are snag/cavity trees are
+measurable and can provide some measure of diversity. The ACLD has studied these stand
+attributes and found:
+• 12% residual basal area after regeneration harvest.
+• 68% residual basal area after intermediate stand treatments.
+• 7% = percent of forest with DBH 15”+.
+• Average 5 snags per acre across all cover types.
+• 15% = average percent of trees in reserve patched with snags/cavities.
+ACLD utilizes its Habitat Management Zone concept to manage wildlife habitats at the “coarse
+filter”, landscape level. Every acre of ACLD-administered land is assigned to one of three zone
+types – Clustered, Dispersed, Mosaic, which along with cover type then becomes the basis for the
+intensity of management activity on the land.
+◄10►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Figures 5a and 5b indicate the change in distribution of habitats since 2000. The changes directly
+reflect the impacts of ACLD forest management during this period: continued reduction of
+excessively old aspen/birch forests into more balanced forests and initiation of more extensively
+applied intermediate treatment hardwood management.
+Aitkin County also strives to provide for legacy retention in aggregate patches. This approach has
+been used to mitigate potential impacts to forest values from forest management activities.
+Fig. 5a. Habitat Distribution, 2000
+30%
+25%
+20%
+15%
+10% Old
+5%
+Mature
+0%
+Young
+Fig. 5b. Habitat Distribution, 2020
+30%
+25%
+20%
+15%
+10%
+5%
+0%
+◄11►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Focus recreational management on provision of dispersed recreation and trails.
+Aitkin County has maintained its high level of recreational management since its 2001 and 2011
+strategic management plans. In 2017, Aitkin County adopted a comprehensive County Parks and
+Recreation Ordinance. This multi-faceted ordinance codified many existing and new policies into a
+single, comprehensive statement to direct management and oversight of county park lands, Long
+Lake Conservation Center, and recreational use of lands managed by the county. It also established
+the duties and authorities of the Park Commission and the ACLD regarding park and recreation
+activities.
+The County adopted its first Comprehensive Recreation Trail Plan in 2010. In 2021, the County
+adopted a Second Generation Recreation Plan. This plan built on the accomplishments over the last
+ten years and infrastructure already in place to continue leading a proactive approach that supports
+recreation trails that are environmentally sensitive, economically beneficial and community
+supported. Recreation and recreational opportunities continue to be an integral part of the ACLD’s
+mission. Improvements and accomplishments include:
+• Northwoods ATV Trail designation as a Trail of Regional Significance by the Greater
+Minnesota Regional Parks and Trails Commission (GMRPTC) - first motorized trail to
+receive that distinction.
+• Development and completion of Axtell Technical Riding Area.
+• 60 acres of pollinator habitat in 12 locations across the county and birding trails at LLCC
+and Cornish Hardwood Area.
+• Developed two designated water trails in Aitkin County, Berglund Park to Waldeck
+Access, and Aitkin City Park to the Mississippi River.
+• On-line campground reservation system that takes credit cards.
+• Shower facilities and expanded electric sites at Berglund Park.
+• Camper cabins at the Jacobson Campground.
+• Verdon Township canoe access.
+• Third Guide Horse Trails.
+◄12►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Figure 6 highlights the impact of the various trail system additions and enhancements on receipts at
+campgrounds operated by ACLD. The opening of the Northwoods Regional ATV trail in July 2010
+spurred growth in campground receipts beginning in 2013 with a bigger bump in 2015 as
+promotion and recognition of the trail increased.
+.
+Fig. 6. Campground Receipts, 2008-2020
+$30,000
+NWATV Trail opens
+$25,000
+$20,000
+$15,000
+$10,000
+$5,000
+$-
+2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020
+Maintain/enhance the quality of water yielded from County land.
+The regional landscape plan for northeastern Minnesota identifies the value of sound forestry in
+establishing and maintaining high quality lake and stream resources.3 That document states that one
+of the best ways to protect high quality water resources is to maintain healthy forests in their
+watersheds: “Forests play a critical role in keeping water clean by absorbing and filtering water,
+preventing erosion through soil stabilization, and allowing for ground-water recharge.” Forests
+accomplish this by absorbing and filtering water, preventing erosion, and facilitating groundwater
+recharge. The plan quotes Peter Jacobson, DNR Fisheries Senior Research Scientist: “Protecting
+the sponge, the forest land cover and its underlying geology, is absolutely vital to our coldwater
+fisheries. And it is this fisheries resource that is the foundational [sic] to our region’s as well as our
+state’s tourism economy.”
+Public management of forested lands is considered an effective mechanism to “protect” the land
+cover and concurrent stormwater runoff.
+3 North Central Landscape Plan A Regional Plan to Guide Sustainable Forest Management, MFRC North Central
+Regional Landscape Committee, September 20, 2017.
+◄13►
+
+Aitkin County Tax-Forfeited Land Management Plan
+Land use disturbance (e.g., development, agriculture, etc.) and protection status are used in the
+landscape plan to categorize and prioritize watersheds:
+• Lakes with watershed disturbance less than 25% and protection greater than 75% can be
+considered sufficiently protected.
+• Lakes with watershed disturbance less than 25% but levels of protection less than 75% are
+candidates for protection efforts.
+• Lakes with watersheds that have moderate levels of disturbance (25-60%) have realistic
+changes for full restoration of water quality.
+• Restoration of lakes with intensive urban and agricultural watersheds (>60% disturbance)
+to natural levels may not be realistic.
+Nearly all (96.7%) lake-based watersheds in Aitkin County fall into one of the first two categories,
+that is, are fully protected or are candidates for restoration.
+For stream watersheds, the plan states: “The amount of forest land in the watershed can be thought
+of as watershed roughness, thereby intercepting and slowing the delivery of water to the soil where
+a porous soil also retards water flow. Forest management guidelines often strive to keep forests in
+at least 40 to 60% of the watershed in order to avoid the habitat degradation and infrastructure
+failure caused by larger channel-forming peak flows and to keep sources of timber available for
+landowner objectives of habitat and financial returns…. [N]egative changes to watershed hydrology
+begin to occur when the percentage of forest converted to open lands reaches 40%. That number
+forms the basis for establishing a protection goal of 60% in forested landscapes.”
+The Aitkin County Land Department implements a number of safeguards to protect and enhance
+water quality during forest management activities. FSC Certification requires adhering to Best
+Management Practices. ACLD seeks to improve water quality by assessing and monitoring forest
+condition (e.g., forest types and age classes) on County lands, coordinating forest management
+with other landowners within specific watersheds, and applying the appropriate site level practices
+(BMPs) in forest management activities.
+Time of harvest can play a big role in water quality protection. Harvesting when the ground is not
+frozen can cause erosion and sedimentation. As shown in Table 1, approximately 68% of timber
+harvested off county land is done during frozen ground conditions.
+Table 1. Timber Sale Ground Conditions by Forest Cover Type, 2011-2021
+Cover Type Winter (Frozen) Summer/Fall (Non-frozen)
+Ash/Lowland Hardwoods 99% 1%
+Aspen 65% 35%
+Birch 72% 28%
+Northern Hardwoods 85% 15%
+Oak 75% 25%
+Pine 17% 83%
+Spruce/Fir 37% 63%
+Lowland Conifer 99% 1%
+Total 68% 32%
+◄14►
+
+Aitkin County Tax-Forfeited Land Management Plan
+As stated in the Northeast Landscape Plan there are clear links between the percent of clearcut
+forests and water degradation within watersheds. Open/young forestlands should not exceed 60%
+of the watershed. This amounts to a clearcut harvest rate of 2% annually. The ACLD is averaging
+1.2%. Figure 7 shows the percent of young forest by sub-watershed within the county in 2011 and
+2020. While ACLD’s goal is for young forest not to exceed 30% of a sub-watershed land base,
+2020 ACLD reduced its average percent from 18.6% in 2011 to 10.4% in 2020 when only one
+sub-watershed exceeded 17% and six were under 10%.
+Fig. 7. Percent of ACLD Forest Land Less than 16 Years
+Old by Subwatershed, 2001 & 2020
+Willow River
+Upper Mississippi
+St. Louis River
+Snake River
+Sissabagamah Creek
+Rum River
+Ripple River
+Rice River
+Pine River
+Kettle River
+Big Sandy Lake
+0.0% 5.0% 10.0% 15.0% 20.0% 25.0% 30.0%
+2011 2020
+Economic benefit
+The primary, but not only, economic benefit generated by management of Aitkin County’s forested
+lands is harvested timber that creates jobs for loggers and provides raw material for area industries.
+Over the past 10 years ACLD-managed lands have produced over 456,000 cords of harvested
+wood. The volume produced in the second half of the decade was 5% greater than that generated
+in the first half.
+1.9 2100: The Future Forest
+This document updates the 100-year outlook strategic plan adopted by ACLD in 2001 and first updated
+in 2011. Thus, it retains the year 2100 as the target future forest.
+The forest management portion of this plan was devised through a months’ long process of developing
+and evaluating versions of management regimes all with an eye to achieving ACLD’s strategic
+objectives. This extensive process produced a strong, balanced three-legged stool of aspen, hardwoods,
+and pine. Aspen remains the dominant cover type in terms of acres, product, and revenue. But it has
+been reduced in size to be located on the best aspen growing sites. In turn, land best suited for red and
+◄15►
+
+Aitkin County Tax-Forfeited Land Management Plan
+white pine and white spruce is converted to those species and as they mature, their higher-value product
+stream comes into play. At the same time, hardwood forests are being rigorously managed through
+harvests and a heavy dose of intermediate treatments that generate high-value products and vigorous,
+healthy forests.
+The result is a diverse landscape on which forest cover types are better aligned with the land’s ecological
+potential. This landscape offers a healthy, sustainable mix of habitat, recreational opportunities, and
+scenic values all while producing a sustainable blend of forest products for county and regional
+industries.
+Among the changes in forest cover that are anticipated to occur by 2100 are:
+• Aspen forest will hold steady in terms of acres and reach a desired age class distribution.
+• Northern hardwoods will also experience a steady number of acres while the split in
+management between stands capable of uneven age management and those requiring
+regeneration harvests will generate a desired landscape.
+• Birch as a cover type has been merged into the northern hardwood group with regeneration
+harvests. This will keep birch a solid presence on the landscape either as a stand dominant
+species or component of other stands.
+• Oak will also hold steady in terms of acres while working into a better age class distribution. In
+addition, it will increase as a component in northern hardwoods.
+• White pine acres while small will nearly double in number.
+• Red pine will add nearly 60% more acres, experience rigorous intermediate stand treatment,
+and see large number of acres age into high quality stands for timber products.
+• White spruce, like birch, will slowly disappear as a cover type while being aggressively
+introduced as a component in appropriate mixed stands.
+One perspective on this change in the structure of Aitkin’s forest resource is seen in the shifts in age
+class distribution over the planning period (Figure 8). By 2100, the overall forest is more evenly
+distributed across age classes providing for a more vigorous, productive, healthy, and resilient resource.
+What cannot be seen from this figure is that the stock of older forest (>120 years old) shifts in terms of
+forest type; whereas in 2000 these older stands were a mix of all cover types regardless of
+appropriateness and quality, by 2100 the older forest is comprised of managed stands of northern
+hardwoods, ash/lowland hardwoods, and lowland conifer.
+Figure 9 indicates the change in structure for the valuable aspen cover type. As the number of acres are
+being reduced through conversion to other forest types, focused managed brings the aspen forest into a
+desired balance through the first five 10-year age classes with a short “tail” of slightly older stands on
+prime sites providing opportunities for secondary species and sawlog quality wood.
+◄16►

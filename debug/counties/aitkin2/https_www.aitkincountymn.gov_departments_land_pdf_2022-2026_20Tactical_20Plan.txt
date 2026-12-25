@@ -1,0 +1,790 @@
+Aitkin County
+Tactical Forest Management Plan
+2022-2026 - December 25, 2021
+1
+
+Aitkin County Tactical Forest
+Management Plan 2022-2026
+Progressive and Sustainable Land Stewardship
+“To fulfill the county’s obligation as trustee for the local governmental jurisdictions of Aitkin County
+by being a responsible steward who sustains the forest for future generations, generates income for
+the county and local governmental jurisdictions, and properly utilizes the land base and renewable
+forest resources to sustain the region’s economic and social well-being.”
+25 December 2021
+2
+
+3
+
+Contents
+1. Introduction 6
+1.1 Natural Resources Advisory Committee 6
+1.2 FSC Certification 6
+2. 2022-2026 Annual Plan Objectives 7
+3. Forest Resource Management 8
+3.1 Forest Management (Coarse Filter) - Habitat Management Zones
+(HMZ) 10
+3.2 Forest Management (Fine Filter) – Forest Ecological System (FES) 12
+3.3 Forest Development and Improvement Projects 16
+3.4 Forest Threats 18
+3.4.1 High Priority 18
+3.4.2 Invasive and Noxious Weeds 18
+3.4.3 Climate Change 20
+4. Timber Harvest 21
+5. Summary of Management Outcomes 23
+6. Maintenance and Construction of Infrastructure 24
+6.1 Forest Roads 24
+6.2 Trails, Parks, and Recreation 25
+6.2.1 Snowmobile Trails 25
+6.2.2 ATV Trails 25
+6.2.3 Hiking, Cross-Country Skiing, and Hunting/Fishing Trails 26
+6.2.4 Campgrounds and Wayside Rest 26
+6.2.5 Water Accesses and Swimming Beaches 27
+7. Land Management 28
+8. Appendix A: Timber Sale Procedures 29
+9. Appendix B: Timber Harvest - Candidate Stands 32
+4
+
+List of Figures and Tables:
+Table 1: General Forest Management Objectives by Forest Type 9
+Table 2: Distribution of Forest Cover Types on Aitkin County Tax Forfeited
+Lands by 10-Year Age Class, 2021 10
+Table 3: Rotation ages of forest cover type and HMZ 12
+Figure 1: Map of Forest Ecological System (FES) 13
+Table 4: FES Strategic Acreage Shift by Forest Cover Type 15
+Table 5: Anticipated Costs of Forest Development Projects based on average
+rates of increase during previous six years (2016-2021) 17
+Table 6: 2022-2026 Aitkin County Annual Timber Harvest Goals (Acres) 21
+5
+
+1. Introduction
+The purpose of this document, herein referred to as the Tactical Plan, is to detail
+work items that will be for the next five years (2022-2026). This will be a companion
+document to the Aitkin County Strategic Forest Management Plan (100-year plan).
+Through the 100-year plan, the desired future forest condition of Aitkin County’s
+“working forest” was identified and defined according to landscape objectives, forest
+ecological systems, forest cover types, age class distributions, and other criteria.
+Established with the 100-year plan, the following strategic initiatives identify the broad
+courses of action the County will take regarding tax-forfeited land management.
+o Enhance the quality, vigor, and value of northern hardwoods.
+o Maintain forest cover types in ash and lowland hardwoods.
+o Retain a vigorous, productive, and balanced aspen resource.
+o Increase the amount of pine forest and redirect upland spruce/fir management.
+o Sustain the amount of oak forest.
+o Strive to retain birch in the landscape.
+o Manage for the needs of wildlife through provision of range of habitats.
+o Focus recreational management on provision of dispersed recreation and trails.
+o Maintain/enhance the quality of water yielded from County land.
+1.1 Natural Resources Advisory Committee
+Policies and direction governing Aitkin County Land Department ACLD land
+management is steered by the Natural Resources Advisory Committee (NRAC).
+This group of citizens is a critical partner, providing perceptions and guidance that
+help focus and improve the forest and land management program of the ACLD.
+1.2 FSC Certification
+The forest land management of the ACLD has been certified as “well-managed” by
+Preferred by Nature™ in accordance with the standards of the Forest Stewardship
+Council™ (FSC®). Forest products harvested from Aitkin County forests can carry the
+FSC® label, ensuring consumers that the product is the result of environmentally,
+economically, and socially responsible forest management.
+6
+
+2. 2022-2026 Annual Plan Objectives
+In keeping with the mission statement, the ACLD has provided a variety of benefits and
+services from county managed lands since 1939. Aitkin County uses a “working forest”
+model to focus management on tax-forfeited lands. Through active forest
+management, Aitkin County is able to:
+1) invest in the forest resource development (tree planting, timber stand
+improvement)
+2) ensure ecosystem services (high priority forests, wildlife habitat, protection of
+rare, threatened, and endangered species, biodiversity, watershed quality)
+3) source traditional and non-timber forest products (timber, pulp, berries,
+syrup, decorative materials, firewood)
+4) construct and maintain infrastructure (forest roads, recreational trails,
+county parks, public water accesses)
+5) provide other direct county services (land survey monumentation,
+geographic information systems (GIS), E911 system for local emergency services,
+and local forest products economic development)
+7
+
+3. Forest Resource Management
+Aitkin County manages a total of approximately 224,500 acres; of which, there are
+approximately 158,825 acres of commercial forest. A key concept in forest management
+is the forest stand, which is a group of trees uniform enough in composition to be
+managed as a unit. Forest stands are often described by the dominant tree species
+present. Because each species has unique growth habits related to its growth (i.e., shade
+tolerance, regeneration strategies, etc.), management objectives and silvicultural
+systems vary with forest cover type (Table 1: General Forest Management Objectives by
+Forest Types).
+Forest stands are further classified by the age of one or a few dominant trees in the
+stand. Generally, ACLD age-class distributions are studied in 10-year increments.
+Sustainable forestry programs seek to maintain a balance of age classes of all major
+forest types in the landscape. Balanced age-class distributions contribute to the
+sustainability of timber-yield for forest products and to ecological complexity of a
+landscape in support of a coarse-filtered wildlife habitat approach (Table 2: Distribution
+of Forest Cover Types).
+8
+
+Table 1: General Forest Management Objectives by Forest Type
+Rotation Silvicultural
+Forest Type General Management Strategies for Forest Types
+Age System
+Ash/Lowland Even or IST - crown thin to improve growth on crop trees/group selection for regeneration
+90-110+
+Hardwoods Uneven Age RH - remove overstory to release advanced regeneration
+Aspen 45-55 Even Age RH - remove overstory to regenerate by root suckering
+IST - crown release thin to improve growth on crop trees
+Paper Birch 55-75 Even Age
+RH - remove overstory to regenerate by planting or natural seeding
+Northern Hwds -
+None Uneven Age IST - crown thin to improve growth on crop trees/group selection for regeneration
+Uneven
+Northern Hwds - IST - crown thin to improve growth on crop trees/group selection for regeneration
+55-75 Even Age
+Even RH - remove overstory to release advanced regeneration
+IST - crown thin to improve growth on crop trees
+Oak 100-120 Even Age
+RH - remove overstory to release advanced regeneration
+IST - crown release thin to improve growth on crop trees
+White Pine 90-150 Even Age
+RH - remove overstory to regenerate by planting or natural seeding
+IST - crown release thin to improve growth on crop trees
+Red Pine 90-120 Even Age
+RH - remove overstory to regenerate by planting or natural seeding
+IST - crown release thin to improve growth on crop trees
+White Spruce 70 Even Age
+RH - remove overstory to regenerate by planting or natural seeding
+Balsam Fir 50-60 Even Age RH - remove overstory to regenerate by planting or natural seeding
+Black Spruce 90-110 Even Age RH - remove overstory to regenerate by natural seeding
+Tamarack 90-110 Even Age RH - remove overstory to regenerate by natural seeding
+Forest Type - defined by the predominant species in the forest stand
+Rotation Age - the age when forest growth has slowed significantly, and the stand is ready for a regeneration harvest
+Silvicultural System - the process used to tend, harvest, or regenerate a forest stand
+*Even Age - system to manage stands where trees are about the same age
+*Uneven Age - system to manage stands that have 3+ age classes
+Regeneration Harvest (RH) - harvest to encourage forest regeneration to create a new forest stand (clearcut,
+shelterwood, etc.)
+Intermediate Stand Treatment (IST) - a partial harvest to improve growth of crop trees and/or create canopy gaps to
+encourage regeneration (thin, single tree section, group/patch selection)
+9
+
+Table 2: Distribution of Forest Cover Types on Aitkin County Tax Forfeited Lands
+by 10-Year Age Class, 2021 (acres).
+3.1 Forest Management (Coarse Filter) - Habitat Management Zones (HMZ)
+Three Habitat Management Zones were established to manage areas under differing
+landscape level objectives. Every township has 36 sections which are grouped into 9
+habitat management zones with each HMZ covering four square sections (about 2,500
+ac2). These designations cover an area, not an individual stand, and are designed to
+provide guidance during planning. These three zones are:
+• “Clustered” management attempts to increase the amount of interior forest.
+• “Dispersed” management seeks to increase the amount of edge habitat.
+• “Mosaic” is considered a transition zone on the continuum between Clustered
+and Dispersed.
+The landscape habitat objectives of ACLD give direction for providing a range of forest
+types in a “coarse-filter” approach. Current wildlife conservation science encourages a
+combined coarse-filter and fine-filter approach for managing ecosystems across the
+landscape. Coarse-filter habitat management maintains or enhances a range of forests
+in a range of conditions across the landscape and is described as follows:
+1. Clustered – Mature, Contiguous Forest
+• Reserve trees/patches: >10% basal area (even-age regeneration harvest).
+• Rotation age: 100-120% of normal rotation age.
+• Forest stages: Mature and transition stages.
+• Patch size: Large forest patches, forest interior habitat.
+• Forest types: Long-lived, mid-tolerant to tolerant tree species.
+General Description:
+• Manage for large patch sizes by maintaining, connecting, or expanding existing
+10
+C o ve r T y p e
+A s h
+L o w la n d H a rd w o o d s
+A s p e n
+B irc h
+B a lm o f G ile a d
+N o rth e rn H a rd w o o d s
+O a k
+W h ite P in e
+R e d P in e
+Ja c k P in e
+W h ite S p ru c e
+B a ls a m F ir
+B la c k S p ru c e - U p la n d
+T a m a ra c k
+W h ite C e d a r
+B la c k S p ru c e - L o w la n d
+T o ta l
+0 -1 0
+9 6
+1 0 2
+1 1 ,6 1 5
+5 5 7
+-
+2 ,2 7 0
+1 5 7
+1 1 2
+5 7 0
+3
+5 8 1
+5 4
+-
+4 6 6
+-
+8 2
+1 6 ,6 6 5
+1 1 -2 0
+8 7
+-
+1 1 ,2 4 0
+9 7
+-
+3 0 9
+2 3
+1 4 3
+3 1 6
+-
+6 4 8
+6 6
+-
+5 3 2
+-
+4 0
+1 3 ,5 0 1
+2 1 -3 0
+3 8
+-
+1 3 ,2 6 9
+7 2
+-
+3 0 0
+7
+2
+2 5 0
+-
+3 4 3
+2 0 2
+-
+1 8 5
+-
+1 2
+1 4 ,6 8 0
+3 1 -4 0
+3 0 4
+2
+1 2 ,1 7 0
+5
+-
+3 2 8
+2 4
+-
+1 ,0 7 7
+1 8
+3 0 7
+4 2
+1 2 4
+2 9 5
+-
+4
+1 4 ,7 0 0
+4 1 -5 0
+1 7 8
+-
+7 ,6 5 9
+2 1
+1 2
+3 3 3
+2 7
+-
+3 2 0
+-
+5 4
+4 4
+-
+7 8 3
+-
+2 2 8
+9 ,6 5 9
+5 1 -6 0
+5 8
+3 2
+1 ,7 9 3
+-
+-
+1 9 3
+-
+3 0
+5 1 0
+5
+2 3 6
+7 2
+-
+4 3 9
+-
+3 ,5 7 7
+6 ,9 4 5
+6 1 -7 0
+4 9
+4 7
+3 4 5
+1 6
+-
+4 3 3
+-
+-
+1 5 1
+2
+7 0
+1 1 4
+-
+3 9 7
+-
+1 ,8 7 3
+3 ,4 9 7
+7 1 -8 0
+1 5 1
+1 4 9
+5 7 3
+1 9 0
+3 3
+3 ,6 5 8
+5 0 9
+-
+8
+-
+-
+2 5 4
+-
+8 8 5
+-
+1 ,0 9 4
+7 ,5 0 4
+8 1 -9 0
+5 5 5
+6 4 9
+4 0 9
+6 8 8
+2 4
+1 2 ,4 1 0
+2 ,8 3 3
+-
+3 0
+-
+-
+1 6 8
+-
+1 ,4 1 0
+3 0
+3 8 9
+1 9 ,5 9 5
+9 1 -1 0 0
+1 ,8 9 4
+6 9 5
+7 7
+2 0 5
+1 4
+7 ,5 5 2
+6 ,0 8 7
+4 1
+4 9
+-
+-
+9 3
+1 3
+1 ,0 0 0
+5 7
+1 ,3 8 4
+1 9 ,1 6 1
+1 0 1 -1 1 0
+3 ,2 7 2
+5 7 9
+-
+4 0
+-
+3 ,6 4 7
+5 0 8
+2 7
+1 1 2
+-
+-
+4 0
+-
+1 ,0 3 5
+3 2 7
+2 6 9
+9 ,8 5 6
+1 1 1 -1 2 0
+3 ,6 4 7
+5 5 0
+-
+2 7
+-
+1 ,8 9 3
+2 2
+2 4
+6 6
+-
+-
+1 2
+-
+1 ,4 5 5
+4 8 3
+1 3 9
+8 ,3 1 8
+> 1 2 0
+6 ,9 7 8
+6 3 1
+-
+-
+-
+1 ,0 0 9
+-
+3 0
+4 3
+-
+-
+-
+-
+3 ,7 3 2
+1 ,7 1 2
+6 0 9
+1 4 ,7 4 4
+T o ta l
+1 7 ,3 0
+3 ,4 3
+5 9 ,1 5
+1 ,9 1
+8
+3 4 ,3 3
+1 0 ,1 9
+4 0
+3 ,5 0
+2
+2 ,2 3
+1 ,1 6
+1 3
+1 2 ,6 1
+2 ,6 0
+9 ,7 0
+1 5 8 ,8 2
+76083579289174905
+
+patches and/or creating new large patches through harvesting/regenerating
+• The objective is to emphasize forest interior habitat by maintaining the largest
+possible mature, closed-canopy forest habitat patches at any given time. This may
+require “clustering” regeneration harvests over time and space in zones
+dominated by intolerant tree species.
+2. Dispersed – Young, Patchy Forest
+• Reserve trees/patches: < 5% basal area (even-age regeneration harvest).
+• Rotation age: 80-100% of normal rotation age.
+• Forest stages: Young and transition stages.
+• Patch size: Small forest patches, forest edge habitat.
+• Forest types: Short-lived intolerant to mid-tolerant tree species.
+General Description:
+• Manage for a collection of small (<40 acre) patches.
+• The objective is to emphasize forest edge habitat, including age class and species
+diversity within a relatively small area.
+3. Mosaic – Diverse, “Transition Zone” Forest
+• Reserve trees/patches: 5-10% basal area (even-age regeneration harvest).
+• Rotation age: 100% of normal rotation age.
+• Forest stages: A “balanced” range of stages.
+• Patch size: Forest patch size based on their proximity to other HMZ.
+• Forest types: A range of forest types.
+General Description:
+• Manage for a range of patch sizes.
+• Maintain existing large patches with dispersed management in the balance of the
+zone.
+• The objective is to provide a balance of both edge and interior habitat and in
+many cases, act as a transition zone between dispersed and clustered zones.
+• It is desirable to position large patches adjacent to large patches in adjoining
+HMZs. In areas dominated by early successional shade intolerant species, the
+mosaic may shift over time (the location of large and small patches).
+The diversity provided by the HMZ course filter allows for a planned forest with general
+forest characteristics. Table 3 depicts the percentage of Aitkin County managed lands
+that are within the three HMZ landscape objectives.
+The majority of acreage in the clustered zone is northern hardwood and oak cover
+types, which have longer rotation ages (Table 3). Shorter lived species such as birch
+and aspen dominate the dispersed and mosaic cover types.
+11
+
+Table 3: Acre distribution for each HMZ
+Table 17. Habitat Management Zone Designation by Commercial Forest Cover Type, 2020*
+Acres Percent
+Cover Type Clustered Dispersed Mosaic Clustered Dispersed Mosaic
+Ash 3,046 4,871 9,354 17.6% 28.2% 54.2%
+Lowland Hardwoods 130 1,238 2,048 3.8% 36.2% 60.0%
+Aspen 3,681 24,767 30,190 6.3% 42.2% 51.5%
+Balm of Gilead 0 32 51 0.0% 38.6% 61.4%
+Northern Hwds-uneven 6,067 2,814 10,038 32.1% 14.9% 53.1%
+Northern Hwds-even 3,725 3,665 9,875 21.6% 21.2% 57.2%
+Oak 2,457 1,869 5,869 24.1% 18.3% 57.6%
+White Pine 95 115 199 23.2% 28.1% 48.7%
+Red Pine 74 1,455 1,882 2.2% 42.7% 55.2%
+Jack Pine 0 21 7 0.0% 75.0% 25.0%
+White Spruce 29 1,234 927 1.3% 56.3% 42.3%
+Balsam Fir 106 535 521 9.1% 46.0% 44.8%
+Black Spruce, lowland 1,026 2,295 6,360 10.6% 23.7% 65.7%
+Tamarack 1,123 2,295 9,013 9.0% 18.5% 72.5%
+White Cedar 311 1,317 982 11.9% 50.5% 37.6%
+Black Spruce, upland 37 0 101 26.8% 0.0% 73.2%
+Total 21,907 48,523 87,417 13.9% 30.7% 55.4%
+*Just under 1,000 acres across all types do not have a HMZ designation.
+3.2 Forest Management (Fine Filter) – Forest Ecological System (FES)
+Forest Ecological Systems, or FES, are used in planning and operationally to determine
+underlying ecosystem attributes of lands on which forest stands occur (Fine Filter). The
+FES is integrated with forest cover types to design appropriate forest stand
+prescriptions to achieve overall management objectives. Stand management objectives
+are summarized as maintaining the existing forest type, enhancing a different tree
+species component of the stand, or restoring to a suitable forest type. Figure 1 is a
+generalized map showing the location of the (FES) in Aitkin County.
+12
+
+Figure 1: Map of Forest Ecological System (FES).
+The FES units were established by utilizing computer-based technology, such as
+Geographic Information Systems (GIS) and Global Positioning Systems (GPS), along
+with traditional field data collection techniques. Over a 3-year period, plant ecologists
+collected field data (using relevé plots) to establish the native plant community (NPC) on
+the site. The plot locations were recorded using a GPS unit. Once classified by the NPC,
+the plots were “intersected” with Aitkin County’s digital soil survey, using GIS. The GIS
+intersect “geographically” matches the NPC with the soil map unit. This allows analysis
+of relationships between NPC and soil characteristics, such as drainage class, surface
+texture, and slope percent. The FES units are a result of trends in the soil/NPC
+13
+
+relationship. The soil map units are used as the basis for the FES units and are
+described as follows:
+Dry-Mesic System
+DHC = Dry-Mesic Hardwood/Conifer: Soil complexes with well-drained sandy soils
+intermixed with moderately drained loamy soils. The mesic hardwood and fire-
+dependent plant community boundaries are difficult to delineate by mapping units (red
+oak, white pine).
+DMC = Dry-Mesic Conifer: Very well drained sandy soils, which contain fire-dependent
+plant communities (red pine, aspen).
+Mesic System
+MMH = Mesic-Mixed Hardwoods: Well-drained loamy sands, which typically contain
+the “drier” mesic hardwood plant communities (red oak, basswood).
+MNH = Mesic Northern Hardwoods: Moderately drained loamy soils, which typically
+contain the “richer” mesic hardwood plant communities (sugar maple, basswood).
+Wet-Mesic System
+WBH = Wet-Mesic Boreal Hardwood/Conifer: Somewhat poorly drained loams & sandy
+loam’s containing “boreal” plant communities. (aspen, balsam fir).
+WMH = Wet-Mesic Hardwoods: Somewhat poorly drained loamy soils with wetter mesic
+hardwood plant communities (aspen, red maple).
+WLH = Wet-Mesic Lowland Hardwoods: Very Poorly Drained (periodically flooded)
+mineral soils containing “water tolerant” plant communities (black ash, silver maple).
+Organic System
+XHC = Organic Hardwood/Conifer: Very poorly drained, relatively nutrient rich mucks
+or shallow peat soil containing water tolerant plant communities (black ash, northern
+white cedar).
+XLC = Organic Lowland Conifer: Very poorly drained, nutrient poor peat soil dominated
+by lowland conifer plant communities (black spruce, tamarack).
+The Aitkin County 100-year Long Range Strategic Plan anticipates a shift in acreages
+of cover types within FES types. The strategic acreage shifts will allow the ACLD to
+monitor actual changes as compared to the model to evaluate how well the forest
+management activities are achieving the 100-year goals (Table 4: FES Strategic
+Acreage Shift by Forest Cover Type).
+14
+
+Table 4: FES Strategic Acreage Shift by Forest Cover Type
+The strategic acreage shift by forest cover type shows expected increases and decreases in forest cover type acres as
+modeled and predicted by Aitkin County’s 100 Year Forest Strategic Management Plan (FMP).
+Table 4. Strategic Acreage Shift by Forest Cover Type by Native Plant Community
+e
+t n a lP e v it a N y t in u m m o C h s A d n a lw o L d o o w d r a H n e p s A h c r iB r e p a P d a e liG f o m la B n r e h t r o N s d o o w d r a H k a O e n iP e t ih W e n iP d e R e n iP k c a J e c u r p S e t ih W r iF m a s la B e c k u c r a p lB S k c a r a m a T t ih W n r e h t r o N r a d e C
+FDn43
+= = < = = < + ++ + < + + = = =
+MHc26
+FDn33
+= = << << = << = + + = + = = = =
+FDc34
+MHn35
+= = = = = < ++ + < < + = = = =
+MHc36
+MHn47 = = << < = ++ + + < < + + = = =
+MHn44 = = + < = < < + = < + ++ = + =
+FFn57
++ + < = = < = = = < = = = = =
+FFn67
+MHn46
+= = + < = < < + = < + + = = =
+MHc47
+WFn64
++ = < = = = = = = = = = = = +
+WFn55
+APn80
+< < = = = = = = = = = + + + =
+FPn82
+Acreage shift key: = remain stable < decrease
++ increase << significant decrease
+++ significant increase
+15
+
+3.3 Forest Development and Improvement Projects
+Forest development includes all work that is done on forest lands managed by the
+county as “investments” for the future. Generally, these are activities that do not
+generate immediate revenue for the county but increase some forest related value, often
+for timber or wildlife. Timber Stand Improvement (TSI) includes activities such as
+aerial seeding, tree planting, site preparation prior to tree planting, mechanical and
+chemical release, bud capping, and invasive species control.
+Forest Inventory/Monitoring: ACLD has a Senior Forester who annually updates the
+forest inventory data and associated GIS mapping. The focus will continue to be altered
+stands (harvest activity) and priority stands such as high-quality hardwoods and stands
+that have not been visited in some time. ACLD plans to continue or expand other
+ongoing projects including forest growth/yield measurements and native plant
+community mapping.
+Aerial seeding: In late August of 2019, the ACLD collected tamarack cones to be
+processed for aerial seeding. Approximately 6.6 bushels of cones yielded 5.36 pounds
+of viable tamarack seed. In the fall of 2020, two sites (15 acres and 23 acres) were aerial
+seeded at a rate of 1 oz. of tamarack seed per acre. The ACLD still has roughly 48
+ounces of seed in storage for future seeding projects. Depending on cone crops,
+additional processing will be done in the future. Tamarack seed continues to be in short
+supply and when available, is very expensive.
+Tree planting: One of Aitkin County’s long-term strategic objectives is to increase the
+amount of upland conifers on the landscape. Planting conifers diversifies the forests
+which contributes to forest health. Decisions to restore conifers in a stand are
+determined on a site-by-site basis using underlying ecosystem properties (FES),
+current vegetation types, and tree seed source availability. From 2017 to 2021, the
+Land Department planted roughly half a million trees. Red pine comprised 58% of the
+trees planted, white spruce represented 38%, and balsam fir was 4%. Only 500 white
+pine were planted in that time span. Aitkin County anticipates planting between 75
+and 100 acres per year over the next five years. If unexpected weather events occur,
+such as blowdowns or droughts, the planting acres may be adjusted.
+Site preparation: Site preparation work is used to prepare the ground for seedling
+establishment following a harvest. Site preparation may remove vegetation that
+will compete with crop species seedlings (planted or seed-origin) or to provide a
+good seed bed for tree species whose seeds require mineral soil to get established.
+Site preparation can be done during a harvest by dragging felled trees to stir up the
+soil (scarification), or after a harvest using special equipment such as anchor chains.
+In areas with well drained soils, there are opportunities to re-establish pine species.
+Disk trenching prior to planting seedlings has been effective in increasing
+16
+
+regeneration success of pines. Mechanical and chemical site preparation activities
+have been relatively stable over the last couple of years. Barring any major natural
+disturbances, it is anticipated that between 20 and 30 acres are treated each year for
+the next five-year period.
+Mechanical and chemical release: Between 2017 and 2021, the county averaged
+approximately 131 acres of mechanical release a year. In 2021, the ACLD contracted a
+chemical release on 31 acres of planted red pine. Release is a pre-commercial
+“weeding” of younger forest stands to increase growth on targeted “crop” tree species
+by reducing competition and achieve desirable spacing and density of crop tree stems.
+Release is a type of TSI. Future mechanical release efforts should remain at similar
+levels to what has been done in the last five years. Chemical release in the next five
+years will be evaluated on a site-by-site basis depending on competition.
+Bud capping: Protecting newly planted seedlings from herbivory has been a growing
+expense over the last five years. In 2017, the ACLD bud capped 93 acres at a rate of
+$47.83 per acre. In 2021, 349 acres were contracted to be capped at a rate of $62.68
+per acre. With stable numbers of pine being planted, it is expected that future bud
+capping expenses stabilize as well.
+Invasive species control: The ACLD currently sprays pesticide to control garlic
+mustard, spotted knapweed, tansy, thistle, and buckthorn. Buckthorn control is
+contracted out, all other spraying is done in-house. 2020 was the first year the County
+treated buckthorn in forested stands. Future efforts on buckthorn control will continue.
+A grant from the Minnesota Department of Agriculture helped cover spraying costs in
+2020 and 2021. Additional grant dollars will be sought.
+Summary: The potential costs of forest development projects were estimated based on
+an average cost increase of projects during the previous five years and expected future
+projects (2017-2021; Table 5).
+Table 5: Anticipated Costs of Forest Development Projects based on average
+rates of increase during previous five years (2016-2021).
+Tree Invasive
+Year Release² Bud Capping Total
+Establishment¹ Species
+2022 $ 27,000 $ 28,000 $ 26,000 $ 5,000 $ 86,000
+2023 $ 24,000 $ 30,000 $ 26,000 $ 5,000 $ 85,000
+2024 $ 27,600 $ 35,000 $ 27,500 $ 5,000 $ 95,100
+2025 $ 27,500 $ 32,000 $ 30,000 $ 5,500 $ 95,000
+2026 $ 30,650 $ 34,000 $ 33,000 $ 6,000 $ 103,650
+¹Includes aerial seeding, tree planting, and site preparation
+²Includes chemical and mechanical release
+17
+
+3.4 Forest Threats
+3.4.1 High Priority
+Emerald Ash Borer (EAB) is an insect that attacks and kills ash trees. It is spread
+through short distance natural flight and infested firewood transported long
+distance. Adults are small, iridescent green beetles that live outside of trees during the
+summer months. The larvae are grub or worm-like and live underneath the bark of ash
+trees. Trees are killed by the tunneling of the larvae under the tree's bark. Of
+Minnesota’s 87 Counties, 28 are currently under quarantine for EAB. Aitkin County is
+not one of them.
+Ash dominated forests represent approximately 11% of Aitkin County lands. An EAB
+infestation of any size has the potential dramatically alter the composition of the County
+land base. In response to this threat, Aitkin County will continue to follow the latest
+science and silviculture guidelines and respond according should there be an outbreak.
+Forestry staff will be active in seeking out continue education opportunities. Over the
+next five years, ash will continue to be managed according to the long-term Strategic
+Plan.
+Oak Wilt is a non-native fungal disease that kills oak trees, especially from the red oak
+family. The disease spreads below ground from connected tree roots or above ground by
+insects through fresh tree wounds. The known range of oak wilt in Minnesota as of June
+of 2021 includes the follow counties that border Aitkin County: Crow Wing, Mille Lacs,
+Kanabec, Pine, and Carlton. Oak wilt has not been detected in Aitkin County. ACLD
+will monitor for signs of infection in oak stands. A more proactive approach will include
+not logging oak stands from May to July. Foresters will be familiar with the signs of oak
+wilt and understand what steps need to be taken to prevent spreading.
+3.4.2 Invasive and Noxious Weeds
+Buckthorn was brought in from Europe in the mid 1800’s as a hedging material. The
+plant soon escaped and invaded forests, yards, parks, and roadsides. The plant is very
+aggressive and shades out native shrubs and small trees that grow in the mid-layer of
+the forests. It can also restrict the natural regeneration of tree species. An inventory of
+buckthorn in ACLD pine stands was done in 2016. In 2020 and 2021, ACLD contracted
+out the treatment of small infestations in several pine stands and will continue to into
+the future. Foresters do have access to ‘Buckthorn Blasters’ and small hand saws so
+they can treat plants as they discover them.
+Garlic Mustard is a biennial herb that was introduced from Europe in the 1860’s. It is
+known for producing copious amounts of seed that are viable for up to 10 years. In
+invaded areas, garlic mustard forms a single-species carpet on the forest floor. Garlic
+mustard was first observed off the Blind Lake ATV Trail in 2014. Staff manually
+removed observed plants and sprayed the site with an herbicide. Additional garlic
+18
+
+mustard plants have been observed during subsequent site visits. The site will continue
+to be visited annually by staff and treated as needed. Although the plants have not been
+allowed to produce new seed for a number of years, it is expected that new plants will
+continue to sprout up over the next five years.
+Spotted Knapweed was introduced from Europe and Asia in the 1890s and can now be
+found throughout the northern half of Minnesota. It is highly invasive and can spread
+quickly along roads and in gravel pits. Its presence in forest stands can reduce biological
+diversity and hinder reforestation efforts. ACLD annually treats its forest roads and
+gravel pits for spotted knapweed and will continue to do so.
+Wild Parsnip is native to Asia and Europe, but invasive in North America. This plant
+typically measures two to five feet tall and has stems that are hairless and grooved.
+Umbels are generally 2- 6 inches wide and contain many small, 5- petaled yellow
+flowers that bloom from June through late August. Contact with wild parsnip can cause
+skin irritation, blistering rashes, and skin discoloration. Reports of this plant in Aitkin
+County have been confirmed. When detected, plants should be treated immediately.
+Prevention is the best approach in dealing with invasive species. ACLD is an active
+member of the newly formed Aitkin County Terrestrial Invasive Species Management
+Association (ACTISMA). The ACTISMA has a goal of effective, efficient, and
+coordinated invasive species management in Aitkin County. Partners include
+Minnesota Department of Natural Resources-Forestry, Minnesota Department of
+Transportation, Aitkin County Highway Department, Aitkin County Land Department,
+Rice Lake National Wildlife Refuge, and Aitkin County Soil and Water Conservation
+District.
+Aitkin County shares a common goal with Carlton County of implementing forest
+management conservation strategies for forest dwelling bats. This is outlined in a
+Habitat Conservation Plan. White Nosed Syndrome (WNS) is a fungal disease that
+affects forest dwelling bats as they winter in caves. Forest bats such as the northern
+long-eared and the little brown are susceptible to this disease because they hibernate in
+caves overwinter. Forest management, including timber harvesting, may potentially
+result in impacts leading to “take” as defined under the Endangered Species Act (ESA),
+of federally listed bats.
+The ACLD forest bat conservation approach will focus on two scales.
+1) Forest Stand:
+a. Protection of known roost trees during harvest
+b. Retention of potential/future roost trees post-harvest
+2) Sub Landscape (4-square mile areas, Habitat Management Zones):
+a. Evaluate forest bat roosting habitat (deciduous forest acres age 30+)
+19
+
+b. Adequate potential roost trees within foraging distance
+3.4.3 Climate Change
+Climate is a critical component in defining forest habitat diversity, health,
+and distribution. ACLD addresses the potential impacts of climate change
+by:
+A) managing for a naturally diverse, healthy, and productive forest
+possessing enhanced resilience for adapting to future changes in local
+climate,
+B) Promote diverse age classes of species to increase structural diversity within
+stands and across the landscape and buffer the inherent vulnerability of
+stressors to any one age class,
+C) Use sound management practices that maintain legacy patches of desired
+species which can facilitate persistence, colonization, adaptation, and migration
+responses.
+20

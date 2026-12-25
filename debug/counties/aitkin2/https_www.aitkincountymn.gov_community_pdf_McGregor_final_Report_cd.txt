@@ -1,0 +1,743 @@
+M G A
+C REGOR REA
+C D S
+OMMUNITY ESIGN TRATEGY
+FINAL REPORT
+October 2002
+
+The preparation of this report is funded partially by the Big Sandy Area Lakes Watershed Management Project
+(BSALWMP) through a Minnesota Pollution Control Agency (MPCA) Clean Water Partnership grant to the Greater
+McGregor Area Development Council (a.k.a. McGregor Area Community Core Group). Additional funding was
+provided by Aitkin County, the City of McGregor and the Townships of Libby, Turner, Workman, Shamrock, Jevne,
+McGregor, Unorganized and Spalding.
+Study Team Members/Roles:
+Principal Investigator:
+Thora Cartlidge
+Center for Rural Design
+Co-Investigator:
+Regina Bonsignore
+Design Center for American Urban Landscape
+Design Team Members:
+Michael Byrd
+Nicole Chang
+Marcia Costa
+Anna Ferreira
+Wesley Hellevik
+Nicholas Iyardurai
+Lynda S. Lawson
+Manjula Sharma Nandiraju
+Nancy Nagler
+Stephen Roos
+Dewey Thorbeck
+Melissa Wyatt
+Acknowledgements
+This project could not have been accomplished without the cooperation and knowledge of the McGregor Area Commu-
+nity Core Group. In addition we owe thanks to the City of McGregor, especially Mayor Penny Olson and City Clerk
+Judy Cirilli, for organizing the core group meetings and community workshops; to Minnesota Extension Service, for
+providing Jean Pitt’s time to advise on MES shoreland management programs, and Sara Christopherson’s time to
+advise on wastewater systems; and to the lakes associations, business interests and many individual citizens whose
+ideas contributed much to the strategy document. Discussions with Aitkin County and the BSALWMP Board were
+helpful in understanding the socio-economic and watershed contexts for McGregor area development. Rian Reed, with
+the MnDNR, and MPCA’s Bruce Wilson gave important regulatory and policy advice regarding water resources
+protection. We appreciate as well the cooperation of the professional firms that shared information on similar rural
+development projects they are undertaking.
+The Final Report, along with background information on the planning process, is also available online at the Center
+for Rural Design website <http://ruraldesign.coafes.umn.edu/mcgregor.htm>
+October 2002
+Center for Rural Design,
+College of Architecture and Landscape Architecture and
+College of Agricultural, Food and Environmental Sciences,
+University of Minnesota
+Design Center for American Urban Landscape
+College of Architecture and Landscape Architecture
+University of Minnesota
+
+TABLE OF CONTENTS
+Page
+Executive Summary 1
+The Process
+The Product
+Recommendations
+Introduction 3
+Document Format
+Goals and Need for a Regional Design Strategy
+Planning Process
+Planning Tools/Approach
+General Planning Issues
+Design Principles
+Sustaining McGregor as Center of Region 9
+Planning Issues
+Design Assumptions
+Development Scenarios
+Implementation Policy and Projects
+Visualizing Lakeshore Development 15
+Planning Issues
+Design Assumptions
+Development Scenarios
+Implementation Policy and Projects
+Building Relationships around Water 19
+Planning Issues
+Design Assumptions
+Development Scenarios
+Implementation Policy and Projects
+Summary Recommendations 25
+Priority Projects
+Appendices 35
+Appendix 1: Timeline and Projects 37
+Appendix 2: Community Workshops and Core Group 39
+Meetings: Notes, Minutes and Questions
+Appendix 3: Affordable Housing and Economic 59
+Development Funding and Technical Assistance
+Appendix 4: Natural Resources and Trails Funding and 63
+Project Assistance
+Appendix 5: References 65
+Appendix 6: Priority Projects Posters 67
+Appendix 7: McGregor Development Scenarios 83
+Appendix 8: Maps 115
+
+Executive Summary
+The Process
+Small communities like McGregor, constrained by budget and other resources, can benefit
+from partnering with others on land use planning. McGregor area citizens addressed water
+quality and growth management questions facing them, embarking on a planning process
+that also involved the Watershed District, the City of McGregor and surrounding town-
+ships, lakeshore associations and business interests, federal, state and county agencies. A
+history of ditching and drainage, combined with damaging increases in phosphorous levels
+in the Big Sandy Area Lakes system, focused the issues. Allowing development while pro-
+tecting the rich mosaic of wetlands and waterways in this Mississippi River sub-watershed
+became the challenge.
+A team led by the Center for Rural Design (Design Team, hereafter) undertook the task of
+visualizing where and how development could occur. The underlying goal was to improve
+the McGregor area community’s economic interest and promote the region’s ecological
+health. Proposals that emerged from this visualization process will help prevent future loss
+of the scenic value and natural resource base unique to the area.
+The planning process:
+· Identified areas where development pressures are forcing physical change to
+sensitive natural resources, to understand how land use decisions aligned with the
+goals of the County’s comprehensive plan.
+· Produced a series of land use scenarios for potential development areas, to
+illustrate the issues to be considered and to demonstrate community design
+principles as a guide to land use decisions.
+· Recommended an implementation program prioritized for managing growth that is
+project-based and incremental in nature and capitalizes on the natural resource
+wealth and citizen energy that characterize the region.
+· Documented the process in a format that accurately tracks the evolution of this
+citizen-based strategy for sustaining the McGregor area community’s diversity and
+vitality.
+Early in the process, the citizens’ committee adopted a formal identity as the McGregor
+Area Community (Core Group, hereafter), with the following definition:
+“We are connected by roads and communications networks, governance and services, cultural
+and natural resources. We are based in social ties to each other and with ties to this place. We
+are bound together by a concern for managing change that ensures quality of life for the whole
+community.”
+The Product
+This Design Strategy is a framework for addressing issues related to water quality and
+quality of life in three areas of change: the City of McGregor, area lakeshores, and the
+recreational landscape of the Big Sandy Area Lakes region.
+Such a planning framework is not a land use plan, rather it offers an integrated approach to
+making decisions about growth and development, grounded in a comprehensive understand-
+McGregor Area Community Design Strategy 1
+
+ing of the Big Sandy Area lakes region and built on citizens’ knowledge and personal experi-
+ence as well as agencies’ expertise to picture a sustainable future for the McGregor area.
+A citizen-based planning framework produced a set of agreed upon community design
+principles the community can use to shape future development. The McGregor Area com-
+munity design principles are:
+· Maintain McGregor as the center of this sub-region.
+· Minimize disturbance to natural resources from development.
+· Utilize existing infrastructure to locate new development.
+· Integrate wastewater and storm water systems into a green space system.
+· Preserve and restore wetlands and habitat corridors.
+· Connect towns to lakes with recreational trails along natural features.
+· Improve water quality value and quality of life with all development.
+· Make the planning process visible.
+· Create a communication structure for collaborative decision-making on future
+development.
+The principles promote three general goals that translated into three planning task areas:
+· Sustain McGregor as a vital sub-regional center
+· Visualize sustainable lakeshore development
+· Build a stewardship relationship with water resources through recreation
+Recommendations
+Main recommendations are as follows:
+· Adopt this Strategy as a planning framework to complement Aitkin County’s
+Comprehensive Plan and support the Big Sandy Area Lake Watershed Management
+Project (BSALWMP) Management Plan.
+· Amend zoning and other regulatory tools to accommodate the community design
+principles espoused by the Design Strategy.
+· Move forward on the recommended priority projects as funding becomes available
+and, where possible, as part of larger funded initiatives.
+· Use the design principles to evaluate proposed developments and for proposing new
+development.
+· Continue to make the planning process visible and inclusive.
+In addition, this Design Strategy document outlines implementation recommendations for
+each of the planning task areas.
+2 McGregor Area Community Design Strategy
+
+Introduction
+Document Format
+This document tracks a community planning process that addressed growth management in
+the McGregor region of Minnesota and sets a strategy for realizing specific community
+goals. Its focus is based in part on the Big Sandy Area Lakes Watershed Management
+Project (BSALWMP) mandate to “provide a local mechanism to encourage equal partnership
+among all stakeholders”, partly on the sustainable development goals of Aitkin County’s
+Comprehensive Plan (2000), but largely on citizens’ interest in seeing growth managed to
+preserve quality of life in the area.
+The document begins with a summary of the issues and goals that initiated the need for a
+regional design strategy and this project. Next, the planning process is described – who was
+involved and how interaction happened – along with an outline of the planning tools used.
+The community design principles that evolved during the planning process are described, as
+are the three physical planning areas to which the principles were applied:
+· City of McGregor
+· Residential lakeshores
+· McGregor area recreational water resources
+These principles and planning areas are followed by a series of design scenarios, also orga-
+nized by planning task area. Each set of scenarios is introduced with specific planning
+issues and design assumptions and accompanied by recommendations for implementation.
+A summary of priority initiatives for implementation concludes the design strategy main
+document. The appendices contain a list of technical and funding resources as well as all the
+meeting notes and the photos and maps created for the project.
+While this document is city/township driven in its response to local concerns, it is intended
+to complement the Aitkin County Comprehensive Plan and support the mission of the Big
+Sandy Area Lakes Watershed Management Plan.
+Goals and Need for a Regional Design Strategy
+The City of McGregor sewage treatment facility failed in 1999, and discharged effluent
+directly into the Big Sandy River system. The City’s response was immediate in correcting
+the problem, but the incident raised concern about water quality control in this fast-devel-
+oping region and suggested the need for a broader examination of development patterns.
+Other issues included the conversion of lake homes to year round residences, the increasing
+number of senior in the region, and the need for affordable housing and rental properties.
+In late 2000, the Big Sandy Area Lakes Watershed Management Project joined with Aitkin
+County and the Minnesota Pollution Control Agency to offer planning assistance to the
+Greater McGregor Area Development Council (later called the McGregor Area Community
+Core Group), a citizens’ group formed for the purpose of encouraging sustainable develop-
+ment in the McGregor region. In this region dominated by lakes and wetlands, the protec-
+tion of water quality as well as preservation of quality of life needs to guide development
+and change. This concern became the focus of this project.
+The McGregor Area Development Council met with the Design Team in the fall of 2000 to
+discuss the planning issues and opportunities related to environmental concerns in the
+McGregor Area Community Design Strategy 3
+
+region. The study area was defined early in the planning process as the City of McGregor
+and the immediate eight townships adjoining the City and Big Sandy Lake including the
+Townships of Libby, Turner, Workman, Shamrock, Jevne, McGregor, Unorganized and
+Spalding. In early 2001, the citizens’ group approved the planning proposal and process
+with funding and in-kind contributions from various jurisdictional interests and volunteer
+service groups.
+Goals of the Study
+The goals of the study were to:
+· Create a structure for constructive dialogue about the future for the Greater
+McGregor area
+· Develop a set of agreed upon planning principles rooted in an ecosystem-based
+understanding of the region
+· Capitalize on the system of lakes, wetlands and waterways as a community
+amenities, rather than impediments to development
+· Outline work areas that can direct and sustain the dialogue after completion of this
+project
+· Make this planning process a community building effort
+Planning Process
+The Design Team began its process by meeting with representatives of the Greater
+McGregor Area Development Council (Core Group, hereafter) to define issues and under-
+stand development patterns. A series of digital Geographic Information Systems (GIS) maps
+was produced to show the land use, land cover, hydrological, wetlands and habitat charac-
+teristics of the region. These maps were then overlaid with current property ownership and
+zoning to compare current development initiatives and existing physical conditions against
+sustainable community goals such as promoting a diverse economy, protecting natural
+systems diversity and building community.
+The conditions and issues of the region were docu-
+mented within three task areas where development is
+impacting water quality and quality of life: the City of
+McGregor, the residential lakeshores, and recreational
+lands surrounding Big Sandy Area Lakes. Within each
+area, the strategic advantages and perceived impedi-
+ments to development were organized into planning
+assumptions to inform the process.
+As a next step, an exhibit was produced for the 2001
+annual Wild Rice Days event in McGregor to garner
+broader community input on the physical planning
+issues facing the region and invite the public to the first
+of three community workshops held throughout the
+planning process. The fall workshop was held at the
+McGregor Community Center, led by the Design Team,
+and facilitated by the Core Group. Upwards of 60
+people attended including a wide range of civic inter-
+ests and both permanent and seasonal residents.
+4 McGregor Area Community Design Strategy
+
+Students in the McGregor School produced maps
+McGregor Area and images of their daily experiences and favorite
+Community Core Group: places in the area. These maps became part of the
+analysis of the sense of place this region evokes for
+-George Amundson, McGregor residents.
+Township
+-Scott Arneson, Aitkin County A set of community design principles, proposed by
+Administrator
+the Design Team and endorsed by the Core Group,
+-Darrell Bruggman, Aitkin County
+guided production of a series of development sce-
+Commissioner
+-Judy Cirilli, City of McGregor narios that would become the focus of subsequent
+-Carole Holten, Workman Township workshops for the three task areas.
+-Mel Johnson, Clark Township
+-Nancy Karjalahti, Shamrock Township
+With supportive coverage by area newspapers and
+-Bill Langsdorf, Big Sandy Area Lakes
+Watershed Management promotion by the Core Group, the workshops be-
+Project (BSALWMP) and came an important forum for community debate
+Jevne Township involving over 100 citizens through the year-long
+-Bob Lewis, Jevne Township, and
+process. All workshop responses and meeting sum-
+former Core Group
+maries were circulated to the Core Group and
+Chairperson
+-Lynette Maas, McGregor School posted to the Center for Rural Design (CRD)
+Superintendent website as the project progressed.
+-Cheryl Meld, McGregor School District
+-Penny Olson, City of McGregor
+Planning Tools/Approach
+-Don and Liz Perrine, Turner
+Townshsip
+-Rian Reed, MnDNR and BSALWMP The community workshops led by the Design Team
+-Tom Remus, U.S. Dept. Interior, and
+encouraged as many people as were interested to
+Core Group Chairperson
+participate in the McGregor area project. Other
+-Jerry Smith, BSALWMP
+-Mary Stefanski, Rice Lake National tools included a 3-D tactile model at 1"= 200' scale of
+Wildlife Refuge, and the immediate McGregor area with ‘cut out’ pieces
+Unorganized Township showing different design scenarios and digital (GIS)
+-Mike Thompson, Lakes and Pines
+maps to reveal the physical dimensions of and
+Community Action Council
+relationships between elements of the region. A
+-Russ Thompson, Shamrock Township
+-Richard Turnock, Spalding Township series of aerial photos illustrated current land use
+issues and areas of change that were the focus of
+this project.
+Snapshots of the workshops, along with
+the maps, drawings, diagrams and
+photos of the 3-D model are placed in
+this document to illustrate the design
+strategy and capture the essence of the
+community planning process. Meeting
+minutes and notes from the community
+workshops are included in Appendix 2.
+The model of the city of McGregor is shown
+with photos of the place and the process.
+McGregor Area Community Design Strategy 5
+
+General Planning Issues
+The city of McGregor is at the heart of a larger rural community defined in part by the
+strategic location of the school in the center of town and partly by its situation at the junc-
+tion of two railroads and two state highways. Given the expanding retail, industrial and
+residential demands in surrounding townships, the City has a legitimate need to plan for
+future development to allow it to continue its important function as regional center.
+McGregor is in close proximity to important rivers, lakes and a reservoir system that
+shapes the Big Sandy Area Lakes Watershed. Given the economic importance of the system
+as a regional water supply, and with the increasingly intensive recreational use of area
+lakes and shore lands, the Watershed District needs to be concerned about protecting the
+volume and quality of the region’s water resources.
+Aitkin County is growing rapidly but little of that growth is happening in McGregor. The
+lack of developable land in the city combined with the changing demographics of the county
+create pressure on the city to adapt creatively in order to attract new development. At the
+same time, the city needs to preserve the natural environment and avoid further ditching
+and drainage.
+The planning issues that emerged from an early Core Group meeting were summarized first
+as a series of questions then translated into goals to be explored as design strategies:
+· How can the need for a range of housing opportunities be met without threatening
+the water quality, wildlife habitat and quality of life that attract people to want to
+live here?
+· How can the existing infrastructure in the City of McGregor be utilized to locate new
+industry, commercial and housing?
+· What types of development need to occur to ensure the city and school remain as the
+service ‘hub’ for the lakes area?
+· How might growth occur to provide the greatest long-term benefit to the city?
+· How might developments in the greater McGregor area be designed to either have
+no new impact or improve water quality for the Big Sandy system and serve as a
+model for other sub-watersheds?
+· How can communication be structured between agencies and with citizens to
+encourage collaborative decision-making?
+· How will decisions be made about implementing the design strategies put forward by
+this project?
+Goals for the project were to:
+· Create an integrated decision-making process to guide future development, this
+process needs to be based in an understanding of the natural resources, the people,
+and the opportunities that exist to sustain the economic and ecological interests of
+the Greater McGregor area.
+· Utilize existing investment in infrastructure, by extension or infill, to locate new
+development in McGregor and the Greater McGregor Area.
+· Ensure minimal negative impact from development on natural resources, and where
+possible, improve wildlife habitat, water quality values and landscape and
+architectural aesthetics with development.
+6 McGregor Area Community Design Strategy
+
+Design Principles and Scenarios
+As the planning process evolved, a set of community design principles specific to McGregor
+and the region’s planning issues was developed. The principles establish the basis for
+development decisions that will cumulatively define a sustainable McGregor community.
+The principles are:
+· Maintain McGregor as the center of this subregion.
+· Minimize disturbance to natural resources from development.
+· Utilize existing infrastructure to locate new development.
+· Integrate wastewater and storm water systems into a green space system.
+· Preserve and restore wetlands and habitat corridors.
+· Connect towns to lakes with recreational trails along natural features.
+· Improve water quality value and quality of life with all development.
+· Make the planning process visible.
+· Create a communication structure for collaborative decision-making on future
+development.
+In determining which of the planning issues to model with development scenarios, issues
+were chosen that the Core Group could agree on and that could demonstrate the design
+principles to the larger community. The Design Team was charged with the following three
+scenario building tasks, each with specific goals:
+Scenario Building Task 1: Sustaining McGregor as Center of the Sub-region
+· Housing scenarios to meet life-cycle housing needs in McGregor
+· Commercial and industrial development scenarios to retain families in school
+district and city area
+· Aesthetic improvements to city streets, downtown and city edges
+Scenario Building Task 2: Visualizing Lakefront Development Character
+· Housing development scenarios for area lakes
+· Alternative wastewater and storm water treatment scenarios
+· Architecture and landscape design alternatives
+Scenario Building Task 3: Building Relationships around Water
+· Quality surface water recreation areas and area-wide recreation identified
+· Communication structure created between public agencies, agencies and citizens,
+citizens and developers to encourage collaborative decision-making on
+implementation of area-wide and specific environmental and civic projects
+The scenarios described in the remainder of the document
+are not development plans but illustrations of how the
+planning principles might shape future development. The
+schemes are mainly intended to encourage discussion of the
+planning goals and principles for each of three task areas
+and demonstrate the distinct but integrated characters that
+in total reflect the community’s vision for the McGregor
+Area.
+McGregor Area Community Design Strategy 7
+
+8 McGregor Area Community Design Strategy
+
+Sustaining McGregor as Center of Region
+Planning Issues
+Three main areas of concern were identified in
+the planning process related to McGregor.
+These include:
+· community character and housing
+· economic fabric
+· the natural environment.
+The need for life-cycle housing poses some of
+the biggest questions for McGregor. Both
+physical infrastructure and social services are
+necessary to support the range of housing types
+needed from rentals and start-up homes to
+seniors’ assisted care facilities. As background,
+the City of McGregor is located in the fastest
+growing area of Aitkin County. In 2000,
+McGregor’s population was 404, (a 7% increase in ten years), within a lakes region of 3255
+people (a 20% increase in ten years). An Aitkin County housing study anticipates 10+ new
+households in McGregor by 2006 and 200+ new households in the lakes region of the Big
+Sandy Area Lakes townships. The need will likely increase for lower maintenance housing
+options and health care services in McGregor for aging local residents and active seniors
+wishing to move off the lakes but stay in the region.
+Attracting new industry, not just service sector jobs, to the area is another issue. How might
+growth occur to provide the greatest long-term benefit to the City?
+When preserving the water quality of the area is another major issue, the questions become:
+· How much development capacity is contained within the existing sewer service area
+of McGregor?
+· How might development in McGregor be designed to either have no new impact on
+water quality or improve the water quality for the Big Sandy system and
+serve as a model for other cities in the watershed?
+· How can housing and commercial development include the wetlands and
+waterways that define McGregor’s natural character in site design?
+Meeting the City’s goal to promote McGregor as the Gateway to the Lakes region was
+another design challenge. The slogan “Through Town to the Lakes” on the Highway 8 en-
+trance sign to McGregor became a theme for redesign of the city’s edges, streets and high-
+way entries. The goal of this project is to create a ‘greener’ streetscape that would attract
+more travellers to and through the city.
+Design Assumptions
+· Maintain the viability of McGregor as a vibrant socioeconomic center and a
+recreational destination within the region.
+· Utilize existing investment in infrastructure to locate new commercial development.
+McGregor Area Community Design Strategy 9
+
+· Given existing zoning ordinances, maximize available residential sites where sewer
+and water already exist to leverage that investment.
+· Identify best practices to improve water quality with all development.
+· Ensure minimal negative impact from development on natural resources, and where
+possible, improve wildlife habitat and water quality values with development.
+· Identify high quality upland areas that could used for city expansion, allowing
+natural resource areas to be preserved.
+· Design ‘borrow’ ponds to function for wildlife as well as an aesthetic amenity for new
+development.
+Development Scenarios
+As a way to address the many issues and opportunities, the City should envision McGregor
+as a model sustainable community within this sub-region, not just a service stop along the
+highways leading to the lakes. Creating such a place would help resolve the water quality
+and quality of life issues that generated the need for this study and fulfill the sustainable
+development goals articulated in the community workshops. These goals include:
+· An enhanced civic image, expanding on what’s there today, that would build
+community pride.
+· Commercial and industrial development that would illustrate civic
+opportunities.
+· The creation of new housing that would serve the range of life-cycle needs and
+promote water quality.
+To translate this vision into physical reality, and to address the implementation questions
+raised by the Core Group, the Design Team prepared a series of scenarios for the City of
+McGregor that could be worked on separately yet planned as a whole system. The illustra-
+tions that follow are a representative sample. All the scenarios are reproduced in the
+appendix at a more legible scale.
+Scenario: McGregor Civic Opportunities
+With the goal to enhance the civic image and build com-
+munity pride, the design principles are:
+· Create entry signs and markers along Highways 8,
+65 and 210 into McGregor.
+· Improve trailhead signage along Soo Line Trail.
+· Enhance city streets with shade trees and public
+gardens, at highway entries and in residential and
+commercial areas to create a ‘greener’ city.
+With the goal of encouraging new industry to locate as
+infill along existing highways, the principles are:
+· Maximize available commercial and industrial land
+and tie development to existing sewer and water
+system.
+· Restore wetlands where feasible and divert water
+through settling ponds before entering the existing
+ditch system.
+10 McGregor Area Community Design Strategy
+
+Scenario: North Gateway to Downtown
+With the goal of illustrating civic opportunities with new commercial development at the
+north Maddy Street/Highway 210 entrance to downtown, the design principles are:
+· Extend downtown character to the edge of the highway.
+· Shade parking areas and walkways.
+· Create a network of streets and sidewalks.
+· Filter stormwater in runoff ponds.
+Scenario: Seniors’ Housing
+With the goal of providing new seniors’ housing in
+McGregor with existing zoning, the design principles
+are:
+· Build a multi-unit active seniors’ apartment
+development as infill with existing zoning.
+· Ensure apartment views tosurrounding wetlands
+and street activity.
+· Filter stormwater runoff in onsite ponds.
+· Minimize disturbance to intact habitat areas.
+Scenario: Residential Infill
+With the goal of providing new life-cycle housing, the
+design principles are:
+· Build a mix of single family and multi-unit housing
+as infill with existing zoning.
+· Maximize available residential land and tie
+development to existing sewer and water system.
+· Restore wetlands where feasible and divert water
+through settling ponds before entering ditch
+system.
+· Through water quality education, minimize runoff
+from lawns, streets and parking.
+McGregor Area Community Design Strategy 11
+
+Scenario: Commercial/Industrial Infill
+With the goal of encouraging new industry to locate as infill along existing highways, the
+principles are:
+· Maximize available commercial and industrial land and tie development to existing
+sewer and water system.
+· Restore wetlands where feasible and divert water through settling ponds before
+entering ditch system.
+Implementation, Policy and Projects
+· Begin a civic enhancement program with visible public sites, one project per year.
+Use the design principles and this strategy document as part of any request for
+proposals on enhancement projects.
+· Leverage new investments, from the school expansion to road improvements and a
+new water tower, to undertake priority projects.
+· Amend zoning ordinances related to setbacks and density to support the residential
+in-fill housing goals identified in this document.
+· Update property ownership map and lot line information to reflect current land use
+and zoning and existing infrastructure. This information becomes a point of reference
+to use with soils and natural features data in determining development capacity for
+the City.
+· Develop a formal tree planting strategy, with native species that tolerate wet soils.
+· Apply for grants to implement tree planting, park improvements and trails
+development identified in this document.
+· Create a Maddy Street Civic District to oversee installation of trees, benches,
+awnings and other amenities along the upgraded street.
+· Work with the BSALWMP to identify wetland bank sites, to infill lower sites with
+marginal natural resource value.
+· Continue to work with Aitkin County and the BSALWMP to minimize the risk of
+municipal wastewater discharge into the Big Sandy River system.
+· Work with McGregor School and the energy of the 500+ student daily population to
+develop service, learning, and environmental stewardship programs, through
+student participation in civic and environmental projects identified in this document.
+12 McGregor Area Community Design Strategy
+
+Potential Projects—Sustaining McGregor as Center of the Sub-region
+Gateway Projects
+Partners: City of McGregor Chamber of Commerce
+Technical or Financial Assistance: Minnesota DOT
+Minnesota DNR
+Projects:
+North Gateway Signage
+South Gateway Signage
+NE Gateway Signage
+Water Tower Logo
+Plant Trees
+Rest Stop
+Timeframe: Short term
+Maddy Street Civic District
+Partners: City of McGregor Chamber of Commerce
+Technical or Financial Assistance: Minnesota DNR
+Projects:
+Sidewalks
+Trees
+Benches
+Awnings
+Timeframe: Immediate
+City Park
+Partners: City of McGregor
+Service Clubs
+Technical or Financial Assistance: Minnesota DNR
+Projects:
+Trees
+Garden
+Timeframe: Long term
+McGregor Area Community Design Strategy 13
+
+Create Affordable Housing
+Partners: City of McGregor
+Lakes and Pines Community Action
+Technical or Financial Assistance: Central Minnesota Housing Partnership
+US Dept of Agriculture Rural Development
+Minnesota Housing Partnership
+Minnesota Housing Finance Agency
+The Dept of Housing and Urban
+Development
+Greater Minnesota Housing Fund
+The Blandin Foundation
+The Northland Foundation
+Projects:
+Seek Developer
+Finalize Development Plans (Community Approval and Participation)
+Timeframe: Seek developer in the short term, finalize plans over long term
+14 McGregor Area Community Design Strategy
+
+Visualizing Lakeshore Development
+Planning Issues
+Over 1400 seasonal and 300 permanent residences are situated on Big Sandy Lake, twice as
+many households as 20 years ago. This is typical and predictive of the pressures for residen-
+tial shoreline developments on all the lakes in the Big Sandy Area. The increased demand
+for lake lots, coupled with the fact that lakeshore development contributes up to 10% of
+total lake nutrient load, has resulted in a more urban and mixed residential land use and
+some failing individual septic systems. The outcome is too much phosphorous in area lakes,
+with a detectable decline in water quality that ultimately affects real estate values as much
+as ecological health of the region.
+Design Assumptions
+· Establish soil suitability for housing and septic system, ideally located on fine sandy
+loam soils with less than 12% slope to a lake.
+· Preserve the natural shoreline for wildlife habitat, views and public access.
+· Arrange housing layouts so that steep slopes, natural drainage ways and native
+vegetation fall into open space.
+· Cluster homes to maximize green space.
+· Build cluster septic system to minimize land area necessary, protect groundwater
+and consolidate expenditures and management.
+· Locate cluster septic drain field in commonly held open space to function as part of a
+visual corridor or habitat corridor through the development.
+· Ensure community input on market and design for cluster development and cluster
+septic as a way of building community support for the principles.
+Development Scenarios
+The following scenarios look at the range of lakeshore residential developments that are
+possible under existing County zoning and shoreland rules and can showcase cluster hous-
+ing and cluster septic system concepts. The important question to be answered is what the
+appropriate mix of systems should be for new developments and existing residential on area
+lakeshores.
+A 38-acre site on the east shore of Big Sandy Lake was
+chosen to illustrate the principles of sustainable devel-
+opment being explored in this study. This ‘model devel-
+opment area’ was also chosen because it is already
+platted, shows few existing built structures on aerial
+photographs, and is located in Shamrock Township, one
+of the townships participating in this project. The site
+affords a chance to demonstrate, using a variety of
+visualization tools including ArcView (GIS) and autocad
+3-D modeling, different design scenarios and applied
+design strategies that could allow proximity to the lake
+while protecting water quality.
+McGregor Area Community Design Strategy 15
+
+Existing Patterns: Single Family Homes
+This scenario provides for 24 new residences and is
+developed to include the existing eight dwellings in the
+38 acre site. Total residences in the site then, would be
+32. The pattern of development continues the existing
+traditional lakeshore development.
+Each of the lots adjacent to the lake would have a dock.
+This dock is only available to the land owner. The
+addition of eight new docks associated with the new
+development would bring the total number of docks on
+this site to 14.
+The riparian lot sizes are 100’ x 330 feet to accommodate the bluff condition found on the
+site. Non-riparian lots are 150’ x 250’.
+There are approximately six acres or 15% open space. This open space, however, is pri-
+vately held and only available to the landowner. The design takes advantage of some exist-
+ing roads in the area and requires an additional 3,300 feet of new construction. The non-
+riparian lots are accessed by a new road so that access off the main highway is minimized.
+Waste water treatment system:
+Each single family dwelling would have its own separate treatment system. There is an
+opportunity with this design scenario to utilize cluster septic systems. An example of this
+type of cluster septic system exists on Minnewawa Lake.
+Preservation Pattern: Single Family Homes Clustered
+This scenario provides for (37) single family homes in addition to the homes that are already
+there. Lot sizes are 100’ x 200’. This scenario would be accomplished through a Planned Unit
+Development (P.U.D.) scheme. About 55% open space on
+the site remains undeveloped . The 100’ strip along the
+lake is shared by the residences as well as the dock and
+trail system. The road system is about 4600 feet in
+length.
+Waste water treatment system:
+The total septic requirements are 4,300 feet of rock filled
+trench. This design scenario has two separate trench
+systems that are shared by two cluster groups. The open
+space area has more than ample space to provide a site
+for a second system when the initial site is no longer
+functional.
+16 McGregor Area Community Design Strategy
+
+Preservation Pattern: Senior Town Homes
+This scenario provides for 41 two-bedroom town homes.
+There is also a communal main building for use by the
+residents. While providing a large number of town
+homes, this planned unit development still maintains
+about 60% of the site in open space for the residents with
+the potential for conservation easements that would
+make the open space available for a public trails system
+and public access to the beach.
+This scenario develops the site around the existing
+dwellings. Other scenarios could be explored whereby
+some of the existing dwellings could be purchased. The road system is about 3,000 feet in
+length.
+Waste water treatment system:
+The total septic requirements are 4,100 feet of rock filled trench. This design scenario has
+five separate trench systems that are shared by several townhomes. There are many op-
+tions for aggregating the septic fields. These range from several smaller trench systems as
+in this design to a scenario where there is one large trench system in the open space area.
+In any event, the open space area has more than ample space to provide a site for a second
+system when the initial site is no longer functional.
+Implementation, Policy and Projects:
+· Create a prototypical lakeshore cluster housing development, with community input
+to determine market for cluster housing, and a willing developer.
+· Work collaboratively with the lakes associations, Townships, Aitkin County,
+BSALWMP, Association of Area Realtors and Lakes & Pine Community Action
+Council to create an advisory board on lakeshore development.
+· Identify County tax forfeit lands that may be available for development.
+Potential Projects—Defining Lakeshore Development
+Create Prototypical Lake Shore Cluster Housing Development
+Partners: Citizens of Townships
+Aitkin County
+Lake Associations
+Association of Area Realtors
+Mille Lacs Indian Band
+Technical or Financial Assistance: Arrowhead Regional Development
+Commission
+Central Minnesota Housing Partnership
+Projects:
+· With community input, determine who cluster housing is for
+· Seek developer
+· Seek community input into cluster development
+Timeline: Long term
+McGregor Area Community Design Strategy 17

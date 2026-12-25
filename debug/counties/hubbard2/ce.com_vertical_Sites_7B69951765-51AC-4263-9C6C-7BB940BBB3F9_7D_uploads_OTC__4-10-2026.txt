@@ -1,0 +1,79 @@
+Contains
+Land & Existing
+County Board New Special Forfeiture Water Body Frontage Contains Nonforeste
+PID Legal Desc. Plat Lot Block Section Twp Range Acres Building Value Timber Value Special Notes
+Appraised Value Assessments Date Frontage (feet) Wetlands d Marginal
+(EMV) Assessments
+Land
+02.57.00600 ISLAND ACRES LOT-01B BLOCK-002 0.01 AC Island Acres 01B 2 9 141 35 0.01 $ 2 00.00 $ 1 00.00 9/13/2013 No No ADJ. Landowner
+SECT-04 TWP-139 RANGE-033 .91 AC EASTERLY 2 RODS OF GL04 & EASTERLY 2 RODS OF SW1/4 OF NW1/4 LYING SOUTH OF
+06.04.00220 4 139 33 0.91 $ 1 5,200.00 $ 4 02.59 8/9/2023 No No ADJ. Landowner
+THE NORTH 80 RODS THEREOF
+That part of Government Lot 2, Section 1, Township 140 North, Range 34 West of the 5th Principal Meridian, Hubbard County,
+Minnesota, described as follows: Commencing at a Hubbard County monument marking the South Quarter corner of said
+Section 1; thence North 89 degrees 06 minutes 39 seconds West, bearing system based on Hubbard County Coordinates
+NAD83 (1996 Adjusted) along the South line of said Section 1 a distance of 893.62 feet to a Hubbard County monument marking
+Meander Corner No. 38 on the South line of said Section 1; thence North 19 degrees 20 minutes 47 seconds East, 2703.92 feet
+to a 1 inch outside diameter iron pipe marking the Center of Section 1, and the Point of Beginning of the tract to be described;
+thence South 89 degrees 29 minutes 26 seconds East, 945.34 feet to a point; thence South 0 degrees 29 minutes 29 seconds
+West along a line previously established and monumented in 2006, by Shellack Engineering and Land Surveying, 612 feet more
+or less to the shoreline of Boulder Lake; thence westerly along the shoreline to its intersection with the North-South Quarter line
+of said Section 1; thence North 0 degrees 03 minutes 00 seconds East along said North-South Quarter line 613 feet more or less
+to the Point of Beginning. Less and Except: Commencing at a Hubbard County monumnet marking the Southeast Corner of said
+13.01.03011 Section 1; thence North 87 degrees 58 minutes 07 seconds West, bearing system based on Hubbard County Coordinates 2 1 140 34 11.84 $ 7 10,000.00 $ 2 ,724.05 $ 4 00,000.00 3/10/1937 No No ADJ. Landowner
+NAD83 (1996 Adjusted) Hubbard County, along the South line of said Section 1, 2605.78 feet to a Hubbard County monument
+marking the South Quarter Corner of said Section 1; thence North 06 degrees 51 minutes 21 seconds East 1935.31 feet to a ½
+inch capped iron pipe, RLS# 13798, thence North 05 degrees 41 minutes 10 seconds West 239.26 feet to a ½ inch capped iron
+pipe, RLS# 13798 and the Point of Beginning of the tract to be described; thence continuing North 05 degrees 41 minutes 10
+seconds West 80.68 feet to a 2 inch Hubbard County monument, RLS# 54898; thence South 88 degrees 13 minutes 41 seconds
+East 143.61 feet to a 2 inch Hubbard County monument, RLS# 54898; thence South 05 degrees 57 minutes 59 seconds East
+80.74 feet to a ½ inch capped iron pipe, RLS# 14700; thence South 88 degrees 23 minutes 06 seconds East 82.89 feet to a 1¼
+inch iron pipe; thence South 04 degrees 32 minutes 37 seconds East 265 feet more or less to the shoreline of Boulder Lake;
+thence westerly along the shoreline to its intersection with a line that bear South 05 degrees 41 minutes 10 seconds West from
+the Point of Beginning; thence North 05 degrees 41 minutes 10 seconds West to the Point of Beginning and there terminating.
+Subject to, and/or together with, other easements, restrictions and reservations of record, if any.
+20.34.01100 Sec 34 TWP 141 Range 33 S 30' of N 335' of E 474' of NW¼ of SE¼ 34 141 33 0.33 $ 5 ,300.00 $ 1 34.34 8/5/2019 No No ADJ. Landowner
+Townsite of
+29.37.22910 .25 AC AKC TOWNSITE OF AKELEY LOT 5 BLK 30 5 30 0.25 $ 2 4,700.00 $ 4 ,748.98 8/6/2018 n n
+Akeley
+Townsite of
+29.37.30210 .82 AC AKC TOWNSITE OF AKELEY LOTS 7-10 BLK 39 EX N33 OF LO T 10 7,8,9,10 39 0.82 $ 4 2,300.00 $ 6 ,047.46 8/6/2019 n n
+Akeley
+City of PR -
+32.40.02800 .56 AC PRC RICE & CUTLER'S SECOND ADD LOTS 7 THRU 11 BLK 8 Rice and 7,8,9,10,11 8 0.56 $ 2 0,200.00 $ 1 8,439.59 $ 3 1,842.07 8/9/2021 n n
+Cutlers 2nd
+City of PR -
+32.50.01220 .95 AC PRC STEINMETZ & NARY'S ADD LOT 11 BLK 2 Steinmetz And 11 2 0.95 $ 2 1,500.00 $ 1 7,025.65 $ 1 6,109.11 8/8/2018 n n
+Narys Add
+City of PR -
+32.50.02050 .38 AC STEINMETZ & NARY'S ADD LOT 8 BLK 4 EX S132 Steinmetz And 8A 4 0.38 $ 1 4,100.00 $ - $ 1 2,402.78 $ 1 3,092.76 8/6/2018 n n
+Narys Add
+
+Contains
+Land & Existing
+County Board New Special Forfeiture Water Body Frontage Contains Nonforeste
+PID Legal Desc. Plat Lot Block Section Twp Range Acres Building Value Timber Value Special Notes
+Appraised Value Assessments Date Frontage (feet) Wetlands d Marginal
+(EMV) Assessments
+Land
+Spider Lake
+20.43.01291 SECT-34 TWP-141 RANGE-033 .29 AC MD SPIDER LAKE SHORES N50 OF LOT 29 BLK 1 29 1 34 141 33 0.29 $ 5 1,300 $0.00 $15,000.00 3/5/1937 ADJ. Landowner
+Shores
+No Road Access
+02.44.02410 BLUE WATERS LOTS 24 THRU 26 BLK 1 Blue Waters 24-26 1 15 141 35 3.62 $ 1 05,500.00 $ 1 80.00 $ 105,680.00 5/1/1989 Eagle 440 Yes no
+/Access by Lake
+Approximately 2 acres in SE1/4 of NW1/4, Section 3-140-33, described as follows: Commencing in the center of section 3
+21.03.02031 3 140 33 2.00 $ 2 2,100.00 $ - $ 2 2,100.00 3/12/1946 Daisy 500 yes no
+continuing north on the quarter line to Daisy Lake, thence in a southwesterly direction along the lakeshore to the south line of the
+No Road Access
+21.04.01011 SECT-04 TWP-140 RANGE-033 3.80 AC MD LOT 5 4 140 33 3.80 $ 6 7,300.00 $ - $ 6 7,300.00 3/15/1928 Deer 1100 yes no
+/Access by Lake
+No Road Access
+27.10.03041 SECT-10 TWP-140 RANGE-035 3.67 AC MD LOT 6 10 140 35 3.67 $ 9 ,600.00 $ - $ 9 ,600.00 3/23/1942 Fish Hook 1000 yes no
+/Access by Lake
+Laporte Adj. landowner -Land
+30.37.06090 SECT-08 TWP-143 RANGE-032 .35 AC MD LOTS 9 & 10 BLK 6 LAPORTE VILLAGE 9,10 6 8 143 32 0.35 $ 1 4,400.00 $ - $ 1 4,400.00 4/11/1968 no no
+Village locked
+Millers Lake
+31.40.01800 .09 AC NSC MILLER'S LAKE ADD W25 OF BLK A A 10 140 33 0.09 $ 2 00.00 $ 2 00.00 10/6/2025 no no
+Addition

@@ -1,0 +1,186 @@
+aitkin2 200 36386 text/html; charset=UTF-8 https://www.aitkincountymn.gov/departments/land/land-sales.php
+aitkin2 LINK 'Mail Ballot FAQ' https://www.aitkincountymn.gov/departments/auditor/pdf/mail-balloting-faq.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/env/pdf/fee-schedule.pdf
+aitkin2 LINK 'Example Site Plan' https://www.aitkincountymn.gov/departments/env/pdf/example-site-plan.pdf
+aitkin2 LINK 'Zoning Table' https://www.aitkincountymn.gov/departments/env/pdf/zoning-table.pdf
+aitkin2 LINK 'Shoreland District Summary' https://www.aitkincountymn.gov/departments/env/pdf/shoreland-district-summary.pdf
+aitkin2 LINK 'Commissioner Districts Map' https://www.aitkincountymn.gov/commissioners/pdf/commissioner-districts.pdf
+aitkin2 LINK 'McGregor Area Community Design Strategy' https://www.aitkincountymn.gov/community/pdf/McGregor_final_Report_cd.pdf
+aitkin2 LINK 'Churches' https://www.aitkincountymn.gov/community/pdf/area-churches.pdf
+aitkin2 LINK 'Birth Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Birth-Certificate-Application.pdf
+aitkin2 LINK 'Death Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Death-Certificate-Application.pdf
+aitkin2 LINK 'E911 Sign' https://www.aitkincountymn.gov/departments/highway/pdf/911-Application.pdf
+aitkin2 LINK 'Homestead Classification' https://www.aitkincountymn.gov/departments/assessor/pdf/homestead-application.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/admin/pdf/fee-schedule.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 LINK 'Starting a Business in Aitkin County' https://www.aitkincountymn.gov/departments/econ/pdf/2022%20Starting%20a%20business%20in%20Aitkin%20County.pdf
+aitkin2 LINK 'Child Abuse' https://www.aitkincountymn.gov/departments/hhs/social-services/pdf/suspected-child-maltreatment-report.pdf
+aitkin2 LINK 'Data Practices' https://www.aitkincountymn.gov/departments/admin/pdf/aitkin-county-data-practices.pdf
+aitkin2 LINK 'ATV Ordinance' https://www.aitkincountymn.gov/ordinances/pdf/ATV_Ordinance.pdf
+aitkin2 LINK 'ACLD Tactical' https://www.aitkincountymn.gov/departments/land/pdf/2022-2026%20Tactical%20Plan.pdf
+aitkin2 LINK 'ACLD Strategic' https://www.aitkincountymn.gov/departments/land/pdf/2021%20Long%20Range%20Strategic%20Plan.pdf
+aitkin2 LINK '2nd Generation Recreation Plan' https://www.aitkincountymn.gov/departments/land/pdf/2nd%20Generation%20Recreation%20Plan.pdf
+aitkin2 LINK 'January 8, 2027 Sale Flyer' https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_LandSaleJanuary2027Flyer.pdf
+aitkin2 LINK 'Pre-Registration Form' https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_registration.pdf
+aitkin2 LINK 'Forfeited 2020 & re-classified' https://www.aitkincountymn.gov/departments/land/pdf/2020Land%20Classification%20Parcels.pdf
+aitkin2 LINK 'Forfeited 2019' https://www.aitkincountymn.gov/departments/land/pdf/forf2019.pdf
+aitkin2 LINK 'Forfeited 2018' https://www.aitkincountymn.gov/departments/land/pdf/forf2018.pdf
+aitkin2 LINK 'Forfeited 2014 & 2015' https://www.aitkincountymn.gov/departments/land/pdf/LandClass2015.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 200 36386 text/html; charset=UTF-8 https://www.aitkincountymn.gov/departments/land/land-sales.php#site-nav
+aitkin2 LINK 'Mail Ballot FAQ' https://www.aitkincountymn.gov/departments/auditor/pdf/mail-balloting-faq.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/env/pdf/fee-schedule.pdf
+aitkin2 LINK 'Example Site Plan' https://www.aitkincountymn.gov/departments/env/pdf/example-site-plan.pdf
+aitkin2 LINK 'Zoning Table' https://www.aitkincountymn.gov/departments/env/pdf/zoning-table.pdf
+aitkin2 LINK 'Shoreland District Summary' https://www.aitkincountymn.gov/departments/env/pdf/shoreland-district-summary.pdf
+aitkin2 LINK 'Commissioner Districts Map' https://www.aitkincountymn.gov/commissioners/pdf/commissioner-districts.pdf
+aitkin2 LINK 'McGregor Area Community Design Strategy' https://www.aitkincountymn.gov/community/pdf/McGregor_final_Report_cd.pdf
+aitkin2 LINK 'Churches' https://www.aitkincountymn.gov/community/pdf/area-churches.pdf
+aitkin2 LINK 'Birth Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Birth-Certificate-Application.pdf
+aitkin2 LINK 'Death Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Death-Certificate-Application.pdf
+aitkin2 LINK 'E911 Sign' https://www.aitkincountymn.gov/departments/highway/pdf/911-Application.pdf
+aitkin2 LINK 'Homestead Classification' https://www.aitkincountymn.gov/departments/assessor/pdf/homestead-application.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/admin/pdf/fee-schedule.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 LINK 'Starting a Business in Aitkin County' https://www.aitkincountymn.gov/departments/econ/pdf/2022%20Starting%20a%20business%20in%20Aitkin%20County.pdf
+aitkin2 LINK 'Child Abuse' https://www.aitkincountymn.gov/departments/hhs/social-services/pdf/suspected-child-maltreatment-report.pdf
+aitkin2 LINK 'Data Practices' https://www.aitkincountymn.gov/departments/admin/pdf/aitkin-county-data-practices.pdf
+aitkin2 LINK 'ATV Ordinance' https://www.aitkincountymn.gov/ordinances/pdf/ATV_Ordinance.pdf
+aitkin2 LINK 'ACLD Tactical' https://www.aitkincountymn.gov/departments/land/pdf/2022-2026%20Tactical%20Plan.pdf
+aitkin2 LINK 'ACLD Strategic' https://www.aitkincountymn.gov/departments/land/pdf/2021%20Long%20Range%20Strategic%20Plan.pdf
+aitkin2 LINK '2nd Generation Recreation Plan' https://www.aitkincountymn.gov/departments/land/pdf/2nd%20Generation%20Recreation%20Plan.pdf
+aitkin2 LINK 'January 8, 2027 Sale Flyer' https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_LandSaleJanuary2027Flyer.pdf
+aitkin2 LINK 'Pre-Registration Form' https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_registration.pdf
+aitkin2 LINK 'Forfeited 2020 & re-classified' https://www.aitkincountymn.gov/departments/land/pdf/2020Land%20Classification%20Parcels.pdf
+aitkin2 LINK 'Forfeited 2019' https://www.aitkincountymn.gov/departments/land/pdf/forf2019.pdf
+aitkin2 LINK 'Forfeited 2018' https://www.aitkincountymn.gov/departments/land/pdf/forf2018.pdf
+aitkin2 LINK 'Forfeited 2014 & 2015' https://www.aitkincountymn.gov/departments/land/pdf/LandClass2015.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 200 36386 text/html; charset=UTF-8 https://www.aitkincountymn.gov/departments/land/land-sales.php#site-search
+aitkin2 LINK 'Mail Ballot FAQ' https://www.aitkincountymn.gov/departments/auditor/pdf/mail-balloting-faq.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/env/pdf/fee-schedule.pdf
+aitkin2 LINK 'Example Site Plan' https://www.aitkincountymn.gov/departments/env/pdf/example-site-plan.pdf
+aitkin2 LINK 'Zoning Table' https://www.aitkincountymn.gov/departments/env/pdf/zoning-table.pdf
+aitkin2 LINK 'Shoreland District Summary' https://www.aitkincountymn.gov/departments/env/pdf/shoreland-district-summary.pdf
+aitkin2 LINK 'Commissioner Districts Map' https://www.aitkincountymn.gov/commissioners/pdf/commissioner-districts.pdf
+aitkin2 LINK 'McGregor Area Community Design Strategy' https://www.aitkincountymn.gov/community/pdf/McGregor_final_Report_cd.pdf
+aitkin2 LINK 'Churches' https://www.aitkincountymn.gov/community/pdf/area-churches.pdf
+aitkin2 LINK 'Birth Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Birth-Certificate-Application.pdf
+aitkin2 LINK 'Death Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Death-Certificate-Application.pdf
+aitkin2 LINK 'E911 Sign' https://www.aitkincountymn.gov/departments/highway/pdf/911-Application.pdf
+aitkin2 LINK 'Homestead Classification' https://www.aitkincountymn.gov/departments/assessor/pdf/homestead-application.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/admin/pdf/fee-schedule.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 LINK 'Starting a Business in Aitkin County' https://www.aitkincountymn.gov/departments/econ/pdf/2022%20Starting%20a%20business%20in%20Aitkin%20County.pdf
+aitkin2 LINK 'Child Abuse' https://www.aitkincountymn.gov/departments/hhs/social-services/pdf/suspected-child-maltreatment-report.pdf
+aitkin2 LINK 'Data Practices' https://www.aitkincountymn.gov/departments/admin/pdf/aitkin-county-data-practices.pdf
+aitkin2 LINK 'ATV Ordinance' https://www.aitkincountymn.gov/ordinances/pdf/ATV_Ordinance.pdf
+aitkin2 LINK 'ACLD Tactical' https://www.aitkincountymn.gov/departments/land/pdf/2022-2026%20Tactical%20Plan.pdf
+aitkin2 LINK 'ACLD Strategic' https://www.aitkincountymn.gov/departments/land/pdf/2021%20Long%20Range%20Strategic%20Plan.pdf
+aitkin2 LINK '2nd Generation Recreation Plan' https://www.aitkincountymn.gov/departments/land/pdf/2nd%20Generation%20Recreation%20Plan.pdf
+aitkin2 LINK 'January 8, 2027 Sale Flyer' https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_LandSaleJanuary2027Flyer.pdf
+aitkin2 LINK 'Pre-Registration Form' https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_registration.pdf
+aitkin2 LINK 'Forfeited 2020 & re-classified' https://www.aitkincountymn.gov/departments/land/pdf/2020Land%20Classification%20Parcels.pdf
+aitkin2 LINK 'Forfeited 2019' https://www.aitkincountymn.gov/departments/land/pdf/forf2019.pdf
+aitkin2 LINK 'Forfeited 2018' https://www.aitkincountymn.gov/departments/land/pdf/forf2018.pdf
+aitkin2 LINK 'Forfeited 2014 & 2015' https://www.aitkincountymn.gov/departments/land/pdf/LandClass2015.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 200 36386 text/html; charset=UTF-8 https://www.aitkincountymn.gov/departments/land/land-sales.php#site-footer
+aitkin2 LINK 'Mail Ballot FAQ' https://www.aitkincountymn.gov/departments/auditor/pdf/mail-balloting-faq.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/env/pdf/fee-schedule.pdf
+aitkin2 LINK 'Example Site Plan' https://www.aitkincountymn.gov/departments/env/pdf/example-site-plan.pdf
+aitkin2 LINK 'Zoning Table' https://www.aitkincountymn.gov/departments/env/pdf/zoning-table.pdf
+aitkin2 LINK 'Shoreland District Summary' https://www.aitkincountymn.gov/departments/env/pdf/shoreland-district-summary.pdf
+aitkin2 LINK 'Commissioner Districts Map' https://www.aitkincountymn.gov/commissioners/pdf/commissioner-districts.pdf
+aitkin2 LINK 'McGregor Area Community Design Strategy' https://www.aitkincountymn.gov/community/pdf/McGregor_final_Report_cd.pdf
+aitkin2 LINK 'Churches' https://www.aitkincountymn.gov/community/pdf/area-churches.pdf
+aitkin2 LINK 'Birth Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Birth-Certificate-Application.pdf
+aitkin2 LINK 'Death Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Death-Certificate-Application.pdf
+aitkin2 LINK 'E911 Sign' https://www.aitkincountymn.gov/departments/highway/pdf/911-Application.pdf
+aitkin2 LINK 'Homestead Classification' https://www.aitkincountymn.gov/departments/assessor/pdf/homestead-application.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/admin/pdf/fee-schedule.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 LINK 'Starting a Business in Aitkin County' https://www.aitkincountymn.gov/departments/econ/pdf/2022%20Starting%20a%20business%20in%20Aitkin%20County.pdf
+aitkin2 LINK 'Child Abuse' https://www.aitkincountymn.gov/departments/hhs/social-services/pdf/suspected-child-maltreatment-report.pdf
+aitkin2 LINK 'Data Practices' https://www.aitkincountymn.gov/departments/admin/pdf/aitkin-county-data-practices.pdf
+aitkin2 LINK 'ATV Ordinance' https://www.aitkincountymn.gov/ordinances/pdf/ATV_Ordinance.pdf
+aitkin2 LINK 'ACLD Tactical' https://www.aitkincountymn.gov/departments/land/pdf/2022-2026%20Tactical%20Plan.pdf
+aitkin2 LINK 'ACLD Strategic' https://www.aitkincountymn.gov/departments/land/pdf/2021%20Long%20Range%20Strategic%20Plan.pdf
+aitkin2 LINK '2nd Generation Recreation Plan' https://www.aitkincountymn.gov/departments/land/pdf/2nd%20Generation%20Recreation%20Plan.pdf
+aitkin2 LINK 'January 8, 2027 Sale Flyer' https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_LandSaleJanuary2027Flyer.pdf
+aitkin2 LINK 'Pre-Registration Form' https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_registration.pdf
+aitkin2 LINK 'Forfeited 2020 & re-classified' https://www.aitkincountymn.gov/departments/land/pdf/2020Land%20Classification%20Parcels.pdf
+aitkin2 LINK 'Forfeited 2019' https://www.aitkincountymn.gov/departments/land/pdf/forf2019.pdf
+aitkin2 LINK 'Forfeited 2018' https://www.aitkincountymn.gov/departments/land/pdf/forf2018.pdf
+aitkin2 LINK 'Forfeited 2014 & 2015' https://www.aitkincountymn.gov/departments/land/pdf/LandClass2015.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 200 281518 application/pdf https://www.aitkincountymn.gov/departments/auditor/pdf/mail-balloting-faq.pdf
+aitkin2 200 126536 application/pdf https://www.aitkincountymn.gov/departments/env/pdf/fee-schedule.pdf
+aitkin2 200 88036 application/pdf https://www.aitkincountymn.gov/departments/env/pdf/example-site-plan.pdf
+aitkin2 200 41154 application/pdf https://www.aitkincountymn.gov/departments/env/pdf/zoning-table.pdf
+aitkin2 200 3022846 application/pdf https://www.aitkincountymn.gov/departments/env/pdf/shoreland-district-summary.pdf
+aitkin2 200 703648 application/pdf https://www.aitkincountymn.gov/commissioners/pdf/commissioner-districts.pdf
+aitkin2 200 21282681 application/pdf https://www.aitkincountymn.gov/community/pdf/McGregor_final_Report_cd.pdf
+aitkin2 200 49719 application/pdf https://www.aitkincountymn.gov/community/pdf/area-churches.pdf
+aitkin2 200 112403 application/pdf https://www.aitkincountymn.gov/departments/highway/pdf/911-Application.pdf
+aitkin2 200 515585 application/pdf https://www.aitkincountymn.gov/departments/assessor/pdf/homestead-application.pdf
+aitkin2 200 3228172 application/pdf https://www.aitkincountymn.gov/departments/admin/pdf/fee-schedule.pdf
+aitkin2 200 233631 application/pdf https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 200 110929 application/pdf https://www.aitkincountymn.gov/departments/econ/pdf/2022%20Starting%20a%20business%20in%20Aitkin%20County.pdf
+aitkin2 200 922600 application/pdf https://www.aitkincountymn.gov/departments/hhs/social-services/pdf/suspected-child-maltreatment-report.pdf
+aitkin2 200 3771591 application/pdf https://www.aitkincountymn.gov/departments/admin/pdf/aitkin-county-data-practices.pdf
+aitkin2 200 36653 text/html; charset=UTF-8 https://www.aitkincountymn.gov/departments/land/land-timber-auctions.php
+aitkin2 LINK 'Mail Ballot FAQ' https://www.aitkincountymn.gov/departments/auditor/pdf/mail-balloting-faq.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/env/pdf/fee-schedule.pdf
+aitkin2 LINK 'Example Site Plan' https://www.aitkincountymn.gov/departments/env/pdf/example-site-plan.pdf
+aitkin2 LINK 'Zoning Table' https://www.aitkincountymn.gov/departments/env/pdf/zoning-table.pdf
+aitkin2 LINK 'Shoreland District Summary' https://www.aitkincountymn.gov/departments/env/pdf/shoreland-district-summary.pdf
+aitkin2 LINK 'Commissioner Districts Map' https://www.aitkincountymn.gov/commissioners/pdf/commissioner-districts.pdf
+aitkin2 LINK 'McGregor Area Community Design Strategy' https://www.aitkincountymn.gov/community/pdf/McGregor_final_Report_cd.pdf
+aitkin2 LINK 'Churches' https://www.aitkincountymn.gov/community/pdf/area-churches.pdf
+aitkin2 LINK 'Birth Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Birth-Certificate-Application.pdf
+aitkin2 LINK 'Death Certificate' https://www.aitkincountymn.gov/departments/recorder/pdf/Death-Certificate-Application.pdf
+aitkin2 LINK 'E911 Sign' https://www.aitkincountymn.gov/departments/highway/pdf/911-Application.pdf
+aitkin2 LINK 'Homestead Classification' https://www.aitkincountymn.gov/departments/assessor/pdf/homestead-application.pdf
+aitkin2 LINK 'Fee Schedule' https://www.aitkincountymn.gov/departments/admin/pdf/fee-schedule.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 LINK 'Starting a Business in Aitkin County' https://www.aitkincountymn.gov/departments/econ/pdf/2022%20Starting%20a%20business%20in%20Aitkin%20County.pdf
+aitkin2 LINK 'Child Abuse' https://www.aitkincountymn.gov/departments/hhs/social-services/pdf/suspected-child-maltreatment-report.pdf
+aitkin2 LINK 'Data Practices' https://www.aitkincountymn.gov/departments/admin/pdf/aitkin-county-data-practices.pdf
+aitkin2 LINK 'ATV Ordinance' https://www.aitkincountymn.gov/ordinances/pdf/ATV_Ordinance.pdf
+aitkin2 LINK 'ACLD Tactical' https://www.aitkincountymn.gov/departments/land/pdf/2022-2026%20Tactical%20Plan.pdf
+aitkin2 LINK 'ACLD Strategic' https://www.aitkincountymn.gov/departments/land/pdf/2021%20Long%20Range%20Strategic%20Plan.pdf
+aitkin2 LINK '2nd Generation Recreation Plan' https://www.aitkincountymn.gov/departments/land/pdf/2nd%20Generation%20Recreation%20Plan.pdf
+aitkin2 LINK 'Results of December 2026 Timber Auction' https://www.aitkincountymn.gov/departments/land/pdf/results-of-december-2026-timber-auction.pdf
+aitkin2 LINK 'December 7, 2026' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2026-12-07.pdf
+aitkin2 LINK 'August 12, 2026' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2026-08-12.pdf
+aitkin2 LINK 'May 11, 2026' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2026-05-11.pdf
+aitkin2 LINK 'December 15, 2025' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2025-12-15.pdf
+aitkin2 LINK 'August 13, 2025' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2025-08-13.pdf
+aitkin2 LINK 'May 12, 2025' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2025-05-12.pdf
+aitkin2 LINK 'December 16, 2024' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2024-12-16.pdf
+aitkin2 LINK 'August 14, 2024' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2024-08-14.pdf
+aitkin2 LINK 'May 13, 2024' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2024-05-13.pdf
+aitkin2 LINK 'December 11, 2023' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2023-12-11.pdf
+aitkin2 LINK 'August 16, 2023' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2023-08-16.pdf
+aitkin2 LINK 'May 15, 2023' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2023-05-15.pdf
+aitkin2 LINK 'December 12, 2022' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2022-12-12.pdf
+aitkin2 LINK 'August 10, 2022' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2022-08-10.pdf
+aitkin2 LINK 'May 16, 2022' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2022-05-16.pdf
+aitkin2 LINK 'December 13, 2021' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2021-12-13.pdf
+aitkin2 LINK 'August 11, 2021' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2021-08-11.pdf
+aitkin2 LINK 'May 17, 2021' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2021-05-17.pdf
+aitkin2 LINK 'December 15, 2020' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2020-12-15.pdf
+aitkin2 LINK 'August 19, 2020' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2020-08-19.pdf
+aitkin2 LINK 'May 18, 2020' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2020-05-18.pdf
+aitkin2 LINK 'December 2, 2019' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2019-12-02.pdf
+aitkin2 LINK 'August 21, 2019' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2019-08-21.pdf
+aitkin2 LINK 'May 23, 2019' https://www.aitkincountymn.gov/departments/land/pdf/timber-results/2019-05-23.pdf
+aitkin2 LINK 'Jail Inmate Roster' https://www.aitkincountymn.gov/departments/sheriff/inmates/Current-Inmate-Roster.pdf
+aitkin2 200 323653 application/pdf https://www.aitkincountymn.gov/ordinances/pdf/ATV_Ordinance.pdf
+aitkin2 200 3591328 application/pdf https://www.aitkincountymn.gov/departments/land/pdf/2022-2026%20Tactical%20Plan.pdf
+aitkin2 200 3627402 application/pdf https://www.aitkincountymn.gov/departments/land/pdf/2021%20Long%20Range%20Strategic%20Plan.pdf
+aitkin2 200 3904973 application/pdf https://www.aitkincountymn.gov/departments/land/pdf/2nd%20Generation%20Recreation%20Plan.pdf
+aitkin2 200 331653 application/pdf https://www.aitkincountymn.gov/departments/land/liz/uploads/1796072634_LandSaleJanuary2027Flyer.pdf
+hubbard2 200 1603406 application/pdf https://hubbardctymn.govoffice.com/vertical/Sites/%7B69951765-51AC-4263-9C6C-7BB940BBB3F9%7D/uploads/2026_Fall_Land_Sale_Resolution_with_Terms_Date_Values.pdf
+hubbard2 200 98684 application/pdf https://hubbardctymn.govoffice.com/vertical/Sites/%7B69951765-51AC-4263-9C6C-7BB940BBB3F9%7D/uploads/OTC__4-10-2026.pdf
