@@ -11,13 +11,16 @@ import re
 
 MAPLE_GROVE = (45.0725, -93.4558)
 RADIUS_MI = 200
-SECTOR = (185, 355)          # compass bearings from Maple Grove: south-southwest, west, northwest, north-northwest
+SECTOR = (110, 355)          # compass bearings from Maple Grove: southeast, south, southwest, west, northwest, north-northwest
 MIN_ACRES = 10
 PS_BASE = "https://www.publicsurplus.com/sms/all,mn/"
 BLM = "https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer"
 
 # approximate county centres (lat, lng) for western Minnesota
 CENTROIDS = {
+    "Rice": (44.35, -93.30), "Dakota": (44.67, -93.07), "Goodhue": (44.41, -92.72), "Wabasha": (44.28, -92.23),
+    "Winona": (44.00, -91.78), "Olmsted": (44.00, -92.40), "Dodge": (44.02, -92.87), "Mower": (43.67, -92.75),
+    "Fillmore": (43.68, -92.09), "Houston": (43.67, -91.50), "Freeborn": (43.68, -93.35),
     "Wright": (45.17, -93.97), "Carver": (44.82, -93.80), "Sherburne": (45.44, -93.77), "McLeod": (44.82, -94.27),
     "Meeker": (45.12, -94.52), "Stearns": (45.55, -94.61), "Sibley": (44.58, -94.23), "Le Sueur": (44.37, -93.73),
     "Nicollet": (44.35, -94.25), "Scott": (44.65, -93.53), "Kandiyohi": (45.15, -95.00), "Renville": (44.72, -94.95),
