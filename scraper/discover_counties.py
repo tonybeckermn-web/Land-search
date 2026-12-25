@@ -4,6 +4,9 @@ import requests
 OUT = pathlib.Path("debug/counties"); OUT.mkdir(parents=True, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; land-search discovery)"}
 SEEDS = {
+ "aitkin2": ["https://www.aitkincountymn.gov/departments/land/land-sales.php"],
+ "hubbard2": ["https://hubbardctymn.govoffice.com/vertical/Sites/%7B69951765-51AC-4263-9C6C-7BB940BBB3F9%7D/uploads/2026_Fall_Land_Sale_Resolution_with_Terms_Date_Values.pdf",
+              "https://hubbardctymn.govoffice.com/vertical/Sites/%7B69951765-51AC-4263-9C6C-7BB940BBB3F9%7D/uploads/OTC__4-10-2026.pdf"],
  "becker": ["https://www.beckercountymn.gov/dept/natural_resource/tax_forfeited_sales.aspx"],
  "hubbard": ["https://www.hubbardcounty.gov/tfl"],
  "aitkin": ["https://www.aitkincountymn.gov/departments/land", "https://www.aitkincountymn.gov/departments/land/tax-forfeited-land-for-sale",
@@ -13,7 +16,9 @@ KEY = re.compile(r"forfeit|land.?sale|for.?sale|parcel|auction|otc|over.?the.?co
 def safe(s): return re.sub(r"[^A-Za-z0-9._-]+", "_", s)[-90:]
 s = requests.Session(); s.headers.update(UA)
 log = []
+SKIP = ("becker", "hubbard", "aitkin")
 for name, seeds in SEEDS.items():
+    if name in SKIP: continue
     d = OUT / name; d.mkdir(exist_ok=True)
     seen, queue, pdfs = set(), [(u, 0) for u in seeds], []
     host = up.urlparse(seeds[0]).netloc
@@ -37,7 +42,7 @@ for name, seeds in SEEDS.items():
             if full.startswith("mailto") or full.startswith("tel"): continue
             pdf = full.lower().split("?")[0].endswith(".pdf")
             same = up.urlparse(full).netloc == host or "govoffice" in full
-            if (pdf or (same and depth < 2 and KEY.search(full + " " + txt))) and full not in seen:
+            if (pdf or (same and depth < 2 and KEY.search(full + " " + txt))) and full not in seen and not re.search(r'Emergency|Safety|Birth|Death|Phone_List|Flood|Thin_Ice|Skywarn|Family', full):
                 queue.append((full, depth + 1))
             if pdf: log.append(f"{name} LINK {txt.strip()[:60]!r} {full}")
     # pdf text
@@ -52,5 +57,5 @@ for name, seeds in SEEDS.items():
                 log.append(f"{name} PDFERR {p.name} {e!r}")
     except ImportError:
         pass
-(OUT / "log.txt").write_text("\n".join(log))
+(OUT / "log2.txt").write_text("\n".join(log))
 print("\n".join(log[-80:]))
