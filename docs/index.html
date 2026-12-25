@@ -74,7 +74,7 @@ footer{padding:6px 12px;font-size:11.5px;color:var(--mute);background:var(--card
 </div>
 <div class="tabs"><button id="tl" class="on">List</button><button id="tm">Map</button></div>
 <main><section id="list"></section><div id="map"></div></main>
-<footer>County tools: <a target="_blank" rel="noopener" href="https://crowwing.gov/475">Crow Wing sale page</a> · <a target="_blank" rel="noopener" href="https://experience.arcgis.com/experience/3bb15d1aa96d46de81d352bc330dcd95/page/Home/">county map (search by parcel #)</a><br>Sold as-is by each county. Data is copied from county sale lists and can lag or contain errors; confirm tract, price and terms with the county before acting. Not affiliated with any county.</footer>
+<footer><div id="cover"></div>County tools: <a target="_blank" rel="noopener" href="https://crowwing.gov/475">Crow Wing sale page</a> · <a target="_blank" rel="noopener" href="https://experience.arcgis.com/experience/3bb15d1aa96d46de81d352bc330dcd95/page/Home/">county map (search by parcel #)</a><br>Sold as-is by each county. Data is copied from county sale lists and can lag or contain errors; confirm tract, price and terms with the county before acting. Not affiliated with any county.</footer>
 
 <script src="vendor/leaflet.js"></script>
 <script>
@@ -224,6 +224,8 @@ $("tl").onclick=()=>show("list");$("tm").onclick=()=>show("map");
 fetch("data/properties.json",{cache:"no-store"}).then(r=>r.json()).then(async d=>{
   DB=d; props=d.properties;
   Object.entries(d.counties).forEach(([k,c])=>$("county").add(new Option(c.name+" County",k)));
+  try{const r=(d.sources||{}).ring||{},cs=r.counties_searched||[];
+    if(cs.length)$("cover").innerHTML="<b>Also searched "+cs.length+" counties</b> (west, north and south of Maple Grove, within 200 mi): nothing 10+ acres is listed right now, so they do not appear in the County menu. They show up automatically when something qualifies.<br>"+cs.join(", ")+"<br>";}catch(e){}
   const dt=new Date(d.updated);
   $("updated").textContent="Updated "+dt.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"});
   render(); await fillGeometry(); render();

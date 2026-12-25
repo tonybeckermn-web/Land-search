@@ -262,6 +262,7 @@ def build(session, min_acres=MIN_ACRES):
     cache, props, small, unsized, unverified = {}, [], 0, 0, 0
     # health check of the location service, using a known section, so a broken lookup shows up in the report
     probe = section_polygon(session, (15, 137, 26), {})
+    stats["counties_searched"] = sorted(c if isinstance(c, str) else c[0] for c in ring_counties())
     stats["plss_probe"] = "ok" if probe else ("failed " + LAST_ERROR if LAST_ERROR else "failed: no matching section returned")
     for a in cands:
         if a["acres"] is None:
