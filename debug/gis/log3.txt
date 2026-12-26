@@ -1,0 +1,8 @@
+caps 200 123458
+layers: hillshd
+crs: EPSG:26914, EPSG:26915, EPSG:3857, EPSG:4326
+formats: image/jpeg
+getmap 400 text/xml 420 <?xml version='1.0' encoding="UTF-8"?>
+<ServiceExceptionReport version="1.3.0" xmlns="http://www.opengis.net/ogc"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://w
