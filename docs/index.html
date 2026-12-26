@@ -26,6 +26,7 @@ main{flex:1;display:flex;min-height:0}
 .count{font-size:13px;color:var(--mute);padding:2px 2px 0}
 .card{flex:0 0 auto;background:var(--card);border:2px solid transparent;border-radius:12px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);cursor:pointer}
 .card.sel{border-color:var(--sel)}
+.hs{mix-blend-mode:multiply}
 .thumb{height:270px;background:#cfd8d2 center/cover no-repeat;position:relative}
 .thumb svg{position:absolute;inset:0;width:100%;height:100%}
 .ov{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff;display:flex;justify-content:space-between;align-items:baseline}
@@ -87,7 +88,8 @@ let DB=null, props=[], layers={}, selected=null;
 const map=L.map("map",{zoomControl:true}).setView([46.45,-94.2],9);
 const sat=L.tileLayer("https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Imagery © Esri"});
 const street=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"});
-sat.addTo(map); L.control.layers({"Satellite":sat,"Street":street}).addTo(map);
+const lidar=L.tileLayer.wms("https://imageserver.gisdata.mn.gov/cgi-bin/wmsll?",{layers:"hillshd",format:"image/jpeg",version:"1.3.0",opacity:.7,className:"hs",maxZoom:19,attribution:"Lidar hillshade: MN DNR / MnGeo"});
+sat.addTo(map); L.control.layers({"Satellite":sat,"Street":street},{"Lidar hillshade (terrain)":lidar},{collapsed:false}).addTo(map);
 const group=L.featureGroup().addTo(map);
 
 function isNew(p){return p.status!=="removed"&&(Date.now()-new Date(p.first_seen+"T12:00:00"))/864e5<=NEW_DAYS}
