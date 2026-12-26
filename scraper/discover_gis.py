@@ -10,13 +10,15 @@ def get(u, **kw):
         return r
     except Exception as e:
         log.append(f"ERR {u} {e!r}")
-BLM = "https://gis.blm.gov/arcgis/rest/services/Cadastral/BLM_Natl_PLSS_CadNSDI/MapServer"
-get(BLM + "/2/query?where=PLSSID+LIKE+%27MN05048%25%27&outFields=PLSSID,FRSTDIVID,FRSTDIVNO,FRSTDIVTXT&resultRecordCount=6&returnGeometry=false&f=json")
-get(BLM + "/2/query?where=STATEABBR%3D%27MN%27&outFields=PLSSID,FRSTDIVID,FRSTDIVNO&resultRecordCount=3&returnGeometry=false&f=json")
-get(BLM + "/2?f=json")
-AI = "https://gisweb.aitkincountymn.gov/arcgis/rest/services"
-for f in ("ACLD", "Hosted", "Forestry"):
-    get(f"{AI}/{f}?f=json")
-get(AI + "?f=json")
-(OUT / "log2.txt").write_text("\n".join(log))
+import re
+r = s.get("https://imageserver.gisdata.mn.gov/cgi-bin/wmsll?VERSION=1.3.0&SERVICE=WMS&REQUEST=GetCapabilities", timeout=60)
+(OUT / "wms_caps.xml").write_text(r.text)
+log.append(f"caps {r.status_code} {len(r.text)}")
+names = re.findall(r"<Name>([^<]+)</Name>", r.text)
+log.append("layers: " + ", ".join(n for n in names if re.search(r"hill|shd|shade", n, re.I)))
+log.append("crs: " + ", ".join(sorted(set(re.findall(r"<(?:CRS|SRS)>([^<]+)</", r.text)))[:30]))
+log.append("formats: " + ", ".join(re.findall(r"<Format>(image/[^<]+)</Format>", r.text)))
+m = s.get("https://imageserver.gisdata.mn.gov/cgi-bin/wmsll", params={"SERVICE":"WMS","VERSION":"1.3.0","REQUEST":"GetMap","LAYERS":"hillshd","STYLES":"","CRS":"EPSG:3857","BBOX":"-10440000,5740000,-10420000,5760000","WIDTH":256,"HEIGHT":256,"FORMAT":"image/png","TRANSPARENT":"TRUE"}, timeout=60)
+log.append(f"getmap {m.status_code} {m.headers.get('content-type')} {len(m.content)} {m.text[:200] if 'xml' in m.headers.get('content-type','') else ''}")
+(OUT / "log3.txt").write_text("\n".join(log))
 print("\n".join(log))
