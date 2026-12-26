@@ -180,7 +180,7 @@ function cardHTML(p){
     `<a href="#" data-pin="${esc(p.pin)}" class="copy">Copy parcel #</a>`].filter(Boolean).join("");
   return `<div class="card" data-id="${esc(p.id)}">
    <div class="thumb" ${im?`style="background-image:url('${im.url}')"`:""}>${im?im.svg:""}${nb}
-     <div class="ov"><span class="p">${usd(p.price)}</span><span class="a">${p.acres} acres</span></div></div>
+     <div class="ov"><span class="p">${usd(p.price)}${p.price&&p.acres?` <small style="font-weight:600;font-size:.62em;opacity:.95">· ${usd(Math.round(p.price/p.acres))}/ac</small>`:""}</span><span class="a">${p.acres} acres</span></div></div>
    <div class="body">
     <div class="title">${esc(p.county)} Co. · Tract ${esc(p.tract)} · ${esc(p.sale_type)}</div>
     <div class="meta">${esc(where)}</div>
@@ -204,7 +204,7 @@ function render(){
     if(p.geometry)lyr=L.geoJSON(p.geometry,{style:{color:p.status==="removed"?"#9ca3af":isNew(p)?"#f97316":"#22d3ee",weight:2,fillOpacity:.25}});
     else if(p.lat!=null)lyr=L.circleMarker([p.lat,p.lng],{radius:7,color:"#fff",fillColor:"#f97316",fillOpacity:.9});
     if(!lyr)return;
-    lyr.bindTooltip(`${usd(p.price)} · ${p.acres} ac`).on("click",()=>select(p.id,true)).addTo(group); layers[p.id]=lyr;
+    lyr.bindTooltip(`${usd(p.price)} · ${p.acres} ac${p.price&&p.acres?` · ${usd(Math.round(p.price/p.acres))}/ac`:""}`).on("click",()=>select(p.id,true)).addTo(group); layers[p.id]=lyr;
   });
   document.querySelectorAll(".card").forEach(el=>el.onclick=e=>{const c=e.target.closest("a.copy");if(c){e.preventDefault();copyPin(c,c.dataset.pin);return}if(!e.target.closest("a"))select(el.dataset.id,false)});
   if(group.getLayers().length&&!selected)map.fitBounds(group.getBounds().pad(.1));
