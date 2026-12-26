@@ -63,7 +63,7 @@ footer{padding:6px 12px;font-size:11.5px;color:var(--mute);background:var(--card
   <select id="county"><option value="">All counties</option></select>
   <select id="sort">
     <option value="new">Newest first</option><option value="price">Price: low to high</option>
-    <option value="priceh">Price: high to low</option><option value="acres">Acres: large to small</option>
+    <option value="priceh">Price: high to low</option><option value="ppa">$ per acre: low to high</option><option value="ppah">$ per acre: high to low</option><option value="acres">Acres: large to small</option>
   </select>
   <select id="acc"><option value="">Any access</option><option value="road">Touches a public road</option><option value="notred">Hide likely landlocked</option></select>
   <select id="pub"><option value="">Any neighbors</option><option value="any">Touches public land</option><option value="state">Touches state land</option><option value="federal">Touches federal land</option></select>
@@ -151,7 +151,8 @@ function filtered(){
     if(q&&![p.jurisdiction,p.tract,p.pin,p.remarks,p.address,p.lake,p.description,p.county,p.access&&p.access.label].join(" ").toLowerCase().includes(q))return false;
     return true;});
   const s=$("sort").value;
-  a.sort((x,y)=>s==="price"?(x.price??1e12)-(y.price??1e12):s==="priceh"?(y.price??-1)-(x.price??-1):s==="acres"?y.acres-x.acres:(y.first_seen||"").localeCompare(x.first_seen||"")||(x.price-y.price));
+  const ppa=x=>x.price&&x.acres?x.price/x.acres:null;
+  a.sort((x,y)=>s==="ppa"?(ppa(x)??1e12)-(ppa(y)??1e12):s==="ppah"?(ppa(y)??-1)-(ppa(x)??-1):s==="price"?(x.price??1e12)-(y.price??1e12):s==="priceh"?(y.price??-1)-(x.price??-1):s==="acres"?y.acres-x.acres:(y.first_seen||"").localeCompare(x.first_seen||"")||(x.price-y.price));
   return a;
 }
 
