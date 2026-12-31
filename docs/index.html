@@ -89,7 +89,18 @@ const map=L.map("map",{zoomControl:true}).setView([46.45,-94.2],9);
 const sat=L.tileLayer("https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,attribution:"Imagery © Esri"});
 const street=L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"});
 const lidar=L.tileLayer.wms("https://imageserver.gisdata.mn.gov/cgi-bin/wmsll?",{layers:"hillshd",format:"image/jpeg",version:"1.3.0",opacity:.7,className:"hs",maxZoom:19,attribution:"Lidar hillshade: MN DNR / MnGeo"});
-sat.addTo(map); L.control.layers({"Satellite":sat,"Street":street},{"Lidar hillshade (terrain)":lidar},{collapsed:false}).addTo(map);
+// State-owned land: dynamic map images straight from the agencies' servers (no data stored here).
+const ArcExport=L.TileLayer.extend({getTileUrl(c){const W=40075016.6856,res=W/Math.pow(2,c.z)/256,x0=-W/2+c.x*256*res,y1=W/2-c.y*256*res,
+  q=`bbox=${x0},${y1-256*res},${x0+256*res},${y1}&bboxSR=3857&imageSR=3857&size=256,256&format=png32&transparent=true&f=image&layers=show:${this.options.layerId}`;
+  return this.options.base+"/export?"+q;}});
+const stateCW=new ArcExport("",{base:"https://gis.crowwing.us/cwc_external_main/rest/services/Public_pro/MapServer",layerId:62,opacity:.75,maxZoom:19,attribution:"State land: Crow Wing County GIS"});
+const ctl=L.control.layers({"Satellite":sat,"Street":street},{"Lidar hillshade (terrain)":lidar,"State land: Crow Wing GIS":stateCW},{collapsed:false}).addTo(map);
+sat.addTo(map); stateCW.addTo(map);
+// Statewide state-owned parcels from the MN DNR (found at load time; skipped quietly if the service changes)
+(async()=>{try{const B="https://arcgis.dnr.state.mn.us/public/rest/services/lam/government_ownership_parcels/MapServer";
+  const j=await (await fetch(B+"?f=json")).json();const L0=(j.layers||[]).filter(l=>!(l.subLayerIds&&l.subLayerIds.length));
+  const st=L0.find(l=>/^state\b|state (land|owned|fee)|dnr/i.test(l.name))||L0.find(l=>/state/i.test(l.name));
+  if(st){const lay=new ArcExport("",{base:B,layerId:st.id,opacity:.7,maxZoom:19,attribution:"State land: MN DNR"});ctl.addOverlay(lay,"State land: statewide (MN DNR)");}}catch(e){}})();
 const group=L.featureGroup().addTo(map);
 
 function isNew(p){return p.status!=="removed"&&(Date.now()-new Date(p.first_seen+"T12:00:00"))/864e5<=NEW_DAYS}
@@ -204,7 +215,7 @@ function render(){
     (a.map(cardHTML).join("")||`<div class="empty">No properties match these filters.</div>`);
   a.forEach(p=>{
     let lyr=null;
-    if(p.geometry)lyr=L.geoJSON(p.geometry,{style:{color:p.status==="removed"?"#9ca3af":isNew(p)?"#f97316":"#22d3ee",weight:2,fillOpacity:.25}});
+    if(p.geometry)lyr=L.geoJSON(p.geometry,{style:(()=>{const st=((p.access||{}).public_land||[]).some(x=>x.kind==="state");return{color:p.status==="removed"?"#9ca3af":st?"#facc15":isNew(p)?"#f97316":"#22d3ee",weight:st?3:2,fillOpacity:.25}})()});
     else if(p.lat!=null)lyr=L.circleMarker([p.lat,p.lng],{radius:7,color:"#fff",fillColor:"#f97316",fillOpacity:.9});
     if(!lyr)return;
     lyr.bindTooltip(`${usd(p.price)} · ${p.acres} ac${p.price&&p.acres?` · ${usd(Math.round(p.price/p.acres))}/ac`:""}`).on("click",()=>select(p.id,true)).addTo(group); layers[p.id]=lyr;
